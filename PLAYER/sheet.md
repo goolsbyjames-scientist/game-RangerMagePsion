@@ -12,7 +12,9 @@ and barley land on the northern Verdant Belt, at the edge of the Crescent
 Forest. Her mother, **Saari Windwatcher**, is a Sky Singer: an elf of the
 trading tribe that passes through the Belt each season and keeps a bazaar
 at Singers' Field outside Nibenay. Savia grew up in both: in the stone house
-among the fields, and on the road with her mother's people.
+among the fields, and on the road with her mother's people. She keeps a room at
+**Chamkar Varreth**, the family's walled compound village out on the Belt,
+and another at the Varreth city house in the Noble Houses district.
 
 Her half-sister **Imra Varreth**, 26, human, is a templar of the **Chamber of
 Water** (trade and the gates), and so one of the Shadow King's wives. They

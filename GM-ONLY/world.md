@@ -24,8 +24,16 @@ play wins.
 - **Kesh Windwatcher**, 34: Savia's elf half-brother (Saari's son by a Sky
   Singer). Hates Savia: blames her for keeping their mother in a noble's
   house.
-- **The Varreth house** stands at the forest's edge an hour's walk E of
-  Red Furrow (House Khem), ~2 hours from Tesh's Rest (MAPS.md).
+- **Chamkar Varreth**, the family seat: a small walled compound village at
+  the forest's edge, an hour's walk E of Red Furrow (House Khem), ~2 hours
+  from Tesh's Rest (MAPS.md). The wall shelters the people of the area and
+  gives onto the Varreth fields. Inside: the family house (Savia has a room
+  there), where the steward lives and runs the land; the field slaves'
+  quarters; the free tenants' houses; the well.
+- **Phalla**, 50s, free woman: the Varreth steward, the house's agent on
+  the land. Lives in the family house at Chamkar Varreth.
+- **The Varreth city house**: a modest compound in the Noble Houses
+  district (Held). Savia has a room there too.
 
 ## The forest edge and the depot spur (placed 13 Dec 2026; facts become play when said)
 

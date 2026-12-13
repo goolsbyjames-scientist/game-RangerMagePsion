@@ -24,6 +24,7 @@ house rules, a table rule to the campaign template.
 | Date | Change |
 |---|---|
 | 13 Dec 2026 | Built from campaign template 1.1, house rules 1.4 (`2ndEd-HouseRules` 1ea210d) and supplements 88bcf73 (Nibenay play set; atlas renders with the Hill held). Character rules: a multi-class character starts at 2nd level in each class (`character.md`). |
+| 13 Dec 2026 | Psionic class awards count only PSPs spent when it mattered; all XP splits equally among her classes (James). |
 | 13 Dec 2026 | Campaign template 1.3: commissioning modules from another model (`MODULE-SPEC.md`, CLAUDE.md §2). |
 | 13 Dec 2026 | Campaign template 1.2: the tactical sheet (`PLAYER/tactical.md`), kept in step with the sheet. |
 | 13 Dec 2026 | Animal Affinity: Dexterity adds to the animal's AC; the animal's hit points add to her own (James, at the build). |
@@ -40,3 +41,9 @@ house rules, a table rule to the campaign template.
   once, at the build, and fixed. Damage comes off the added points first;
   when the power ends, any left are gone, and damage already taken past
   them stays.
+- **Class awards and PSPs** (James, 13 Dec 2026). Dark Sun's class awards
+  are on (table rules §1). The award for PSPs spent counts only when the
+  spending mattered: in a fight, against a module's obstacle, or to get
+  something important done fast (flying across the city to reach a dying
+  man counts; flying over the city to dodge a gate toll doesn't). Like all
+  her XP, class awards split equally among her three classes (PHB p.61).

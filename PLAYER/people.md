@@ -19,6 +19,17 @@ that reaches her. Written at the build, 13 Dec 2026.
   Singer): hates her, and blames her for keeping their mother in a noble's
   house.
 
+## Her homes
+
+- **Chamkar Varreth**, out on the Belt at the forest's edge: a small walled
+  compound village that shelters the people round about and gives onto her
+  father's fields. The family house is there, with her room in it. **Phalla**,
+  the steward, lives there and runs the land for her father: the overseers,
+  the field slaves, the free tenants.
+- **The Varreth city house**, in the Noble Houses district of Nibenay: a
+  modest compound, and a room of hers there too.
+- She rarely stays long with her mother's tribe.
+
 ## Her mother's people: the Sky Singers
 
 Elven traders and guides who travel the roads around Nibenay. In the city
