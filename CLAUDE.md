@@ -93,6 +93,17 @@ several. Nothing else is built ahead.
   doesn't suit the character, drop it and its rumours fade. When the board
   falls under 3, add one: from the library, as an outline, or ask James to
   commission one.
+- **Commissioning.** James has modules made by another model, which saves
+  tokens and never stops play. Offer one, at a scene break or a session's
+  end, never mid-scene: when the library has fewer than two unplaced
+  modules that suit him, when play is heading somewhere no module covers,
+  or when he asks. Ask in one out-of-game line; if he says yes, give him
+  `MODULE-SPEC.md` from the line down as one code block, the blanks filled
+  (`GAME_REPO` from `game.conf`): his level, a size, a kind of place, and
+  what it's about in his words or drawn from what he has enjoyed. Never
+  put a GM secret in it. Don't wait for it: fill the gap meanwhile from
+  the library or an outline. When he names the new folder, copy it in and
+  place it between sessions.
 
 ## 3. The world
 

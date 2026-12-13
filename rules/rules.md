@@ -24,6 +24,7 @@ house rules, a table rule to the campaign template.
 | Date | Change |
 |---|---|
 | 13 Dec 2026 | Built from campaign template 1.1, house rules 1.4 (`2ndEd-HouseRules` 1ea210d) and supplements 88bcf73 (Nibenay play set; atlas renders with the Hill held). Character rules: a multi-class character starts at 2nd level in each class (`character.md`). |
+| 13 Dec 2026 | Campaign template 1.3: commissioning modules from another model (`MODULE-SPEC.md`, CLAUDE.md §2). |
 | 13 Dec 2026 | Campaign template 1.2: the tactical sheet (`PLAYER/tactical.md`), kept in step with the sheet. |
 | 13 Dec 2026 | Animal Affinity: Dexterity adds to the animal's AC; the animal's hit points add to her own (James, at the build). |
 
