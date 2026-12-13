@@ -50,3 +50,36 @@ One `python3` run, seed **2603902506**.
 - **Starting money**, 5d4 × 30 cp (warrior, the best of the three classes:
   PHB p.89, DS-RULES p.51): **4, 2, 2, 2, 2** = **360 cp**.
 - **Starting age**, 15 + 2d4 (half-elf, DS-RULES p.18): **4, 1**, so **20**.
+
+## Tribal wild talent: from 1,000,000 rolls on DS-WW Tables I–VII (pp.94–95)
+
+The tribal psionicist kit (DS-WW p.28) rolls an extra wild talent; house
+rules §5 lets it come before the class powers are chosen.
+`tools/best-of-million-wild-talent-rmp.py`, seed **1104975447**. Its rule
+for "best", fixed before the roll: James's wanted powers first (Telempathic
+Projection; Time Duplicate; Animal Affinity or Metamorphosis), then the most
+wild-talent PSPs (PHBR5, Wild Talents: each power and prerequisite once,
+plus four rounds of upkeep), then the most powers. The first run misread
+Contact's cost; the same seed was ranked again with it read right (the same
+million rolls).
+
+By that rule the winner was roll #279,375 (Animal Affinity, Telempathic
+Projection, Lend Health: 90 PSPs, two wanted powers; 8 rolls in the million
+hit two, none all three). Shown the other results from the same million,
+**James chose roll #729,083 instead** (13 Dec 2026), for its PSPs:
+
+- Table I, 71: Telepathy. 98: roll again here and on Table I.
+- Telepathy, 86: **Telempathic Projection** (bringing **Contact** and
+  **Mindlink**).
+- Table I, 65: Psychoportation. 00: roll again here, and on Table VII until
+  a psychoportation science comes.
+- Psychoportation, 69: **Shadow Walk.**
+- Table VII (nine rolls), 74: **a psychoportation science of choice**.
+  James chose **Planar Transposition** (bringing **Summon Planar Energies**,
+  **Summon Planar Creature** and **Teleport**).
+
+Wild-talent PSPs (each once, plus four rounds of upkeep where it can be
+maintained): Contact 3 + 4×1 = 7; Mindlink 0 + 4×8 = 32; Telempathic
+Projection 0 + 4×4 = 16; Shadow Walk 9; Teleport 10; Summon Planar Energies
+32; Summon Planar Creature 45; Planar Transposition 65 + 4×1 = 69. **220**,
+added to her psionicist PSPs (DS-WW p.28).
