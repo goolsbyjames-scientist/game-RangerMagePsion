@@ -1,0 +1,19 @@
+id,name,type,head,base,provenance,scope_count,scope_notes,adoption
+O01,Weighing House,professional guild,Rithy Vong,Garden Side A / Well Round B,A/B,29,membership including five students; not all resident,A core; B details pending
+O02,School of Augurs,psionic school,Djef,Nibenay Q05 B; Mekillot Yards relay A,C/A/B,85,trained urban minds; 20 external relays separately,B counts pending
+O03,Exalted Path,monastery,Thong Nal,opposite end from Serene Bliss; Q10 B,C/B,90,B resident count; 11 day students excluded,B counts and placement pending
+O04,Serene Bliss,monastery,Au Treng,Smelters' Bench A; Q16 B,C/A/B,60,B resident count,B detail pending
+O05,Mind circles,informal schools,various,citywide,C/B,66,B trained count includes Weighers provisionally; avoid overlap,B counts pending
+O06,Temple of Earth,elemental clergy,Orloron,north cliff,C,40,resident priests,canon
+O07,Temple of Water,elemental clergy,Kira Tin,ornate temple exact site pending,C,13,chief plus 12 priest husbands,canon
+O08,Temple of Sun,elemental clergy,Fettch,Pyre Yards,C/A,40,20 priests and 20 followers; chief provisionally within priests,canon
+O09,Temple of Air,elemental clergy,Hanathos,city site pending,C,21,chief plus 20 acolytes,canon
+O10,Hill Children,tribe and market,Ruvo Quarter-Bit (Gate Door),Hill,C/A/B,350,includes ~30 Walkers; not additional to district,established A
+O11,Drywell Consortium,illicit organization,Sem Varo B,Hill,C/A/B,,no confirmed A size,B leader pending
+O12,Sky Singers,elven trading tribe,Muuton,Hill and Singers' Field,C/A/B,,mobile tribe not resident count,established A
+O13,Shadows,elven network,restricted,Hill and regional,C/A/B,,no public roster,restricted
+O14,Veiled Alliance,preserver network,Thayga Phon,restricted,C/A,,no verified count,GM only
+O15,Order (psionic),independent society,restricted,regional,C,,not Chamber of Order,GM only
+O16,Stillwind Kin,mountain clan,Hessaya Hessaren,Highwell,N,30,about 12 home; ~18 away; not Nibenay residents,N adoption pending
+O17,Chamber of Air academy,state school,Chagrama,Naggaramakam,C,,state not independent; cross reference only,canon
+O18,Artisan clusters,occupational networks,various,Garden Side / Dyers' Run / Smelters' Bench / Westgate,A/D,,not chartered guilds,descriptive only

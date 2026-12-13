@@ -1,0 +1,8 @@
+"id","house","base","local_license","local_anchor","free_residents_D","enslaved_residents_D","fixed_guards_subset_D","regional_caravans_C","regional_troops_C","local_factor","provenance","notes"
+"M01","Shom","Nibenay","active","Sage's Square and palace leases","350","300","130","~20",">2000","Sovan Dara D; Farlahn C","C/A/D","Kraol Malen A; Fort Inix outside city"
+"M02","Inika","Gulg","proposed active","Sage's Square","65","45","22","50–75","~500","Khemera D","C/D","small high-value trains; Fort Harbeth"
+"M03","M'ke","Raam","proposed active","Sage's Square","75","50","30","10-20","~600","Tavi D","C/D","Fort Isus 50 staff 100 slaves separate"
+"M04","Tsalaxa","Draj","proposed active","Sage's Square","85","65","36","","~1500","Reaksmey D","C/D","Fort Kalvis 50 staff 125 slaves separate"
+"M05","Wavir","Balic","proposed active","Sage's Square and SE dispatch","80","0","28","40-50","","Vanna Riel D","C/D","no enslaved workforce; Outpost 19 separate"
+"M06","Vordon","Tyr","proposed active","Sage's Square","55","55","22",">=20","~2000","Kesai D","C/D","official assets only; era-dependent"
+"M07","Stel","Urik","suspended in NIB p20","temporary warehouses in DT p22; era-dependent","0","0","0","","","unassigned","C","NIB p20 permit suspension; no licensed emporium assumed"

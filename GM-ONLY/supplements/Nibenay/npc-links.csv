@@ -1,0 +1,8 @@
+"link_id","from_npc_id","to_npc_id","relationship_type","direction","provenance","source","visibility","adoption_status"
+"NG-L001","T01","T07","trusts water estimates","directed","D","government.md","GM reference","existing D"
+"NG-L002","T02","T17","cooperates on field studies","mutual","D","government.md","GM reference","existing D"
+"NG-L003","T04","T12","gate inspection dispute","mutual","D","government.md","GM reference","existing D"
+"NG-L004","T06","T14","scrutinizes grain contracts","directed","D","government.md","GM reference","existing D"
+"NG-L005","T22","T14","procurement oversight rivalry","mutual","D","government.md","GM reference","existing D"
+"NG-L006","T25","T21","reports to","directed","D","map-and-movements.md","GM reference","existing D"
+"NG-L007","T23","T04","watch coordination","mutual","D","government.md","GM reference","existing D"

@@ -1,14 +1,14 @@
 # This game
 
 The game's own settings, loaded into CLAUDE.md every turn: keep it short.
-A template update never touches this file. Fill in the blanks at the build.
+A template update never touches this file.
 
-- **Game:** [name]. Chat title: `[name] — s<n>`. Save subject prefix:
-  `[prefix]` (as in `[prefix]: session 4`).
+- **Game:** Ranger Mage Psion. Chat title: `Ranger Mage Psion — s<n>`.
+  Save subject prefix: `rmp` (as in `rmp: session 4`).
 - **Player:** James. **Character:** `PLAYER/sheet.md`.
-- **Home city:** [city]. The player's guide to it: `PLAYER/[city].md`. The
-  GM's maps: `GM-ONLY/maps/MAPS.md`. Its supplement:
-  `GM-ONLY/supplements/[Folder]/` (start at `PLAY.md`).
+- **Home city:** Nibenay. The player's guide to it: `PLAYER/nibenay.md`.
+  The GM's maps: `GM-ONLY/maps/MAPS.md`. Its supplement:
+  `GM-ONLY/supplements/Nibenay/` (start at `PLAY.md`).
 - **Other setting files:** none.
 
 ## This game's own GM instructions

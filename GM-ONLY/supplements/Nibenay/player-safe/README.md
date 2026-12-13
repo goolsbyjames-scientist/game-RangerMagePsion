@@ -1,0 +1,2 @@
+# Nibenay — player-facing reading
+Revision 1.9. The parent folder is a GM-only working reference and is not safe for players. This is a curated reading layer, not a GitHub access-control boundary. Do not grant players access to the entire repository for the sake of this folder. Export/share only selected player-safe text after GM review. The public cultural chapter is [culture and law](../culture-and-law.md); GM may copy its appropriate portions into a separate handout. No campaign-specific lore is automatically known. 

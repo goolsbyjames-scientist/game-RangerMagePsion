@@ -1,4 +1,4 @@
-# Rules for [name]
+# Rules for Ranger Mage Psion
 
 This game's own rules. Four files hold the rules, and the first that speaks
 wins:
@@ -23,7 +23,7 @@ house rules, a table rule to the campaign template.
 
 | Date | Change |
 |---|---|
-| [date] | Built from campaign template [version], house rules [version] and supplements [commit]. |
+| 13 Dec 2026 | Built from campaign template 1.1, house rules 1.4 (`2ndEd-HouseRules` 1ea210d) and supplements 88bcf73 (Nibenay play set; atlas renders with the Hill held). Character rules: a multi-class character starts at 2nd level in each class (`character.md`). |
 
 ---
 
