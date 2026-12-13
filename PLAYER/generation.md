@@ -23,12 +23,17 @@ meets ranger Str 13, Dex 13, Con 14, Wis 14 (PHB p.35), preserver Int 9
 Fitting sets rank by the number of classes earning +10% XP, then the total,
 then the lowest score, then Constitution.
 
-94,571 sets fit. Winner, set #331,621:
+94,571 sets fit. By that rule the winner was set #331,621: as rolled Str 17,
+Dex 18, Con 18, Int 18, Wis 19, Cha 19 (adjusted Str 17, Dex 19, Con 17,
+Int 18, Wis 19, Cha 19). Strength 17 is thin for a ranger, so the same
+million sets were listed again for Str 19 or more (the script's `min_str`
+argument: 2,483 sets, ranked by the same rule). **James chose set #838,952**
+(13 Dec 2026), the best of that list:
 
 | | Str | Dex | Con | Int | Wis | Cha | Total |
 |---|---|---|---|---|---|---|---|
-| Rolled | 17 | 18 | 18 | 18 | 19 | 19 | 109 |
-| Half-elf (+1 Dex, −1 Con) | **17** | **19** | **17** | **18** | **19** | **19** | 109 |
+| Rolled | 19 | 17 | 19 | 19 | 17 | 17 | 108 |
+| Half-elf (+1 Dex, −1 Con) | **19** | **18** | **18** | **19** | **17** | **17** | 108 |
 
 +10% XP in all three classes (ranger Str, Dex, Wis 16+; preserver Int 16+;
 psionicist Con, Wis 16+). A psionicist rolls no wild talent: only
@@ -39,14 +44,15 @@ characters who aren't psionicists are wild talents (DS-RULES p.37).
 One `python3` run, seed **2603902506**.
 
 - **Hit points** (PHB p.61, multi-class): at first level each class's die,
-  totalled and divided by three, plus Constitution's +3 (one class is a
-  warrior, so Con 17 gives the warrior's bonus); at each later level that
-  class's die divided by three (at least 1), plus the bonus split three
-  ways (+1).
-  - 1st level: d10 **1**, d4 **2**, d6 **6** = 9, ÷3 = 3, +3 = **6**.
-  - 2nd level: ranger d10 **3** → 1+1 = 2; preserver d4 **3** → 1+1 = 2;
-    psionicist d6 **2** → 1 (minimum) +1 = 2. **6**.
-  - **12 hp.**
+  totalled and divided by three, plus Constitution's +4 (one class is a
+  warrior, so Con 18 gives the warrior's bonus); at each later level that
+  class's die divided by three (rounded down, at least 1), plus a third of
+  the bonus (PHB p.61). The dice were rolled before the ability scores were
+  chosen; only the Constitution bonus changed with the choice.
+  - 1st level: d10 **1**, d4 **2**, d6 **6** = 9, ÷3 = 3, +4 = **7**.
+  - 2nd level: ranger d10 **3** → 1; preserver d4 **3** → 1; psionicist d6
+    **2** → 1 (minimum); plus three thirds of +4 = 4. **7**.
+  - **14 hp.**
 - **Starting money**, 5d4 × 30 cp (warrior, the best of the three classes:
   PHB p.89, DS-RULES p.51): **4, 2, 2, 2, 2** = **360 cp**.
 - **Starting age**, 15 + 2d4 (half-elf, DS-RULES p.18): **4, 1**, so **20**.
