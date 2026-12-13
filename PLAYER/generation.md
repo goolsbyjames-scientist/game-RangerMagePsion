@@ -89,3 +89,20 @@ maintained): Contact 3 + 4×1 = 7; Mindlink 0 + 4×8 = 32; Telempathic
 Projection 0 + 4×4 = 16; Shadow Walk 9; Teleport 10; Summon Planar Energies
 32; Summon Planar Creature 45; Planar Transposition 65 + 4×1 = 69. **220**,
 added to her psionicist PSPs (DS-WW p.28).
+
+## Animal Affinity (her psychometabolic science): James's own d20
+
+The animal is fixed by a d20 on the Athasian table (DS-WW p.45, replacing
+PHBR5 p.50's). James rolled **12: razorwing** (13 Dec 2026).
+
+The razorwing (DS-MC1): a slate-grey silt-basin hunter like a small pterrax,
+with bone-white razor edges on 8-foot wings. AC 3 in flight, 6 hovering or
+grounded; MV 3, fly 30 (B) by psionic flight, glide 24 (E); HD 4; THAC0 17;
+attacks wing 2d4 / wing 2d4 / bite 1d4 (only one wing can strike a man-sized
+victim, both a large one); double damage on wing hits that surprise; foes
+−2 on surprise rolls.
+
+Power score Con −4 = 14. Cost 15, then 4 a round; one attribute at a time,
+and switching pays the 15 again with a new check (PHBR5 p.50). An attack
+taken from it uses her own THAC0 and Strength bonuses and replaces her
+weapon attacks that round (table rules §8).
