@@ -76,11 +76,11 @@ polymorph **10** · breath **15** · spell **12**.
 |---|---|---|---|
 | Tracking | 17 | Alertness | 18 |
 | Move Silently | 18 leather, 20 none | Hiding | 19 leather, 20 none |
-| Survival (forest, scrub plains, rocky badlands, stony barrens, home) | 19 | Direction Sense | 18 |
-| Healing | 15 | Herbalism | 17 |
-| Hunting | 16 | Foraging | 17 |
+| Survival (built places, forest, scrub plains, rocky badlands, home) | 19 | Direction Sense | 18 |
+| Somatic Concealment (GM rolls) | 17 | Herbalism | 17 |
+| Hunting | 16 | Ancient History: Green Age | 18 |
 | Water Find | 19 | Heat Protection | 17 |
-| Endurance | 18 | Animal Lore | 19 |
+| Endurance | 18 | Ancient tongues: Green Age, Time of Magic | 19 |
 | Spellcraft | 17 | Weather Sense | 16 |
 | Fire-building | 16 | Planetology | 17 |
 | Cartography | 17 | Reading/Writing | 20 |

@@ -199,11 +199,12 @@ XP is split three ways (table rules §1).
 | Herbalism (Explorer) | 2 | Int −2 = 17 |
 | Direction Sense (Explorer) | 1 | Wis +1 = 18 |
 | Hunting (Explorer) | 1 | Wis −1 = 16 |
-| Foraging (Explorer) | 1 | Int −2 = 17 |
 | Language: Elven (Explorer) | 1 | Int = 19 |
-| Healing | 2 | Wis −2 = 15 |
+| Ancient History: the Green Age (Explorer) | 1 | Int −1 = 18 |
+| Ancient Language: the Green Age's tongue (Explorer, recommended) | 1 | Int = 19 |
+| Ancient Language: the Time of Magic's tongue | 1 | Int = 19 |
+| Somatic Concealment (DS-RULES p.44; the GM rolls it in secret) | 1 | Dex −1 = 17 |
 | Endurance | 2 | Con = 18 |
-| Animal Lore | 1 | Int = 19 |
 | Spellcraft | 1 | Int −2 = 17 |
 | Water Find | 1 | Int = 19 |
 | Agriculture | 1 | Int = 19 |
@@ -213,7 +214,7 @@ XP is split three ways (table rules §1).
 | Etiquette | 1 | Cha = 17 |
 
 - **Free:** Tracking (ranger; Wis 17); Survival (Explorer; Int 19) in
-  **forest, scrub plains, rocky badlands and stony barrens**, and her home
+  **built places, forest, scrub plains and rocky badlands**, and her home
   ground, the Varreth land and the forest edge; Weather Sense (tribal; Wis
   −1 = 16); Fire-building (tribal; Wis −1 = 16); Planetology
   (restorationist; Wis = 17); Move Silently and Hiding (ranger, above); the
@@ -222,8 +223,9 @@ XP is split three ways (table rules §1).
 - **Checks** are graded by the task and the situation, the number said
   before the roll (house rules §1). A natural 20 rerolls when the number is
   20 or more (Reading/Writing).
-- **Languages:** the common tongue and Elven, spoken and written. She may
-  learn up to 16 (Explorer: twice the 8 for Int 19), one slot each.
+- **Languages:** the common tongue and Elven, spoken and written; the
+  tongues of the Green Age and the Time of Magic, read (ancient languages).
+  She may learn up to 16 (Explorer: twice the 8 for Int 19), one slot each.
 
 ## Weapons
 
