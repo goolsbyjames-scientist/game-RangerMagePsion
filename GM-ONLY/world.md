@@ -70,3 +70,11 @@ play wins.
   Temple of Trade); **Baleth** (salvage stall, Hill's east foot); **Darrik**
   (scavenger; his partner **Joruk** found speared in the Burnt Yards three
   weeks ago).
+
+## Session 1 (3 Thaumast, Sun Ascending)
+
+- **The date**: play opens 3 Thaumast, Sun Ascending, the cool season. The Sky Singers' great bazaar is up at Singers' Field this season (Thaumast–Anabasis). The next festival is Zenalia.
+- Savia walked out from the city on 2 Thaumast and reached Chamkar Varreth at dusk; this is her first morning home.
+- **Saari** is with the tribe at Singers' Field for the bazaar. **Lord Daro** is at the city house.
+- **Omri** came to the Varreth gate at first light on 3 Thaumast (M04 Day 0) with the Khem guard **Pok**, asking for "Lord Daro's daughter, the tracker". Phalla woke Savia.
+- **Weather, 3 Thaumast**: a sandstorm off the open scrub from about midday for some six hours (Savia's weather sense reads it at dawn: brown haze low in the north-east).

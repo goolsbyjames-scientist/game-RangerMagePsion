@@ -1,3 +1,5 @@
+IN PLAY: session 1 (opened 3 Thaumast, first light, Chamkar Varreth; M04 Day 0)
+
 # State
 
 GM only. Short; overwritten at each session's end.
