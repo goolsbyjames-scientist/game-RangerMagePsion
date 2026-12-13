@@ -1,0 +1,254 @@
+{
+  "module": "Alive-for-the-Arena",
+  "version": "1.0",
+  "status": "not_accepted",
+  "campaign_id": null,
+  "import": {
+    "era": null,
+    "date": null,
+    "region_pin": null,
+    "house_rules": {},
+    "monster_saves": null,
+    "wild_talents_fixed": false,
+    "party": []
+  },
+  "clock": {
+    "day": 0,
+    "watch": null,
+    "round": null,
+    "last_booked_day": 0,
+    "weather": null,
+    "season": null
+  },
+  "groups": {
+    "main": {
+      "node": "T",
+      "members": [
+        "TEM",
+        "FOR",
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "H1",
+        "H2",
+        "D1",
+        "D2"
+      ],
+      "pc_ids": []
+    },
+    "rear": {
+      "node": null,
+      "members": []
+    },
+    "camp": {
+      "node": null,
+      "members": []
+    }
+  },
+  "npcs": {
+    "TEM": {
+      "name": "Serevra",
+      "hp": 16,
+      "max_hp": 16,
+      "status": "well",
+      "wild_talent": null,
+      "location": "T"
+    },
+    "FOR": {
+      "name": "Narek",
+      "hp": 20,
+      "max_hp": 20,
+      "status": "well",
+      "wild_talent": null,
+      "location": "T"
+    },
+    "G1": {
+      "name": "Jass",
+      "hp": 12,
+      "max_hp": 12,
+      "status": "well",
+      "wild_talent": null,
+      "location": "T"
+    },
+    "G2": {
+      "name": "Temek",
+      "hp": 11,
+      "max_hp": 11,
+      "status": "well",
+      "wild_talent": null,
+      "location": "T"
+    },
+    "G3": {
+      "name": "Besh",
+      "hp": 8,
+      "max_hp": 8,
+      "status": "well",
+      "wild_talent": null,
+      "location": "T"
+    },
+    "G4": {
+      "name": "Orek",
+      "hp": 9,
+      "max_hp": 9,
+      "status": "well",
+      "wild_talent": null,
+      "location": "T"
+    },
+    "H1": {
+      "name": "Ivara",
+      "hp": 7,
+      "max_hp": 7,
+      "status": "well",
+      "wild_talent": null,
+      "location": "T"
+    },
+    "H2": {
+      "name": "Kessa",
+      "hp": 8,
+      "max_hp": 8,
+      "status": "well",
+      "wild_talent": null,
+      "location": "T"
+    },
+    "D1": {
+      "name": "Ravan",
+      "hp": 5,
+      "max_hp": 5,
+      "status": "well",
+      "wild_talent": null,
+      "location": "T"
+    },
+    "D2": {
+      "name": "Dalen",
+      "hp": 4,
+      "max_hp": 4,
+      "status": "well",
+      "wild_talent": null,
+      "location": "T"
+    }
+  },
+  "animals": {
+    "inix_A": {
+      "location": "T",
+      "payload_limit_lb": 2000,
+      "load_lb": null
+    },
+    "inix_B": {
+      "location": "T",
+      "payload_limit_lb": 2000,
+      "load_lb": null
+    },
+    "kank": {
+      "location": "T",
+      "cart": "cart_R"
+    },
+    "cart_R": {
+      "location": "T",
+      "payload_limit_lb": 800,
+      "condition": "sound"
+    }
+  },
+  "stocks": {
+    "city_departure_reserved": {
+      "water_gal": 93,
+      "inix_fodder_lb": 900,
+      "kank_feed_lb": 15,
+      "rations_lb": 78
+    },
+    "roadhead_reserved": {
+      "water_gal": 280,
+      "inix_fodder_lb": 2400,
+      "kank_feed_lb": 65,
+      "rations_lb": 296,
+      "quarry_feed_lb": 108
+    },
+    "mobile": {},
+    "caches": {},
+    "sources": {
+      "B": {
+        "nominal_gal_per_day": 36,
+        "actual_gal_per_day": null
+      },
+      "C": {
+        "nominal_gal_per_day": 42,
+        "actual_gal_per_day": null
+      }
+    },
+    "transactions": []
+  },
+  "gear": {
+    "crate": {
+      "location": "T",
+      "weight_lb": 400,
+      "door_hp": 45,
+      "door_max_hp": 45,
+      "sections_hp": {},
+      "primary_secured": false,
+      "secondary_secured": false,
+      "condition": "sound",
+      "loaded_on": null
+    },
+    "shared_kit_lb": 250,
+    "components": {
+      "panels": 2,
+      "heavy_cord_bundles": 4,
+      "braces": 6,
+      "light_ropes": 8,
+      "repair_pack": 1,
+      "screens": 2
+    }
+  },
+  "quarry": {
+    "id": "KIRRE-01",
+    "hp": 34,
+    "max_hp": 34,
+    "psp": 100,
+    "max_psp": 100,
+    "location": null,
+    "clock_anchor": "scheduled day 5 dawn D; resolve actual elapsed watches",
+    "hunger": 2,
+    "alarm": 0,
+    "fatigue": 0,
+    "quiet_watches": 0,
+    "restraint": "free",
+    "wounds": [],
+    "active_powers": [],
+    "last_fed_day": null,
+    "captured_at": null,
+    "defeat_xp_credited": false
+  },
+  "evidence": {
+    "revealed_ids": [],
+    "observations": []
+  },
+  "contract": {
+    "signed": false,
+    "scope": null,
+    "advance_cp": 6,
+    "guide_cp": 18,
+    "capture_cp": 12,
+    "delivery_cp": 12,
+    "late_delivery_cp": 6,
+    "expense_limit_cp": 6,
+    "deadline_day": 14,
+    "fee_cap_cp": 42,
+    "advance_paid_cp": 0,
+    "duty_days": 0,
+    "earned": {
+      "G": false,
+      "C": false,
+      "D": false
+    },
+    "approved_expenses": [],
+    "payment_receipts": [],
+    "paid_cp": 0,
+    "settled": false,
+    "contributions": []
+  },
+  "award_ledger": [],
+  "standing_events": [],
+  "events": [],
+  "active_scene": null,
+  "last_session": null
+}

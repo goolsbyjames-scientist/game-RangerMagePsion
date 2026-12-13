@@ -4,8 +4,8 @@ GM only. Short; overwritten at each session's end.
 
 **Not started.** Built 13 Dec 2026 from template 1.1. Character built:
 Savia Varreth, half-elf ranger 2 / preserver 2 / psionicist 2
-(`PLAYER/sheet.md`). Next: place the first modules on the board (CLAUDE.md
-section 2), then session 1.
+(`PLAYER/sheet.md`). Board: M01–M04 offered. Next: session 1 (start date,
+place and season to set; the Sky Singer bazaar may be seasonal).
 
 - Date and place:
 - hp / PSPs / spells / water:

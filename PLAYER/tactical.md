@@ -1,0 +1,101 @@
+# Savia Varreth: tactical sheet
+
+James's reference at the table: only what's in play now. The full record is
+`sheet.md`, which wins where they differ. Change this sheet in the same turn
+as any change to the sheet that touches it (CLAUDE.md section 5).
+
+## At a glance
+
+- Half-elf ranger 2 / preserver 2 / psionicist 2. Neutral good.
+- **hp 14** (+8 as a razorwing) · **AC 4** in leather, **6** without
+  armour · **THAC0 19** · **MV 12** · infravision 60 ft.
+- **263 PSPs** · **2 spells a day** (none in armour) · Mind Blank always up.
+
+## Abilities
+
+| | | In play |
+|---|---|---|
+| Str | 19 | +3 to hit, +7 damage (melee, thrown, sling) |
+| Dex | 18 | AC −4; missiles +2 |
+| Con | 18 | system shock 99% |
+| Int | 19 | immune to 1st-level illusions |
+| Wis | 17 | +3 saves vs mind-affecting magic and psionics |
+| Cha | 17 | reaction +6 |
+
+## Attacks
+
+| Attack | To hit | Damage | Rate, range |
+|---|---|---|---|
+| Bone dagger, melee | +2 | 1d4−1 (min 1) +7 | 1 |
+| Bone dagger, thrown | +5 | 1d4−1 (min 1) +7 | 2, 10/20/30 yd |
+| Sling | +2 | 1d4+7 | 1, 50/100/200 yd |
+| Razorwing wing (Animal Affinity) | +3 | 2d4+7 (double on surprise) | 1 on a man-sized foe, 2 on a large one |
+| Razorwing bite | +3 | 1d4+7 | 1 |
+
+- Bone weapons: on a hit for top damage, a 1 on d20 breaks them.
+- **Gith:** +4 to hit.
+- Two weapons at once in leather or lighter, no penalty.
+
+## Saves
+
+Paralysis, poison, death **13** · rod, staff, wand **11** · petrification,
+polymorph **10** · breath **15** · spell **12**.
++3 vs mind-affecting; +2 more vs enchantment and charm.
+
+## Powers (power check: roll at or under; 20 fails, half cost, ill effect)
+
+| Power | Score | Cost | What it does |
+|---|---|---|---|
+| **Animal Affinity: razorwing** | 14 | 15, +4/round; switch 15 | one at a time: **fly 30** (B), glide 24 · **attacks** (above) · **AC −1** flying, 2 otherwise · **+8 hp**, off first · foes −2 on surprise |
+| **Cell Adjustment** | 15 | 5, up to 20/round | touch: heal 1 hp per 5 PSPs, up to 4 a round; or cure a disease (5) |
+| **Biofeedback** | 16 | 6, +3/round | −2 damage from each physical blow; AC 1 better |
+| **Adrenaline Control** | 15 | 8, +4/round | 1d6 points among Str, Dex, Con |
+| **Time Shift** | 19 / 17 / 13 | 16 | skip 1 / 2 / 3 rounds ahead, untouchable; reappear nearby, +4 to hit |
+| **Phase** | 16 | 6, +6/round | through walls at ¼ move; physical attacks pass through; falls harmless; psionics vs her −4; +2 vs mind magic. Drop inside matter: 3d10, coma, ethereal. 20: save vs death +4 or disintegrate |
+| **Shadow Walk** | 19 | 9 (18 unseen) | shadow to shadow within 1,000 yd |
+| **Teleport** | Int +1 to −6 | 10 and up | herself to a known place, any distance |
+| **Contact** | Wis 17, adjusted | 3 / 8 / 13 / 18 by level, +1/round | opens a mind for telepathy |
+| **Mindlink** | 12 | +8/round | silent talk with a contacted mind |
+| **Telempathic Projection** | 15 | +4/round | shift contacted moods a step, 10-yd area |
+| **Summon Planar Energies** | 19 to 15 by plane | 32 | fire, heat ray, lava, lightning, dehydration, cold, positive or negative energy on a foe; save for half |
+| **Summon Planar Creature** | 15 | 45 (astral, ethereal) / 90 | a random creature within 200 yd; no control |
+| **Planar Transposition** | 15 | 65 / 130, +1/turn | swap a 30-ft cube with another plane |
+| **Mind Blank** | 10 | 0 | her only psionic defence |
+
+## Spells (2 a day; none in armour; taps a place once a day)
+
+- **Magic Missile:** 1d4+1, never misses.
+- **Sleep:** 2d4 HD asleep, weakest first, up to 4+3 HD.
+- **Shield:** stops magic missiles; AC 2 vs hurled, 3 vs small missiles, 4
+  vs the rest; +1 saves vs frontal attacks.
+- **Detect Magic** · **Read Magic** · **Gardener's Touch.**
+
+## Proficiencies
+
+| Check | | Check | |
+|---|---|---|---|
+| Tracking | 17 | Alertness | 18 |
+| Move Silently | 18 leather, 20 none | Hiding | 19 leather, 20 none |
+| Survival (forest, scrub plains, rocky badlands, stony barrens, home) | 19 | Direction Sense | 18 |
+| Healing | 15 | Herbalism | 17 |
+| Hunting | 16 | Foraging | 17 |
+| Water Find | 19 | Heat Protection | 17 |
+| Endurance | 18 | Animal Lore | 19 |
+| Spellcraft | 17 | Weather Sense | 16 |
+| Fire-building | 16 | Planetology | 17 |
+| Cartography | 17 | Reading/Writing | 20 |
+| Agriculture | 19 | Bowyer/Fletcher | 17 |
+| Etiquette | 17 | Elven | 19 |
+
+Move Silently and Hiding: −4 off familiar ground; the GM rolls them.
+
+## Gear sets
+
+| Set | In a fight | AC | Spells |
+|---|---|---|---|
+| City or camp | robe; dagger under it | 6 | yes |
+| Road | leather under the robe; dagger, sling, 20 stones; pack | 4 | no |
+| Fight | the road set, pack dropped | 4 | no |
+| Casting | the road set, leather off | 6 | yes |
+
+All protected from heat. 2 waterskins on the road.

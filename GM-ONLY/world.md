@@ -24,3 +24,41 @@ play wins.
 - **Kesh Windwatcher**, 34: Savia's elf half-brother (Saari's son by a Sky
   Singer). Hates Savia: blames her for keeping their mother in a noble's
   house.
+- **The Varreth house** stands at the forest's edge an hour's walk E of
+  Red Furrow (House Khem), ~2 hours from Tesh's Rest (MAPS.md).
+
+## The forest edge and the depot spur (placed 13 Dec 2026; facts become play when said)
+
+- **House Khem** (supplement H16): steady Belt house; rice and millet. Its
+  estate **Red Furrow (Chamkar Krahom)** borders Varreth land at the forest's
+  edge, with a spring-fed feeder canal Varreth lacks. Head **Rachana Khem**
+  (late 50s, in the city); nephew **Borey Khem** (32, runs business, ordered
+  a new drain at the forest edge a fortnight ago; rival of heir Vann);
+  steward **Omri** (49, free, can hire on the spot). Staff and details: M04.
+- **Tesh's Rest**: free hold, 63 years old, on the depot spur ~3 mi E of the
+  forest-edge depot; a seep, one well, a covered cistern, a syrup press,
+  erdlu, ~38 people, 9 spears; owes seasonal road tolls. Elder **Ostran**
+  keeps the cistern key. Details: M01.
+- **The depot spur**: cart track from the Phum Chong trail NW to the
+  forest-edge depot; Fire patrols don't ride it.
+- **Mattan**: independent factor at the Sky Singer bazaar; buys Tesh's Rest
+  syrup.
+- A small caravan's itinerary with a water stop at Tesh's Rest crosses
+  Imra's ledger at the West Gate.
+- **The arena's kirre** (M03): about 25 days before play, a beast dealer's
+  Forest Ridge kirre broke its crate at the forest-edge depot, killed a
+  cutter and went into the forest; the dealer sold his title to the arena
+  office. **Teshali** (Earth festival officer) holds the commission and a
+  writ for a forest guide. The Sky Singers refused it (Gulg's head-hunters)
+  and an elder named Savia. A Varreth client village lost two goats and a
+  herd dog to it. Crew and fees: M03.
+
+## The city (placed 13 Dec 2026)
+
+- **The Seventh Court**: last lived-in of the Burnt Yards' numbered work
+  courts, ~160 people until a quarantine 18 years ago; taken (DEADLY) while
+  its dead walk. People and secrets: M02. **Nereth** (weaver, Hill's lower
+  ring); **Serethan** (woman, ~62, retired Water templar, lodges at the
+  Temple of Trade); **Baleth** (salvage stall, Hill's east foot); **Darrik**
+  (scavenger; his partner **Joruk** found speared in the Burnt Yards three
+  weeks ago).

@@ -32,3 +32,20 @@ Blackspine Gap and Raam (north-east), and the scrub south-east.
 
 Each module's spot on the renders, as it is placed (pixel or mile
 coordinates, and the module code).
+
+- **House Varreth** (the family seat): about (-11.8, +1.4) mi on
+  `nibenay-region-day.png`, an hour's walk E of Red Furrow, at the forest's
+  edge.
+- **M01** Tesh's Rest: about (-10.5, -0.6) mi, px (581, 1135) on
+  `nibenay-region-day.png`; dry scrub S of the forest edge, 3 mi E of the
+  depot (RG09), 3½ mi W of Chamkar Loeu (RG04). Not drawn (minor hold).
+- **M02** Seventh Court: about px (2920, 1240) on `nibenay-present.png`,
+  W edge of the Burnt Yards, between the Hill and the Burnt Yards, S of the
+  Tombs of the Fallen Houses; 20–40 min from Mekillot Yards by the Mekillot
+  Gate.
+- **M03** hunt: camp C about (-20, -2) mi, px (201, 1191) on
+  `nibenay-region-day.png`; the ravine at (-21.5, -1.5) is Losthome's east
+  edge; roadhead RG09 (-13.65, -0.05); muster at the Arena provisioning
+  yard on the arena map.
+- **M04** Red Furrow: about (-12.9, +0.6) mi on `nibenay-region-day.png`,
+  ~1 mi NE of the depot (RG09); the den ~0.6 mi S into the forest.

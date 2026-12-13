@@ -2,3 +2,30 @@
 
 What the character has heard of: work on offer, rumours, places worth going.
 In the character's words, with the danger money where there is any.
+
+## Heard at home, the Verdant Belt
+
+- **Red Furrow, next door (House Khem).** Their steward Omri wants a
+  tracker. Something low and striped comes out of the trees in daylight and
+  takes their field hands: five in twelve days, two dead, two missing. 5 cp
+  now, 20 when it's stopped, 5 more if a missing worker comes home alive.
+  Khem cut a new drain at the forest edge a fortnight back; their people
+  won't work the forest rows now.
+- **The arena wants a forest guide.** Its templar is after a live beast for
+  the games: 18 cp for the guiding, more if it comes back alive. Mother's
+  people turned it down: they say it's head-hunter country. One of Father's
+  villages lost two goats and a dog to "a cat with too many legs" that came
+  out of the forest by the logging depot.
+
+## Heard in the city
+
+- **Tesh's Rest, up the depot spur.** Imra says a caravan's water stop
+  there hasn't answered, and she wants the road looked at before the train
+  goes up: a guide's wage. At the bazaar a factor, Mattan, is fretting over
+  a syrup cart from there, a day late: 35 cp for a sure answer, 25 more if
+  his eight jars come back, and water for the walk.
+- **The dead quarter.** A weaver named Nereth wants someone to look into the
+  dead quarter where her brother is buried; the families have pooled 50 cp.
+  At the salvage stalls they say a scavenger was found speared out in the
+  Burnt Yards, and his partner Darrik is selling something and won't go
+  back.

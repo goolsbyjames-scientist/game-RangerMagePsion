@@ -21,6 +21,8 @@ this file. Where this and a book differ, this wins.
   talent). A new build writes its own rule first.
 - **Every roll** that made the character goes into `PLAYER/generation.md`,
   with its seed or its dice.
+- **The tactical sheet:** once the sheet is done, write `PLAYER/tactical.md`
+  from it (CLAUDE.md section 5).
 
 ## This game's own creation rules
 
@@ -29,3 +31,4 @@ None yet.
 ## Levels
 
 - A level comes when the XP does, and lands at rest (table rules §1).
+- Update the sheet and the tactical sheet together.

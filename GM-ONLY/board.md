@@ -7,7 +7,10 @@ CLAUDE.md section 2.
 
 | Code | Module (folder, or "outline") | Where | Ways in | Status |
 |---|---|---|---|---|
-| | | | | |
+| M01 | the-late-cart | Tesh's Rest, free hold on the depot spur, ~3 mi E of the forest-edge depot, ~12 mi by road from the West Gate | Imra (caravan water agreement at the West Gate); Mattan's overdue syrup cart (Sky Singer bazaar); Ralik or his tracks on the spur, or refugees at a Varreth village on D+2 | offered |
+| M02 | The_Dead_of_the_Seventh_Court | Seventh Court, W edge of the Burnt Yards, ~0.4 mi S of the Mekillot Gate | Imra (retired templar Serethan, countersign); Nereth the weaver via a Sky Singer trader (50 cp); rumour of the speared scavenger at the salvage stalls | offered |
+| M03 | Alive-for-the-Arena | hunt in the central Crescent Forest ~(-20,-2) mi; roadhead the forest-edge depot; muster at the Arena provisioning yard | Sky Singer elder names Savia; writ in the Arena square and Earth yards (Imra hears of it); a Varreth village's lost goats; Teshali calls at the house | offered |
+| M04 | blood_among_the_furrows | Red Furrow (Chamkar Krahom), House Khem's estate next to Varreth land, ~1 mi NE of the depot | Omri, Khem's steward, at the Varreth gate her first morning home; Borey Khem's posted commission (word via Imra); Varreth village talk | offered |
 
 An outline is written in full only when he takes it on or is forced in
 (CLAUDE.md section 2, "Library or outline").
@@ -20,7 +23,7 @@ and placing (CLAUDE.md section 2) before it goes on offer.
 
 | Folder | Entry file | Notes |
 |---|---|---|
-| | | |
+| (none) | | M01–M04 placed from library commit 9d9dc1f. Fresh in the library, unused elsewhere: The_Weight_of_Water (4 cp, talk), the-empty-lead-rope-v1.0 (no fights, Mekillot foothills). |
 
 ## Done or dropped
 
