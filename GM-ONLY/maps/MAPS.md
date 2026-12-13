@@ -48,4 +48,4 @@ coordinates, and the module code).
   edge; roadhead RG09 (-13.65, -0.05); muster at the Arena provisioning
   yard on the arena map.
 - **M04** Red Furrow: about (-12.9, +0.6) mi on `nibenay-region-day.png`,
-  ~1 mi NE of the depot (RG09); the den ~0.6 mi S into the forest.
+  ~1 mi NE of the depot (RG09); the den ~0.6 mi N into the forest (the render puts the forest N of the estates; fixed s1). Player maps: `PLAYER/maps/red-furrow.jpg`, `forest-edge.jpg`.
