@@ -76,7 +76,7 @@ XP is split three ways (table rules §1).
 | **Biofeedback** | devotion, psychometabolism | Con −2 = 16 | 6, then 3 a round | PHBR5 p.55 |
 | **Adrenaline Control** | devotion, psychometabolism | Con −3 = 15 | 8, then 4 a round | PHBR5 p.54 |
 | **Time Shift** | devotion, psychoportation | Int 19 / 17 / 13 for 1 / 2 / 3 rounds | 16 | PHBR5 p.72 |
-| **Dimensional Door** | devotion, psychoportation | Con −1 = 17 (−1 to −12 past 50 yd) | 4, then 2 a round | PHBR5 p.69 |
+| **Phase** | devotion, psychoportation | Wis −1 = 16 | 6, then 6 a round | DS-WW p.82 |
 | **Mind Blank** | defence mode | Wis −7 = 10 | 0 | PHBR5 p.88 |
 
 **Her wild talent** (rolled; doesn't count against her slots)
@@ -114,8 +114,16 @@ XP is split three ways (table rules §1).
   the normal bonuses, while maintained.
 - **Time Shift:** steps up to three rounds into the future, unseen and
   untouched; she comes back where she likes nearby, with +4 on an attack.
-- **Dimensional Door:** two linked man-sized doors up to 50 yards apart;
-  whoever steps through one comes out the other, dazed for a round.
+- **Phase:** she turns ghostly. She walks through solid matter at a
+  quarter of her move (half over water or quicksand, 10 ft a round up or
+  down); weapons and other physical force pass through her, and gravity
+  doesn't hold her (a fall ends unharmed). Psionic attacks on her take −4
+  on their power checks, and she saves at +2 against mind-affecting magic;
+  her own psionic attacks take the same −4 while she is phased. Only phased
+  things can touch her. Drop it inside matter and she takes 3d10, falls
+  into a coma for 1d6 hours and is trapped in the Ethereal Plane. Her move
+  doubles on a roll of exactly 16. A 20 on the check: save vs. death at +4
+  or disintegrate.
 - **Telempathic Projection:** shifts the mood of contacted minds within 10
   yards, a step at a time.
 - **Shadow Walk:** steps into a shadow bigger than she is and out of any
