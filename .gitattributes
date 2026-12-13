@@ -1,0 +1,8 @@
+# Line endings: the repository keeps LF, and text files are checked out as
+# LF everywhere. A script edited on the PC then still runs on the phone's
+# Linux machine (bash refuses a script with Windows line endings).
+* text=auto eol=lf
+
+# GitHub only: the GM's files start collapsed on commit and compare pages.
+# A curtain, not a lock: one tap opens them. Git itself ignores this line.
+**/GM-ONLY/** linguist-generated

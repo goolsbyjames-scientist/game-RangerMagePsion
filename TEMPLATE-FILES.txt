@@ -1,0 +1,26 @@
+# The campaign template's files: what tools/get-template.sh copies into a
+# game. A path ending in / is a whole folder. Everything else in a game is
+# the game's own, and a template update never touches it.
+VERSION
+CHANGES.md
+TEMPLATE-FILES.txt
+MIGRATING.md
+CLAUDE.md
+MODULE-SPEC.md
+.gitattributes
+.gitignore
+books/
+maps/mapkit.py
+maps/README-MAPKIT.md
+rules/table-rules.md
+rules/reference/
+tools/save.sh
+tools/get-template.sh
+tools/get-module.sh
+tools/get-supplement.sh
+tools/get-house-rules.sh
+tools/fightsim/
+tools/athas-best-of-million.py
+tools/best-of-million-abilities.py
+tools/best-of-million-explorer.py
+tools/best-of-million-human-ranger.py

@@ -1,0 +1,10 @@
+# What git leaves out of a game's GitHub copy.
+
+# Python's compiled caches and environments, rebuilt on demand.
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Claude Code settings for this PC only.
+.claude/settings.local.json

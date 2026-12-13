@@ -1,0 +1,6406 @@
+# Rulebook index
+
+Generated from the converted books by `tools/make_index.py`. Regenerate
+after adding a book. Entries point at a marker inside the named file:
+search the file for the marker in double brackets, e.g. `[[DMG p.59]]`.
+
+**Marker forms.** `p.N` is a printed page number. `sheet: Name` is a
+loose-leaf page with no printed number. `§...` is a section anchor used
+where the source is a reflowed text edition with no printed pagination —
+those are NOT page numbers and must not be cited as such.
+
+## Books
+
+| Code | Title | Markers | Edition | Setting | File |
+|---|---|---:|---|---|---|
+| BOA | Book of Artifacts | 166 | AD&D 2e | core | `BOA-book-of-artifacts-1993.md` |
+| CGR1 | The Complete Spacefarer's Handbook | 119 | AD&D 2e | spelljammer | `CGR1-the-complete-spacefarers-handbook-1992.md` |
+| DMG | Dungeon Master's Guide | 194 | AD&D 2e | core | `DMG-dungeon-masters-guide-1989.md` |
+| DMGR3 | Arms and Equipment Guide | 130 | AD&D 2e | core | `DMGR3-arms-and-equipment-guide-1991.md` |
+| DMGR4 | Monster Mythology | 130 | AD&D 2e | core | `DMGR4-monster-mythology-1992.md` |
+| DMGR8 | Sages & Specialists | 129 | AD&D 2e | core | `DMGR8-sages-specialists-1996.md` |
+| DS-ADV | Dark Sun Boxed Set: A Little Knowledge | 16 | AD&D 2e | dark sun | `DS-ADV-a-little-knowledge-1991.md` |
+| DS-CARDS | Dark Sun Boxed Set: Player Aid Cards and Maps | 77 | AD&D 2e | dark sun | `DS-CARDS-player-aid-cards-and-maps-1991.md` |
+| DS-DK | Dragon Kings | 162 | AD&D 2e | dark sun | `DS-DK-dragon-kings-1992.md` |
+| DS-DP | Defilers and Preservers: The Wizards of Athas | 98 | AD&D 2e | dark sun | `DS-DP-defilers-and-preservers-the-wizards-of-athas-1996.md` |
+| DS-DT | Dune Trader | 98 | AD&D 2e | dark sun | `DS-DT-dune-trader-1992.md` |
+| DS-IT | The Ivory Triangle (campaign book) | 100 | AD&D 2e | dark sun | `DS-IT-the-ivory-triangle-1993.md` |
+| DS-IT-CMD | The Ivory Triangle: Command Performance (fiction) | 29 | AD&D 2e | dark sun | `DS-IT-CMD-command-performance-1993.md` |
+| DS-IT-GULG | The Ivory Triangle: The City-State of Gulg | 34 | AD&D 2e | dark sun | `DS-IT-GULG-city-state-of-gulg-1993.md` |
+| DS-IT-MAPS | The Ivory Triangle: maps and cards | 17 | AD&D 2e | dark sun | `DS-IT-MAPS-ivory-triangle-maps-1993.md` |
+| DS-IT-NIB | The Ivory Triangle: The City-State of Nibenay | 33 | AD&D 2e | dark sun | `DS-IT-NIB-city-state-of-nibenay-1993.md` |
+| DS-JOURNAL | Dark Sun Boxed Set: Wanderer's Journal | 96 | AD&D 2e | dark sun | `DS-JOURNAL-dark-sun-wanderers-journal-1991.md` |
+| DS-MC1 | Monstrous Compendium: Dark Sun Appendix I | 103 | AD&D 2e | dark sun | `DS-MC1-monstrous-compendium-dark-sun-appendix-i-1992.md` |
+| DS-MC2 | Monstrous Compendium: Dark Sun Appendix II (Terrors Beyond Tyr) | 130 | AD&D 2e | dark sun | `DS-MC2-monstrous-compendium-dark-sun-appendix-ii-terrors-beyond-t-1995.md` |
+| DS-MON-DM | Marauders of Nibenay: Dungeon Master's Book | 49 | AD&D 2e | dark sun | `DS-MON-DM-marauders-of-nibenay-dm-book-1993.md` |
+| DS-MON-EQ | Marauders of Nibenay: Equinox (fiction) | 19 | AD&D 2e | dark sun | `DS-MON-EQ-marauders-of-nibenay-equinox-1993.md` |
+| DS-MON-PB | Marauders of Nibenay: Player's Book | 52 | AD&D 2e | dark sun | `DS-MON-PB-marauders-of-nibenay-players-book-1993.md` |
+| DS-PAA | Psionic Artifacts of Athas | 130 | AD&D 2e | dark sun | `DS-PAA-psionic-artifacts-of-athas-1996.md` |
+| DS-RULES | Dark Sun Boxed Set: Rules Book | 96 | AD&D 2e | dark sun | `DS-RULES-dark-sun-rules-book-1991.md` |
+| DS-SILT | City by the Silt Sea: Campaign Book | 100 | AD&D 2e | dark sun | `DS-SILT-city-by-the-silt-sea-1994.md` |
+| DS-SILT-ADV | City by the Silt Sea: Adventure Book | 65 | AD&D 2e | dark sun | `DS-SILT-ADV-city-by-the-silt-sea-adventure-1994.md` |
+| DS-SILT-MAPS | City by the Silt Sea: maps | 17 | AD&D 2e | dark sun | `DS-SILT-MAPS-city-by-the-silt-sea-maps-1994.md` |
+| DS-SILT-MC | City by the Silt Sea: Monstrous Supplement | 44 | AD&D 2e | dark sun | `DS-SILT-MC-city-by-the-silt-sea-monsters-1994.md` |
+| DS-ST | Slave Tribes | 98 | AD&D 2e | dark sun | `DS-ST-slave-tribes-1992.md` |
+| DS-TYR | City-State of Tyr | 106 | AD&D 2e | dark sun | `DS-TYR-city-state-of-tyr-1993.md` |
+| DS-VDF | Valley of Dust and Fire | 106 | AD&D 2e | dark sun | `DS-VDF-valley-of-dust-and-fire-1992.md` |
+| DS-WJC | Windriders of the Jagged Cliffs | 138 | AD&D 2e | dark sun | `DS-WJC-windriders-of-the-jagged-cliffs-1995.md` |
+| DS-WW | The Will and the Way | 98 | AD&D 2e | dark sun | `DS-WW-the-will-and-the-way-1993.md` |
+| FOR2 | Drow of the Underdark | 130 | AD&D 2e | forgotten realms | `FOR2-drow-of-the-underdark-1991.md` |
+| GA | Greyhawk Adventures | 130 | AD&D 1e - lore only, not 2e rules | greyhawk | `GA-greyhawk-adventures-1988.md` |
+| GH-PG | Greyhawk Player's Guide | 73 | AD&D 2e | greyhawk | `GH-PG-greyhawk-players-guide-1998.md` |
+| GH-TAB | Greyhawk: The Adventure Begins | 132 | AD&D 2e | greyhawk | `GH-TAB-greyhawk-the-adventure-begins-1998.md` |
+| GH-TAB-MAPS | Greyhawk: The Adventure Begins - Maps | 20 | AD&D 2e | greyhawk | `GH-TAB-MAPS-greyhawk-the-adventure-begins-maps-1998.md` |
+| LG-ONNWAL | Living Greyhawk: Player's Guide to Onnwal | 116 | d20/3e-era RPGA - lore only, not 2e rules | greyhawk | `LG-ONNWAL-living-greyhawk-players-guide-to-onnwal-2001.md` |
+| MAGENC1 | The Magic Encyclopedia Volume I | 66 | AD&D 2e | core | `MAGENC1-the-magic-encyclopedia-volume-i-1992.md` |
+| MC14 | Monstrous Compendium Fiend Folio Appendix | 70 | AD&D 2e | core | `MC14-monstrous-compendium-fiend-folio-appendix-1992.md` |
+| MC2 | Monstrous Compendium Volume Two | 152 | AD&D 2e | core | `MC2-monstrous-compendium-volume-two-1989.md` |
+| MC5 | Monstrous Compendium Greyhawk Appendix | 69 | AD&D 2e | greyhawk | `MC5-monstrous-compendium-greyhawk-appendix-1990.md` |
+| MC7 | Monstrous Compendium Kara-Tur Appendix | 70 | AD&D 2e | kara-tur | `MC7-monstrous-compendium-kara-tur-appendix-1990.md` |
+| MC8 | Monstrous Compendium Outer Planes Appendix | 98 | AD&D 2e | core | `MC8-monstrous-compendium-outer-planes-appendix-1991.md` |
+| MCA1 | Monstrous Compendium Annual Volume One | 132 | AD&D 2e | core | `MCA1-monstrous-compendium-annual-volume-one-1994.md` |
+| MCA2 | Monstrous Compendium Annual Volume Two | 130 | AD&D 2e | core | `MCA2-monstrous-compendium-annual-volume-two-1995.md` |
+| MCA4 | Monstrous Compendium Annual Volume Four | 100 | AD&D 2e | core | `MCA4-monstrous-compendium-annual-volume-four-1998.md` |
+| MENZO-ADV | Menzoberranzan Book Three: The Adventure | 65 | AD&D 2e | forgotten realms | `MENZO-ADV-menzoberranzan-the-adventure-1992.md` |
+| MENZO-CITY | Menzoberranzan Book One: The City | 97 | AD&D 2e | forgotten realms | `MENZO-CITY-menzoberranzan-the-city-1992.md` |
+| MENZO-ESSAYS | Menzoberranzan: From the Seeds of Chaos / Collected Essays of Drizzt Do'Urden | 16 | AD&D 2e | forgotten realms | `MENZO-ESSAYS-menzoberranzan-seeds-of-chaos-drizzt-essays-1992.md` |
+| MENZO-HOUSES | Menzoberranzan Book Two: The Houses | 66 | AD&D 2e | forgotten realms | `MENZO-HOUSES-menzoberranzan-the-houses-1992.md` |
+| MENZO-MAPS | Menzoberranzan: Maps, Battle Mazes and NPC Cards | 81 | AD&D 2e | forgotten realms | `MENZO-MAPS-menzoberranzan-maps-and-cards-1992.md` |
+| MM | Monstrous Manual | 391 | AD&D 2e | core | `MM-monstrous-manual-1994.md` |
+| OA | Oriental Adventures | 145 | AD&D 1e - lore only, not 2e rules | kara-tur | `OA-oriental-adventures-1985.md` |
+| PHB | Player's Handbook (revised, Premium Edition) | 322 | AD&D 2e | core | `PHB-players-handbook-revised-premium-edition-1995.md` |
+| PHBR1 | The Complete Fighter's Handbook | 127 | AD&D 2e | core | `PHBR1-the-complete-fighters-handbook-1989.md` |
+| PHBR11 | The Complete Ranger's Handbook | 215 | AD&D 2e | core | `PHBR11-the-complete-rangers-handbook-1993.md` |
+| PHBR13 | The Complete Druid's Handbook | 130 | AD&D 2e | core | `PHBR13-the-complete-druids-handbook-1994.md` |
+| PHBR15 | The Complete Ninja's Handbook | 130 | AD&D 2e | core | `PHBR15-the-complete-ninjas-handbook-1995.md` |
+| PHBR2 | The Complete Thief's Handbook | 130 | AD&D 2e | core | `PHBR2-the-complete-thiefs-handbook-1989.md` |
+| PHBR3 | The Complete Priest's Handbook | 223 | AD&D 2e | core | `PHBR3-the-complete-priests-handbook-1990.md` |
+| PHBR4 | The Complete Wizard's Handbook | 258 | AD&D 2e | core | `PHBR4-the-complete-wizards-handbook-1990.md` |
+| PHBR5 | The Complete Psionics Handbook | 156 | AD&D 2e | core | `PHBR5-the-complete-psionics-handbook-1991.md` |
+| PHBR8 | The Complete Book of Elves | 130 | AD&D 2e | core | `PHBR8-the-complete-book-of-elves-1992.md` |
+| PO-SP | Player's Option: Skills & Powers | 467 | AD&D 2e | core | `PO-SP-players-option-skills-powers-1995.md` |
+| PS-MCA1 | Planescape Monstrous Compendium Appendix | 130 | AD&D 2e | planescape | `PS-MCA1-planescape-monstrous-compendium-appendix-1994.md` |
+| PS-POC | Planes of Chaos: The Book of Chaos | 129 | AD&D 2e | planescape | `PS-POC-planes-of-chaos-the-book-of-chaos-1994.md` |
+| PS-POC-ADV | Planes of Chaos: Adventures booklet | 34 | AD&D 2e | planescape | `PS-POC-ADV-planes-of-chaos-adventures-1994.md` |
+| PS-POC-GUIDE | Planes of Chaos: Player's Guide booklet | 52 | AD&D 2e | planescape | `PS-POC-GUIDE-planes-of-chaos-players-guide-1994.md` |
+| PS-POC-MC | Planes of Chaos: Monstrous Supplement | 31 | AD&D 2e | planescape | `PS-POC-MC-planes-of-chaos-monstrous-supplement-1994.md` |
+| SB | The Scarlet Brotherhood | 102 | AD&D 2e | greyhawk | `SB-the-scarlet-brotherhood-1999.md` |
+| SJ-CONC | Spelljammer: Concordance of Arcane Space | 98 | AD&D 2e | spelljammer | `SJ-CONC-spelljammer-concordance-of-arcane-space-1989.md` |
+| SJ-LORE | Spelljammer: Lorebook of the Void | 99 | AD&D 2e | spelljammer | `SJ-LORE-spelljammer-lorebook-of-the-void-1989.md` |
+| SJ-LS | Spelljammer: Lost Ships | 98 | AD&D 2e | spelljammer | `SJ-LS-spelljammer-lost-ships-1990.md` |
+| SJ-MC6 | Monstrous Compendium: Spelljammer Appendix I | 70 | AD&D 2e | spelljammer | `SJ-MC6-monstrous-compendium-spelljammer-appendix-i-1990.md` |
+| SJ-MC9 | Monstrous Compendium: Spelljammer Appendix II | 66 | AD&D 2e | spelljammer | `SJ-MC9-monstrous-compendium-spelljammer-appendix-ii-1991.md` |
+| SJ-SHIPS | Spelljammer: Ship Sheets, Deck Plans and Maps | 35 | AD&D 2e | spelljammer | `SJ-SHIPS-spelljammer-ship-sheets-deck-plans-and-maps-1989.md` |
+| SJR2 | SJR2: Realmspace | 98 | AD&D 2e | spelljammer | `SJR2-sjr2-realmspace-1991.md` |
+| SJR4 | SJR4: Practical Planetology | 67 | AD&D 2e | spelljammer | `SJR4-sjr4-practical-planetology-1991.md` |
+| SJR6 | SJR6: Greyspace | 98 | AD&D 2e | spelljammer | `SJR6-sjr6-greyspace-1992.md` |
+| TOM | Tome of Magic | 161 | AD&D 2e | core | `TOM-tome-of-magic-1991.md` |
+| WCC1 | War Captain's Companion: War Captain's Guide | 99 | AD&D 2e | spelljammer | `WCC1-war-captains-companion-war-captains-guide-1992.md` |
+| WCC2 | War Captain's Companion: Ship Recognition Manual | 66 | AD&D 2e | spelljammer | `WCC2-war-captains-companion-ship-recognition-manual-1992.md` |
+| WCC3 | War Captain's Companion: Combat Among the Stars | 66 | AD&D 2e | spelljammer | `WCC3-war-captains-companion-combat-among-the-stars-1992.md` |
+| WOG1 | World of Greyhawk: A Guide to the World of Greyhawk | 84 | AD&D 1e - lore only, not 2e rules | greyhawk | `WOG1-world-of-greyhawk-a-guide-to-the-world-of-greyhawk-1983.md` |
+| WOG2 | World of Greyhawk: Glossography | 52 | AD&D 1e - lore only, not 2e rules | greyhawk | `WOG2-world-of-greyhawk-glossography-1983.md` |
+| WOG3 | World of Greyhawk: Fold-out Hex Map of the Flanaess | 2 | AD&D 1e - lore only, not 2e rules | greyhawk | `WOG3-world-of-greyhawk-fold-out-hex-map-of-the-flanaess-1983.md` |
+| WSC1 | Wizard's Spell Compendium Volume 1 | 290 | AD&D 2e | core | `WSC1-wizards-spell-compendium-volume-1-1996.md` |
+| WSC2 | Wizard's Spell Compendium Volume 2 | 264 | AD&D 2e | core | `WSC2-wizards-spell-compendium-volume-2-1996.md` |
+| WSC3 | Wizard's Spell Compendium Volume 3 | 290 | AD&D 2e | core | `WSC3-wizards-spell-compendium-volume-3-1997.md` |
+
+## Topics (from each book's table of contents)
+
+_2967 entries._
+
+- (BOOTS, BRACERS. GLOVES) — DMG p.138
+- (Cat) Small esiiisiecccasees — MM p.38
+- (Clockwork Swordsman) — MCA4 p.19
+- (Dealing with Dissatistied Flavers ... 0 — DMG p.11
+- (Dragon, Neutral) — MCA4 p.25
+- (Gloomwing) .,.....0...- — MM p.157
+- (Golem, Brass Minotaur) — MCA4 p.43
+- (Golem, Gemstone) — MCA4 p.44
+- (HOUSEHOLD [TEMS AND TOOLS) — DMG p.138
+- (Mammal, Small) — MM p.244
+- (MUSICAL INSTRUMENTS) — DMG p.139
+- (Ooze/Slime/Jelly) — MM p.276
+- (Optional Rule) ......0.00002..00.00 — DMG p.124
+- (Optional Rule} .......000.000000.0 — DMG p.75
+- (Optional Rule} oo — DMG p.000
+- (see Wizshade) — MCA4 p.90
+- (Unusual Weapons and Equipment — WCC3 p.19
+- (Yugoloth/Gacholoth) — MCA4 p.93
+- 0.0.2 0c eee 1 — WCC2 p.28
+- 10: Shinobi Bard Base Scores — PHBR15 p.26
+- 10’ Radius (Pr 4) — PHB p.275
+- 12: Nonweapon Proficiency Groups — PHBR15 p.31
+- 13: Broad and Tight Weapon Groups — PHBR15 p.32
+- 14: Enamor Proficiency Results — PHBR15 p.34
+- 15: Escape Proficiency Penalties — PHBR15 p.35
+- 16 | Table eo: NPC PROFESSIONS — DMG p.105
+- 16: Martial Arts Results — PHBR15 p.40
+- 17: Common Martial Arts Styles — PHBR15 p.45
+- 18: Martial Style Combinations — PHBR15 p.48
+- 1: Nonweapon Proficiencies-Thieves — PHBR2 p.16
+- 2.0.00. .04. 31 | Viperfish (Fish, Deep) — MCA4 p.34
+- 22: Penalties Vs. Armed Opponents — PHBR15 p.60
+- 23: Martial Arts Hit Locations — PHBR15 p.61
+- 25: Missile Weapon Ranges — PHBR15 p.75
+- 26: Miscellaneous Equipment — PHBR15 p.77
+- 27: Weapon Modifications — PHBR15 p.80
+- 28: Ninja Clan Alignments — PHBR15 p.94
+- 29: Clan Member Alignments — PHBR15 p.94
+- 29: Grappling Success — PHBR2 p.95
+- 2: Ninja Thieving Skill Base Scores — PHBR15 p.7
+- 2: Suggested Begging Modifiers — PHBR2 p.17
+- 30: Ninja Clan Resources — PHBR15 p.96
+- 31; Purchasing Thief Equipment — PHBR2 p.103
+- 32: Magical Items for Thieves — PHBR2 p.103
+- 33: Potions and Oils , — PHBR2 p.104
+- 38; Effects of Armor on Thief Skills — PHBR2 p.115
+- 3: Fast-Talking Modifiers — PHBR2 p.17
+- 4: Alignment...........5 — DMG p.24
+- 4: Backstab Damage Multipliers — PHBR15 p.7
+- 4: Thieving Skill, Thief Kit Modifiers — PHBR2 p.24
+- 5: Thieving Skill Armor Adjustments — PHBR15 p.8
+- 5: Urlar's Skill Adjustments — PHBR2 p.25
+- 7: Spirit Warrior Spell Progression — PHBR15 p.15
+- 8: Spirit Warrior Experience Levels — PHBR15 p.15
+- 9: Shinobi Thief Base Scores — PHBR15 p.26
+- = Crimson Death).......,.- — MM p.253
+- = Svirtneblin (Gnome) — MM p.159
+- @ Chapter 11: Rules for 3-D Play ...., — WCC3 p.23
+- \igldl aid 0 — MM p.70
+- _ Dangerous) — MM p.291
+- _Dangerous), — MM p.291
+- A Difference in Perception (side bar) — DS-DP p.44
+- A Druid’s Responsibilities — PHBR13 p.62
+- A Note About Pronouns — PHB p.9
+- A Walking Tour of the Dark Dominion — MENZO-CITY p.6
+- A Well-Defined Economic System — PHBR2 p.119
+- A. Silt Skimmer Travel — DS-SILT-ADV p.23
+- Abdaleem, Silt Priest — DS-SILT p.36
+- ability adjustments — PHB p.27
+- Ability Checks as Saving Throws — DMG p.06
+- Ability Checks as Saving Throws — PHB p.135
+- ability modifiers — PHB p.131
+- Ability Modifiers in Missile Combat — PHB p.131
+- Ability Modifiers in Missile Combat. , — DMG p.62
+- Ability score adjustment — PHBR8 p.77
+- Ability score adjustments — PHBR8 p.77
+- Ability score requirements, by class — PHB p.35
+- Ability Scores — CGR1 p.15
+- Abjuration spells — PHB p.107
+- About This Book (side bar) — DS-DP p.4
+- Absorb Disease — DS-WW p.53
+- Abundance (P Q) — TOM p.112
+- Abyssal Inhabitants ..........+..++- — PS-POC p.18
+- Accantus (Children of the Sea) — MCA4 p.15
+- Accelerate — DS-WW p.76
+- Accelerate Healing (P 3rd) — TOM p.63
+- Acceptance — DS-WW p.148
+- Access, clerics — PHB p.48
+- Access, major/minor — PHB p.47
+- Acid Storm (W 7th) — TOM p.40
+- acquiring new — PHB p.108
+- Acquiring new spells — PHB p.108
+- Acquiring Proficiencies — PHB p.70
+- Acquisition uf Spells Beyand Ist Level — DMG p.41
+- Acting as DM for Zero-Level Characters — GA p.126
+- Actions While Climbing — PHB p.162
+- Activities of Thieves’ Guilds — PHBR2 p.55
+- AD&D® Rules in Space — CGR1 p.100
+- Adaptation (P 3rd) — TOM p.63
+- Adding Neve Proficiencies .........0.00 — DMG p.3
+- Adding the Life Shaped to Your Campaign — DS-PAA p.51
+- Addition (P 4th) — TOM p.74
+- Additional Astronomicals — SJR2 p.53
+- Additional experience cost — PHBR8 p.78
+- Additional Family Structures ..........0......00....0.00000 — OA p.32
+- adjustment for Charisma — PHB p.25
+- adjustment for Strength — PHB p.20
+- adjustment with two weapons — PHB p.127
+- aDMTM oo — DMG p.7
+- Adrenalin Control — DS-WW p.54
+- Advanced Illusion (W 5th) — TOM p.164
+- Advanced Illusion (Wiz 5) — PHB p.209
+- Advanced Locks and Traps — PHBR2 p.111
+- Advanced Martial Arts (Optional) — PHBR15 p.42
+- Adventure Background — DS-SILT-ADV p.3
+- Adventure Overview — DS-SILT-ADV p.4
+- Adventures in Greyhawk — GA p.104
+- Adventuring Guilds ..............- — PHBR2 p.62
+- Aerial Combat (Optional Rule} — DMG p.78
+- Aerial Servant (P 6th) — TOM p.226
+- Aerial Servant (Pr 6) — PHB p.287
+- Affect Normal Fires (W Ist) — TOM p.131
+- Affect Normal Fires (Wiz 1) — PHB p.170
+- African Elephant (Elephant) — MM p.107
+- Age Creature (P 6th) — TOM p.98
+- Age Dragon (P 7th) — TOM p.105
+- Age Object (P Sth) — TOM p.87
+- Age Plant (P 4th) — TOM p.74
+- aging effects — PHB p.33
+- Agriculture: Expanded Rules ..............0.004 — PHBR13 p.22
+- Air Walk (P Sth) — TOM p.221
+- Airboat (W 8th) — TOM p.43
+- Airborne mounts — PHB p.83
+- Airy Water (W 5th) — TOM p.165
+- Airy Water (Wiz 5) — PHB p.209
+- AL-QapimM® Campaign World ............--55 — PHBR8 p.22
+- Alacrity (W 3rd) ............0 — TOM p.24
+- Albino Wyrm (Dragon-Kin) — MCA4 p.28
+- Alignment — CGR1 p.105
+- Alignment as a Teol — DMG p.202
+- Alignment as a World View..00000000.0 — DMG p.28
+- Alignment Combinations — PHB p.65
+- Alignment ol Magical Items... 20000 — DMG p.26
+- alignment restrictions — PHB p.16
+- Alignment Stabilization — DS-WW p.149
+- All Sizes and Shapes ..2220202.0 0 — DMG p.42
+- All-Knowing Eye of Yasmin Sira — BOA p.12
+- All-Round Vision — DS-WW p.33
+- Alter Features — DS-WW p.77
+- Alter Self (W 2nd) — TOM p.139
+- Alter Self (Wiz 2) — PHB p.180
+- Alteration spells — PHB p.107
+- Altering Family Honor .........0 — OA p.00
+- Alternate Reality** (W 3rd) — TOM p.24
+- Alternative Dice-Rolling Methods — PHB p.18
+- Amazon — MCA4 p.4
+- Amazon (Human, Amazon) — MCA4 p.49
+- Amber Blindheim (Blindheim) — MCA4 p.11
+- Amethyst Dragon — MM p.70
+- Ammonite, Golden — MCA4 p.6
+- Ammunition Supply and Ship Combat — WCC1 p.84
+- Amphisbaena (Snake) — MM p.320
+- An All-Ninja Party .......000.ee00 — PHBR15 p.104
+- An Example of Psionic Combat — DS-WW p.37
+- Analyze Balance (P Ist) — TOM p.51
+- Ancient history — PHB p.77
+- Ancient languages — PHB p.82
+- and Light — DMG p.198
+- and missile fire — PHB p.128
+- AND TOHIT ADJUSTMENTS — OA p.42
+- and Weapon Groups — PHBR15 p.30
+- Androsphinx (Sphinx) — MM p.324
+- Anemone, Giant Sea — MCA4 p.7
+- Angler Fish (Fish, Deep) — MCA4 p.34
+- Animal Affinity — DS-WW p.50
+- Animal empathy — PHB p.41
+- Animal Friendship (P Ist) — TOM p.198
+- Animal Friendship (Pr 1) — PHB p.252
+- Animal Growth (P 5th) — TOM p.221
+- Animal Growth (Pr 5) — PHB p.280
+- Animal Growth (W Sth) — TOM p.165
+- Animal Growth (Wiz 5) — PHB p.209
+- Animal handling — PHB p.77
+- Animal Horde (PQ) — TOM p.112
+- Animal identification — PHB p.52
+- Animal sphere — PHB p.49
+- Animal Summoning I (P 4th) — TOM p.216
+- Animal Summoning I (Pr 4) — PHB p.274
+- Animal Summoning II (P 5th) — TOM p.221
+- Animal Summoning II (Pr 5) — PHB p.281
+- Animal Summoning III (P 6th) — TOM p.226
+- Animal Summoning III (Pr 6) — PHB p.287
+- Animal training — PHB p.77
+- Animate Dead (P 3rd) — TOM p.208
+- Animate Dead (Pr 3) — PHB p.265
+- Animate Dead (Wiz 5) — PHB p.210
+- Animate Object — DS-WW p.42
+- Animate Object (P 6th) — TOM p.226
+- Animate Rock (P 7th) — TOM p.230
+- Animate Rock (Pr 7) — PHB p.292
+- Animate Shadow — DS-WW p.42
+- Ankylosaurus (Dinosaur) — MM p.54
+- Ant Lion (Insect) — MM p.204
+- Antelope (Mammal, Herd) — MM p.243
+- Anti-Animal Shell (P 6th) — TOM p.226
+- Anti-Magic Shell (W 6th) — TOM p.173
+- Anti-Plant Shell (P 5th) — TOM p.221
+- Anti-Vermin Barrier (P 1st) — TOM p.51
+- Antianimal Shell (Pr 6) — PHB p.288
+- Antimagic Shell (Wiz 6) — PHB p.220
+- Antipathy-Sympathy (W 8th) — TOM p.188
+- Antipathy-Sympathy (Wiz 8) — PHB p.238
+- Antiplant Shell (Pr 5) — PHB p.281
+- Antlership ..... bees Lee eee — WCC2 p.6
+- Ape, Carnivorous (Mammal) — MM p.241
+- Appendix 1: Avatars in Game Play — DMGR4 p.126
+- Appendix 1: Spell Lists — PHB p.164
+- Appendix 1: Treasure Tables — DMG p.033
+- Appendix 1: Wizard Spells by School — TOM p.149
+- Appendix 1: Zero-Level Characters — GA p.117
+- Appendix 2: Deities and Game Worlds — DMGR4 p.128
+- Appendix 2: Greyhawk Spell List — GA p.127
+- Appendix 2: Notes on Spells — PHB p.168
+- Appendix 2: Priest Spells by Sphere..........- — TOM p.152
+- Appendix 2; Magical Item Tables — DMG p.135
+- Appendix 3: Alphabetical Index of Spells — TOM p.155
+- Appendix 3: Magical kem Descriptions — DMG p.141
+- Appendix 3: Wizard Spells — PHB p.170
+- Appendix 4: Priest Spells — PHB p.252
+- Appendix 5: Wizard Spells by School — PHB p.300
+- Appendix 6: Priest Spells by Sphere — PHB p.302
+- Appendix 7: Spell Index — PHB p.304
+- Appendix A: New Psionic Powers — DS-WW p.65
+- Appendix B: Complete Psionic Powers Index — DS-WW p.73
+- Appendix C: Revised Wild Talent Tables — DS-WW p.94
+- Appendix I: Other Life Shaped Items — DS-PAA p.110
+- Appendix II DARK SUN® Magical Item Tables — DS-PAA p.115
+- Appendix: Collected Tables and Charts — DMGR8 p.127
+- Appendix: Inspirational Reading — WCC1 p.94
+- Approaching the Ruins — DS-SILT p.28
+- Aratha (Insect) .... 2.2.2 — MM p.204
+- Arborea's Inhabitants — PS-POC p.38
+- area of effect — PHB p.168
+- Areas of Interest — DS-SILT p.47
+- Armed and Armored Opponents — PHBR15 p.59
+- Armor and Acrobatic Proficiencies — PHBR2 p.114
+- Armor and Thief Skills — PHBR2 p.115
+- Armor Rating and Saving Throws — WCC1 p.60
+- Armor, bard restrictions — PHB p.58
+- arrange as lesired). 0. 0.00..0.00222.00-2-5 — DMG p.10
+- Artistic ability — PHB p.79
+- Ascomoid (Fungus) — MM p.120
+- Asking... 000006 — DMG p.7
+- Asperii oe Deep Fish (Fish, Deep) — MCA4 p.34
+- Aspis (Insect). ...........< — MM p.204
+- Assassin Bug (Insect) — MM p.204
+- Astereater (Beholder) — MM p.26
+- Astral Projection — DS-WW p.68
+- Astral Spell (P 7th) — TOM p.231
+- Astral Spell (Pr 7) — PHB p.293
+- Astral Spell (Wiz 9) — PHB p.245
+- Astral Window (P 3rd) — TOM p.63
+- Athasian Dolphin (Dolphin, Athasian) — MCA4 p.24
+- Athasian Fish (Fish, Athasian) — MCA4 p.32
+- Athasian Giant (Giant, Crag)... ..- — MCA4 p.41
+- Atomie (Sprite) — MM p.328
+- Atonement (P Sth) — TOM p.221
+- attack adjustment — PHB p.20
+- Attacking With Charmed Creatures — DMG p.63
+- Attacking with Two Weapons — PHB p.127
+- Attacking Without Killing — PHB p.128
+- Attacking Without Killing 00000000000 — DMG p.59
+- Attitudes of the Law — PHBR2 p.68
+- Audible Glamer (W Ist) — TOM p.131
+- Audible Glamer (Wiz 1) — PHB p.170
+- Augmentation I (W 3rd) — TOM p.25
+- Augmentation II (W 6th) — TOM p.37
+- Augury (P 2nd) — TOM p.203
+- Aura Alteration — DS-WW p.93
+- Aura of Comfort (P 2nd) — TOM p.56
+- Aura of protection, paladin — PHB p.39
+- Aura Sight — DS-WW p.28
+- Automatic death — PHB p.141
+- Aversion — DS-WW p.79
+- Avoidance (W Sth) — TOM p.165
+- Avoidance (Wiz 5) — PHB p.210
+- Axe of the Dwarvish Lords — BOA p.17
+- Axe of the Emperors — BOA p.19
+- Azmyth (Bat) — MM p.15
+- B. Silt Pirate Menace — DS-SILT-ADV p.25
+- Baboon, Wild (Mammal) — MM p.241
+- Background of Interesting Conflicts — PHBR2 p.121
+- Backpack ............0.0..0.2000005 — MAGENC1 p.26
+- Badger (Mammal) — MM p.241
+- Baervan Wildwanderer — DMGR4 p.34
+- Ballistic Attack — DS-WW p.42
+- Banderlog (Mammal) — MM p.241
+- Banishment — DS-WW p.64
+- Banishment (W 7th) — TOM p.182
+- Banishment (Wiz 7) — PHB p.232
+- Baravar Cloakshadow — DMGR4 p.34
+- bard influence — PHB p.59
+- bard spell book — PHB p.58
+- Barge of Ptah (Battle Barge) — WCC2 p.8
+- Barkskin (P 2nd) — TOM p.203
+- Barracuda (Fish) — MM p.117
+- Barrier of Retention (P Sth) — TOM p.88
+- Barth Kin). 20cc1022-525 — MM p.12
+- Basic Encumbrance — PHB p.102
+- Basic Storylines for Thief Campaigns — PHBR2 p.122
+- Bastard sword — PHB p.99
+- Bat, Deep — FOR2 p.113
+- Beacon lantern — PHB p.93
+- Beast Mastery — DS-WW p.149
+- Beastfriend ....-..6.....04 — PHBR13 p.28
+- Beginning Character Levels 00200000 — DMG p.2
+- Beholder Mage — MM p.26
+- Belaborment (Wiz 5) — PHB p.215
+- Benefits of Guild Membership — PHBR2 p.51
+- Berronar Truesilver — DMGR4 p.28
+- bette eee ees — WCC2 p.53
+- BEYOND 9TH — DMG p.23
+- Beyond this Adventure — DS-SILT-ADV p.3
+- Bhaergala (Mammal) — MM p.241
+- Bigby’s Clenched Fist (W 8th) — TOM p.188
+- Bigby’s Clenched Fist (Wiz 8) — PHB p.239
+- Bigby’s Crushing Hand (Wiz 9) — PHB p.247
+- Bigby’s Forceful Hand (W 6th) — TOM p.173
+- Bigby’s Forceful Hand (Wiz 6) — PHB p.221
+- Bigby’s Grasping Hand (Wiz 7) — PHB p.232
+- Bigby’s Interposing Hand (Wiz 5) — PHB p.210
+- Binding (W 8th) — TOM p.188
+- Biofeedback — DS-WW p.55
+- Bird Maiden (Swanmay) — MM p.334
+- Blackdog’s Frigate Infirmary — WCC1 p.38
+- Blackjammer's Cutlass — BOA p.24
+- Blacksmithing — PHB p.79
+- Blade Barrier (P 6th) — TOM p.227
+- Blade Barrier (Pr 6) — PHB p.288
+- Bledrudeam (Vaati) — MCA4 p.85
+- Blessed Abundance (P 5th) — TOM p.88
+- Blessed Warmth (P 4th) — TOM p.75
+- Blind-fighting — PHB p.79
+- Blindness (W 2nd) — TOM p.140
+- Blindness (Wiz 2) — PHB p.181
+- Blink Dog (Dog) — MM p.57
+- Bloodoath .................eee — PHBR8 p.52
+- Bludgeoning weapons — PHB p.120
+- Boar, Wild (Mammal) — MM p.241
+- Body Clock (P 4th) — TOM p.75
+- Body Control — DS-WW p.55
+- Body Equilibnum — DS-WW p.55
+- Body Weaponry — DS-WW p.57
+- Bog Mummy (Mummy)............- — MCA4 p.57
+- Bone Reading — DS-WW p.67
+- bonus hit points — PHB p.21
+- Bonus spells for priests — PHB p.23
+- Bonus spells for specialists — PHB p.45
+- Bonus to hit, bow .,,,..-----++--- — PHBR8 p.76
+- Boobrie (Bird).............-- 27 = Cyclops (Giant) — MM p.133
+- Book with No End — BOA p.25
+- Boulder field — DS-IT-CMD p.4
+- Boulders as Missile Weapons — DMG p.63
+- Bowyer/fletcher — PHB p.80
+- Brain Collector (aka Neh-thalggu) — MCA4 p.58
+- Brain Coral (Coral)..............005 — MCA4 p.21
+- Brain, Flying (Grell). ......, — MM p.173
+- Branch Portraits — PHBR13 p.10
+- Breath of Life (P 7th) — TOM p.105
+- Breeding of Monsters & Slave Races — SB p.22
+- Brigandine armor — PHB p.99
+- Bronze plate mail — PHB p.100
+- Brood Gibberling (Gibberling) — MCA4 p.42
+- Brown Dragon — MM p.80
+- Buffalo (Mammal, Herd) — MM p.243
+- Building Better Locks — PHBR2 p.111
+- Bullseye lantern — PHB p.93
+- Bumblebee (Insect) — MM p.204
+- Burning Hands (W Ist) — TOM p.131
+- Burning Hands (Wiz 1) — PHB p.170
+- Buying Magical liems — DMG p.83
+- c cere eee e ees 53 | Table 8S: GEM TABLE.................0 — DMG p.134
+- C. Jessix and the Loyal — DS-SILT-ADV p.12
+- Calculating Success — PHB p.160
+- Call Lightning (P 3rd) — TOM p.209
+- Call Lightning (Pr 3) — PHB p.266
+- Call Upon Faith (P Ist) — TOM p.51
+- Call Woodland Beings (P 4th) — TOM p.216
+- Call Woodland Beings (Pr 4) — PHB p.274
+- Callarduran Smoothhands — DMGR4 p.71
+- Caller in Darkness — DS-SILT-MC p.4
+- Calling a war horse — PHB p.39
+- Calm Chaos (P 2nd) — TOM p.56
+- Camel (Mammal, Herd) — MM p.35
+- Camouflage Clothing — PHBR2 p.94
+- Campaign Design — CGR1 p.97
+- Cannibalize — DS-WW p.97
+- Cantrip (W Ist) — TOM p.131
+- Carapace — DS-WW p.143
+- Care of Animals.......... Cee eenuee — DMG p.123
+- Carnivorous Ape (Mammal) — MM p.241
+- Carp, Giant (Fish) — MM p.117
+- Carrion Crawler — MM p.35
+- Casharin (Beholder) — MM p.26
+- Casting spells — PHB p.111
+- casting times — PHB p.168
+- Cattle (Mammal, Herd) — MM p.243
+- Cause Decay — DS-WW p.57
+- Cause Sleep — DS-WW p.77
+- Celebration of birth — PHBR8 p.50
+- Celebration of marriage — PHBR8 p.52
+- Cell Adjustment — DS-WW p.57
+- Cerebral Vampire (Vampire) — MCA4 p.88
+- Chain Contingency (W 9th) — TOM p.45
+- Chain Lightning (W 6th) — TOM p.173
+- Chain Lightning (Wiz 6) — PHB p.221
+- Chameleon Power — DS-WW p.58
+- Champion's Strength (P 5th) — TOM p.88
+- chance of spell failure — PHB p.23
+- Change Self (W Ist) — TOM p.132
+- Change Self (Wiz 1) — PHB p.171
+- Change. 00.0.0 — DMG p.28
+- Changestaff (P 7th) — TOM p.231
+- Changestaff (Pr 7) — PHB p.293
+- Changing Alignment — PHB p.69
+- Changing Campaign Styles — DMG p.20
+- Chant (P 2nd).............5 — TOM p.203
+- Chaos Shield** (W 2nd) — TOM p.21
+- Chaotic Combat (P 4th) — TOM p.75
+- Chaotic Command (P 5th) — TOM p.89
+- Chaotic Sleep (P 4th) — TOM p.76
+- Chapter 11: Encounters — PHB p.146
+- Chapter 11: Using Specialists — DMGR8 p.120
+- Chapter 13: Vision and Light — PHB p.154
+- Chapter 141 Time and Movement — DMG p.121
+- Chapter 14: Time and Movement — PHB p.156
+- Chapter 15: A DM's Miscellany — DMG p.129
+- Chapter 1: How to Use Tome of Magic — TOM p.3
+- Chapter 1: Payer Character Abillty Scores — DMG p.9
+- Chapter 1: Player Character Ability Scores — PHB p.18
+- Chapter 1: Role-Playing Thieves — PHBR2 p.7
+- Chapter 2: Cap’n Gyudd’s Spacefaring Gear — WCC1 p.11
+- Chapter 2: Player Character Races — PHB p.26
+- Chapter 2: Proficiencies — PHBR2 p.16
+- Chapter 2; Player Character Races — DMG p.44
+- Chapter 3: Player Character Classes — PHB p.34
+- Chapter 3: Shinobi, Spies, and Killers — PHBR15 p.23
+- Chapter 3: Spacefleets of the Vold — WCC1 p.18
+- Chapter 3: Thief Kits — PHBR2 p.22
+- Chapter 4: Alignment — PHB p.64
+- Chapter 4: Magical Items. ..........0-s0000008 — TOM p.123
+- Chapter 4: Ship Building Companies — WCC1 p.34
+- Chapter 4: Thieves’ Guild — PHBR2 p.51
+- Chapter 5: Proficiencies (Optional) — PHB p.70
+- Chapter 5: Proficlencies (Optional) — DMG p.30
+- Chapter 5: Ship Construction — WCC1 p.59
+- Chapter 5: Tools of the Trade — PHBR15 p.62
+- Chapter 6: Country and Clan — PHBR15 p.88
+- Chapter 6: Moacy and Equipment — DMG p.32
+- Chapter 6: Money and Equipment — PHB p.88
+- Chapter 6: Ship Improvements — WCC1 p.68
+- Chapter 7: New Magical Items — WCC1 p.75
+- Chapter 7: New Rules for Thieves — PHBR2 p.111
+- Chapter 7: Playing the Ninja — PHBR15 p.99
+- Chapter 8: Campaigning the Ninja — PHBR15 p.105
+- Chapter 8: Experience — PHB p.116
+- Chapter 8: The Thief Campaign — PHBR2 p.116
+- Chapter 9: Combat — DMG p.00
+- Chapter 9: Examples ..........00008 — PHBR15 p.119
+- Chapter Eight: Psionic Items — DS-WW p.62
+- Chapter Five: Mental Combat — DS-WW p.32
+- Chapter Five: Menzoberranzan—The Heart of Darkness — MENZO-ADV p.46
+- Chapter Five: The Ruins Below — DS-SILT p.58
+- Chapter Four: DARK SUN® Magical Items — DS-PAA p.92
+- Chapter Four: Proficiencies — DS-WW p.27
+- Chapter Four: The Ruins Above — DS-SILT p.37
+- Chapter Four: To the City of the Dark Elves — MENZO-ADV p.39
+- Chapter One: GiustenalÆs History — DS-SILT p.5
+- Chapter One: Masters of the Way — DS-WW p.5
+- Chapter One: Starting the Adventure — MENZO-ADV p.4
+- Chapter One: The Creation of Elves — PHBR8 p.8
+- Chapter Seven: Meditation and Research — DS-WW p.56
+- Chapter Seven: The Death of Elves ........-..+5 — PHBR8 p.60
+- Chapter Six: Dregoth and the Dray — DS-SILT p.88
+- Chapter Six: The Disciplines — DS-WW p.37
+- Chapter Six: The Stand of House Millithor — MENZO-ADV p.55
+- Chapter Ten: Character Creation and Kits — PHBR8 p.76
+- Chapter Three: Outside Giustenal — DS-SILT p.28
+- Chapter Three: Physical Attributes — PHBR8 p.30
+- Chapter Three: Psionicist Character Kits — DS-WW p.22
+- Chapter Three: Rhul-tal Life Shaped Artifacts — DS-PAA p.76
+- Chapter Two: Giustenal Environs — DS-SILT p.10
+- Chapter Two: Journey into the Underdark — MENZO-ADV p.12
+- Chapter Two: Life-Shaped Items — DS-PAA p.46
+- Chapter Two: Variations on a Theme — PHBR8 p.12
+- Character classes by race — PHB p.16
+- Character Classes in Your Campaign © — DMG p.20
+- Character classes: Assassin & Monk — SB p.72
+- Character Strategy — PHBR13 p.69
+- Charging an Opponent — PHB p.128
+- Charging an Opponent. .., — DMG p.59
+- charging penalty — PHB p.128
+- Chariot of Sustarre (P 7th) — TOM p.231
+- Chariot of Sustarre (Pr 7) — PHB p.294
+- Charm Monster (W 4th) — TOM p.154
+- Charm Monster (Wiz 4) — PHB p.198
+- Charm Person (W Ist) — TOM p.132
+- Charm Person (Wiz 1) — PHB p.171
+- Charm Person or Mammal (Pr 2) — PHB p.258
+- Charm Plants (W 7th) — TOM p.183
+- Charm Plants (Wiz 7) — PHB p.232
+- Cheetah (Cat, Great) — MM p.36
+- Chemical Simulation — DS-WW p.58
+- Children of the Sea — MCA4 p.15
+- Chill Touch (W Ist) — TOM p.132
+- Chill Touch (Wiz 1) — PHB p.172
+- Chipmunk (Mammal, Small) — MM p.244
+- Choose Future (P 3rd) — TOM p.64
+- Circle of power — PHB p.39
+- Circle of Privacy (P 4th) — TOM p.76
+- Circle of Sunmotes (PQ) — TOM p.112
+- Clairaudience — DS-WW p.30
+- Clairaudience (W 3rd) — TOM p.147
+- Clairaudience (Wiz 3) — PHB p.190
+- Clairvoyance — DS-WW p.30
+- Clairvoyance (W 3rd) — TOM p.147
+- Clairvoyance (Wiz 3) — PHB p.190
+- Clangeddin Silverbeard — DMGR4 p.28
+- Class Abilities and Proficiences ..............- — GA p.120
+- Class Ability Score Requirements — PHB p.35
+- class restrictions — PHB p.16
+- Class Restrictions and Level Limits — CGR1 p.16
+- Class Restrictions and Level Limits — PHB p.27
+- Class, Level, and the Comman Man — DMG p.17
+- Classes, by race — PHB p.16
+- Clay Golem (Golem, Lesser) — MM p.167
+- Clear Path (P 5th) — TOM p.89
+- cleric restrictions — PHB p.48
+- Climbing the Walls — DS-SILT p.41
+- Cloak Clasp — MAGENC1 p.0
+- Cloak of Bravery (P 4th) — TOM p.216
+- Cloak of Bravery (Pr 4) — PHB p.274
+- Clockwork Horror — MCA4 p.17
+- Clockwork Horror ...............-5 — MCA4 p.17
+- Clockwork Swordsman — MCA4 p.19
+- Cloud of Purification (P 5th) — TOM p.89
+- Cloudkill (W 5th) — TOM p.166
+- Cloudkill (Wiz 5) — PHB p.212
+- Codex of the Infinite Planes — BOA p.27
+- Coffin Shell Creature (aka Carapace) — MCA4 p.14
+- Cognitive Trance — DS-WW p.90
+- Coin of Jisan the Bountiful — BOA p.28
+- Color Spray (W lst) — TOM p.132
+- Color Spray (Wiz 1) — PHB p.172
+- Combat — CGR1 p.115
+- Combat (Tournament Rule) — DMG p.77
+- Combat and Encounters — PHB p.121
+- Combat and Encounters ....00000..0..0.04 — DMG p.33
+- Combat Mind — DS-WW p.33
+- Coming From the D&D® Game — PHB p.8
+- Command (P Ist) — TOM p.199
+- Command Words (Optional Rule) — DMG p.151
+- Commanding undead — PHB p.137
+- Common tongue — PHB p.27
+- Commune (P Sth) — TOM p.222
+- Commune with Nature (Pr 5) — PHB p.281
+- Complete Fighter’s Handbook — PHB p.9
+- Complete Healing — DS-WW p.50
+- Complete Thief’s Handbook — PHB p.9
+- Composite bow — PHB p.96
+- Composite)..........5 — MM p.105
+- Comprehend Languages (Wiz 1) — PHB p.172
+- Compulsive Order (P 4th) — TOM p.76
+- Con adjustment — PHB p.21
+- Conceal Thoughts — DS-WW p.80
+- Concealed and Secret Doors — DMG p.130
+- Concentrate Water — DS-WW p.141
+- Cone of Cold (W Sth) — TOM p.166
+- Cone of Cold (Wiz 5) — PHB p.212
+- Conformance (P Q) — TOM p.113
+- Confusion (P 7th) — TOM p.231
+- Confusion (W 4th) — TOM p.154
+- Confusion (Wiz 4) — PHB p.198
+- Conjuration/summoning spells — PHB p.107
+- Conjure Animals (P 6th) — TOM p.227
+- Conjure Animals (Pr 6) — PHB p.288
+- Conjure Animals (W 6th) — TOM p.174
+- Conjure Animals (Wiz 6) — PHB p.221
+- Conjure Earth Elemental (Pr 7) — PHB p.294
+- Conjure Elemental (W 5th) — TOM p.166
+- Conjure Elemental (Wiz 5) — PHB p.212
+- Conjure Fire Elemental (P 6th) — TOM p.227
+- Conjure Fire Elemental (Pr 6) — PHB p.288
+- Consequence (P 5th) — TOM p.89
+- Constitution Saving Throw Bonuses — PHB p.28
+- Constrictor (Snake) — MM p.320
+- Constrictor, Mahogany (Snake) — MCA4 p.74
+- construction — PHB p.79
+- construction — PHB p.80
+- Constructs and Harbingers — DS-WW p.32
+- Contact Other Plane (W 5th) — TOM p.167
+- Contact Other Plane (Wiz 5) — PHB p.212
+- Contagion (W 4th) — TOM p.155
+- Contagion (Wiz 4) — PHB p.199
+- Contingency (W 6th) — TOM p.174
+- Contingency (Wiz 6) — PHB p.221
+- Continual Light (P 3rd) — TOM p.209
+- Continual Light (Pr 3) — PHB p.266
+- Continual Light (W 2nd) — TOM p.140
+- Continual Light (Wiz 2) — PHB p.181
+- Control Body — DS-WW p.43
+- Control Flames — DS-WW p.43
+- Control Light — DS-WW p.44
+- Control Sound — DS-WW p.44
+- Control Undead (W 7th) — TOM p.183
+- Control Undead (Wiz 7) — PHB p.232
+- Control Weather (P 7th) — TOM p.232
+- Control Weather (Pr 7) — PHB p.294
+- Control Weather (W 6th) — TOM p.174
+- Control Weather (Wiz 6) — PHB p.222
+- Control Wind — DS-WW p.44
+- Control Winds (Pr 5) — PHB p.282
+- Control] Winds (P Sth) — TOM p.222
+- Controlling Limbo — PS-POC p.64
+- Controlling the Money Supply 000000000 — DMG p.32
+- Convention Games — WCC3 p.0
+- Convergence — DS-WW p.97
+- Convincing an NPC to Help ....... 2 — DMG p.113
+- Cooshee (Mammal) — MM p.241
+- Copper Dragon,.....,--...- — MM p.77
+- Copper Horror (Clockwork Horror) — MCA4 p.17
+- Copying fram Spell Boaks | 000006 — DMG p.4
+- Corellon Larethian — DMGR4 p.21
+- Corruption of Followers — PS-POC p.17
+- Cosmic Awareness — DS-WW p.65
+- Cost and Availability of Equipment — PHBR2 p.102
+- Cost of Specialization — PHB p.73
+- Courage (P 1st).i.25 sacsasian — TOM p.52
+- Court Proficiencies .........00 — OA p.0
+- cover and concealment — PHB p.132
+- Create Campsite (P 3rd) — TOM p.64
+- Create Food & Water (P 3rd) — TOM p.209
+- Create Food & Water (Pr 3) — PHB p.266
+- Create Holy Symbol (P 2nd) — TOM p.57
+- Create Object — DS-WW p.38
+- Create Sound — DS-WW p.46
+- Create Water (P I1st) — TOM p.199
+- Create Water (Pr 1) — PHB p.253
+- Creating a New Style: Basics — PHBR15 p.47
+- Creating a New Style: Weapons — PHBR15 p.48
+- Creating Magical Items — BOA p.107
+- Creating New Kits — CGR1 p.56
+- Creating New Psionic Powers — DS-WW p.60
+- Creating Other Magical Items ...--. 0.0 — DMG p.87
+- Creation sphere — PHB p.50
+- Creatures and Magical Items — DMG p.83
+- Creatures with Natural Armor Classes — PHB p.102
+- Creatures, combat — PHB p.131
+- Creeping Doom (P 7th) — TOM p.232
+- Creeping Doom (Pr 7) — PHB p.295
+- creer reeee 109 | 29: Grappling Success — PHBR2 p.95
+- Criosphinx (Sphinx) — MM p.324
+- Critical Hits (Optional Rulebo.o0. 0 — DMG p.61
+- Cromlin Locations — DS-SILT p.16
+- cross-country — PHB p.158
+- Cross-Country Movement — PHB p.158
+- Crowds, bard influence — PHB p.59
+- Crushing Walls (P 6th) — TOM p.98
+- Crustacean, Giant .........- — MM p.50
+- Cryohydra (Hydra) — MM p.200
+- Cryokinesis — DS-WW p.72
+- Crypt Thing ...-..2...02.40 — MM p.51
+- Crystal of the Ebon Flame — BOA p.29
+- Crystal Ooze — MM p.278
+- Crystalbrittle (W 9th) — TOM p.194
+- Crystalbrittle (Wiz 9) — PHB p.247
+- Cultural Considerations — PHBR2 p.117
+- Cure Blindness or Deafness (Pr 3) — PHB p.266
+- Cure Critical Wounds (P 5th) — TOM p.222
+- Cure Critical Wounds (Pr 5) — PHB p.282
+- Cure Disease (P 3rd) — TOM p.209
+- Cure Disease (Pr 3) — PHB p.267
+- Cure Light Wounds (P Ist) — TOM p.199
+- Cure Light Wounds (Pr 1) — PHB p.253
+- Cure Serious Wounds (P 4th) — TOM p.217
+- Cure Serious Wounds (Pr 4) — PHB p.275
+- Cutters, Files and hacksaws — PHBR2 p.92
+- D. Caller in Darkness I — DS-SILT-ADV p.31
+- D. Conclusion and Beyond — DS-SILT-ADV p.64
+- D. Invaders Among Us — DS-SILT-ADV p.54
+- Daily Food and Lodging — PHB p.90
+- Daily Life in Menzoberranzan — MENZO-CITY p.10
+- Dakon (Mammal) — MM p.241
+- Damaging Equipment... 02.02 — DMG p.38
+- Damaging Psionic Items — DS-WW p.63
+- Dancing Lights (W Ist) — TOM p.133
+- Dancing Lights (Wiz 1) — PHB p.172
+- Danger Sense — DS-WW p.33
+- Dangerous). .......--...+ — MM p.291
+- Dark Elf (Elf, Drow) — MM p.112
+- Dark Elven Society — FOR2 p.13
+- Dark Naga (Naga, Dark) — MM p.267
+- DARK SUN® Campaign World — PHBR8 p.23
+- Darkness or light ....------ — PHBR8 p.105
+- Darkness, 15’ Radius (W 2nd) — TOM p.140
+- Darkness, 15’ Radius (Wiz 2) — PHB p.181
+- Deafness (W 2nd) — TOM p.140
+- Death Field — DS-WW p.52
+- Death Fog (W 6th) — TOM p.175
+- Death Fog (Wiz 6) — PHB p.222
+- Death From Massive Damage — PHB p.141
+- Death From Poison — PHB p.141
+- Death Kiss (Beholder) — MM p.21
+- Death Kiss (Bleeder), — MM p.21
+- Death Knife... ............0.00005 — PHBR2 p.100
+- Death of a Sorcerer-King — DS-SILT p.3
+- Death Spell (W 6th) — TOM p.175
+- Death Spell (Wiz 6) — PHB p.222
+- Death trom Massive Damage — DMG p.75
+- Death Worm (Necrophidius) — MM p.170
+- Debbi (Mammal) — MM p.241
+- Deeppockets (W 2nd) — TOM p.140
+- Deeppockets (Wiz 2) — PHB p.182
+- defensive adjustment — PHB p.20
+- Defensive Harmony (P 4th) — TOM p.77
+- Defiled and Cursed Groves — PHBR13 p.115
+- Defilement Versus Preservation — DS-DP p.10
+- Definition of Critical Hit Effects — WCC3 p.17
+- Deinonychus (Dinosaur) — MM p.54
+- Delayed Blast Fireball (W 7th) — TOM p.183
+- Delayed Blast Fireball (Wiz 7) — PHB p.233
+- Delivery Service — MAGENC1 p.52
+- Delude (W 3rd) — TOM p.148
+- Demand (W 8th) — TOM p.189
+- Demi-Shadow Magic (W 6th) — TOM p.175
+- Demihumans, Cities, and Guilds ....., — PHBR2 p.14
+- Demishadow Magic (Wiz 6) — PHB p.223
+- Demishadow Monsters (Wiz 5) — PHB p.213
+- Demon, Sea (Sea Demon)...........- — MCA4 p.62
+- Denizens of the Planes .............2 — PS-POC p.8
+- Denizens of the Styx — PS-POC p.84
+- Depopulate at Your Own Risk. .... 2 — DMG p.109
+- Depths — FOR2 p.109
+- Description of Magical Items — PHBR2 p.104
+- descriptions — PHB p.99
+- descriptions — PHB p.96
+- Desert Druid — PHBR13 p.12
+- Designing a Thieves’ Guild — PHBR2 p.67
+- Designing an Artifact or Relic — DMG p.20
+- Detailed and Varied NPCs — PHBR2 p.118
+- Detect Charm (P 2nd) — TOM p.204
+- Detect Charm (Pr 2) — PHB p.259
+- Detect Evil (P Ist) — TOM p.199
+- Detect Evil (Pr 1) — PHB p.253
+- Detect Evil (W 2nd) — TOM p.140
+- Detect Evil (Wiz 2) — PHB p.182
+- Detect evil, paladin — PHB p.38
+- Detect Invisibility (W 2nd) — TOM p.141
+- Detect Invisibility (Wiz 2) — PHB p.182
+- Detect Lie (P 4th) — TOM p.217
+- Detect Magic (P Ist) — TOM p.199
+- Detect Magic (Pr 1) — PHB p.253
+- Detect Magic (W Ist) — TOM p.133
+- Detect Magic (Wiz 1) — PHB p.172
+- Detect Poison (P Ist) — TOM p.199
+- Detect Poison (Pr 1) — PHB p.254
+- Detect Scrying (W 3rd) — TOM p.155
+- Detect Scrying (Wiz 4) — PHB p.199
+- Detect Snares & Pits (Pr 1) — PHB p.254
+- Detect Undead (W Ist) — TOM p.133
+- Detect Undead (Wiz 1) — PHB p.173
+- Detecting /Identifying Magical Items — DMGR8 p.30
+- Detecting Alignment.......-.0....- — DMG p.27
+- Detecting Invisible C reatures.... 0 — DMG p.120
+- Detection — DS-WW p.66
+- Detection Resistance — PHBR2 p.104
+- Determining Guildmembers — PHBR2 p.79
+- Determining Research Time......0 — DMG p.44
+- Developing the Thieves’ Guild — PHBR2 p.51
+- Dexterity adjustment — PHB p.20
+- Diamond Golem (Golem, Gemstone) — MCA4 p.44
+- Dicing for Marale . 2.20.2 — DMG p.71
+- Dilation I (W 4th) — TOM p.28
+- Dimension Blade — DS-WW p.81
+- Dimension Door (W 4th) — TOM p.155
+- Dimension Door (Wiz 4) — PHB p.199
+- Dimension Walk — DS-WW p.69
+- Dimensional Door — DS-WW p.69
+- Dimensional Folding (P 4th) — TOM p.77
+- Dimensional Screen — DS-WW p.81
+- Diplodocus (Dinosaur) — MM p.54
+- Direction sense — PHB p.80
+- Director (Beholder) — MM p.25
+- Disarming © — OA p.000
+- Disbelief (P 6th) — TOM p.99
+- Discretionary points — PHB p.55
+- Disguise (P Sth) — TOM p.90
+- Disintegrate — DS-WW p.40
+- Disintegrate (W 6th) — TOM p.175
+- Dismissal (W 5Sth) — TOM p.167
+- Dismissal (Wiz 5) — PHB p.213
+- Dispel Evil (P 5th) — TOM p.222
+- Dispel Evil (Pr 5) — PHB p.282
+- Dispel Magic (P 3rd) — TOM p.210
+- Dispel Magic (Pr 3) — PHB p.267
+- Dispel Magic (W 3rd) — TOM p.148
+- Dispel Magic (Wiz 3) — PHB p.191
+- Displacement — DS-WW p.58
+- Disrupted spells — PHB p.111
+- Dissension’s Feast (P 2nd) — TOM p.57
+- Distance Distortion (W 5th) — TOM p.167
+- Distance Distortion (Wiz 5) — PHB p.213
+- Distance, encounter — PHB p.148
+- Distinctiveappearance — PHBR8 p.83
+- Dividing and Storing Treasure — PHB p.145
+- Divination (P 4th) — TOM p.217
+- Divination (Pr 4) — PHB p.275
+- Divination Enhancement 4 — TOM p.28
+- Divine Inspiration (P 7th) — TOM p.106
+- DMing Encounters............-....- — DMG p.101
+- Doffing armor — PHB p.101
+- Dolphin (Athasian) — MCA4 p.24
+- Domination — DS-WW p.74
+- Domination (Wiz 5) — PHB p.214
+- Donning armor — PHB p.101
+- Doomsphere (Beholder) — MM p.26
+- Double Paces — DS-WW p.59
+- Dracons — CGR1 p.16
+- Dragon Beetle — DS-SILT-MC p.6
+- Dragon Rock — SJR2 p.46
+- Dragon Turtle .............0 — MM p.88
+- Dragon, Deep — FOR2 p.115
+- Dragon, General.........: — MM p.63
+- Dragon-Kin, Albino Wyrm — MCA4 p.28
+- Dragonbane (P 6th) — TOM p.99
+- DRAGONLANCE® Campaign World — PHBR8 p.24
+- Drawmij’s Instant Summons (Wiz 7) — PHB p.233
+- Dray and Visitors from the Surface — DS-SILT p.94
+- Dream Travel — DS-WW p.70
+- DregothÆs Death and Undeath — DS-SILT p.8
+- DregothÆs Palace — DS-SILT p.51
+- DregothÆs Plans: Godhood and Revenge — DS-SILT p.87
+- DregothÆs Templars — DS-SILT p.86
+- drinking a potion — PHB p.122
+- Drow (Dark) — MM p.112
+- Drow Cities of the Underdark — MENZO-CITY p.3
+- Drow Craftwork — FOR2 p.87
+- Drow Magical Items — FOR2 p.69
+- Drow Nomenclature — FOR2 p.96
+- Drow Religion — FOR2 p.20
+- Drow Spells — FOR2 p.49
+- Druid Characters — PHBR13 p.4
+- Druid Organization — PHB p.52
+- druid restrictions — PHB p.51
+- Druidic Branches — PHBR13 p.8
+- Druidic Faith — PHBR13 p.58
+- Druidic History ..........- — PHBR13 p.56
+- Druidic Organization — PHBR13 p.4
+- Dual-Class Benefits and Restrictions — PHB p.62
+- Dual-class characters — PHB p.61
+- Dugmaren Brightmantle — DMGR4 p.29
+- Duo-Dimension — DS-WW p.82
+- Duo-Dimension (W 7th) — TOM p.184
+- Duo-Dimension (Wiz 7) — PHB p.233
+- Durdlan Silverpalm, Master Fence — PHBR2 p.8
+- Dust Devil (P 2nd) — TOM p.204
+- Dust Skeleton (Skeleton) — MCA4 p.73
+- Dwarf, Cursed Dead — DS-SILT-MC p.12
+- e eae — SJ-CONC p.63
+- e ene e nee sees 2 — SJ-CONC p.69
+- E The Village of Cromlin — DS-SILT-ADV p.18
+- Earthquake (Pr 7) — PHB p.295
+- eas — WCC1 p.81
+- Easy March (P Sth) — TOM p.90
+- Ectoplasmic Form — DS-WW p.59
+- Edition Druids — PHBR13 p.119
+- ee eee eens eee ett enee — SJ-CONC p.60
+- ee ene — SJ-CONC p.49
+- eee — DMG p.108
+- eee eee — SJ-CONC p.70
+- eee een eens — SJ-CONC p.16
+- eee ees — SJ-CONC p.53
+- eee ene — WCC2 p.33
+- een eceas — WCC1 p.88
+- een ene — SJ-CONC p.18
+- eens — DMG p.413
+- ees ese ee — MM p.336
+- Effects of Encumbrance — PHB p.105
+- Effects of Magic Resistance — DMG p.66
+- Effects of Magic Resistance — PHB p.136
+- Effects of Specialization — PHB p.73
+- Effects of Surprise — PHB p.148
+- Effects of Weapon Hits ....- — DMG p.68
+- Effects of Weapon Proficiencies — PHB p.72
+- Effects ol Changing Alignment — DMG p.28
+- Efreeti (Genie}) — MM p.126
+- Eighth-Level Spells — PHB p.238
+- Eilistraee — FOR2 p.21
+- Elder Orb (Beholder) — MM p.26
+- Electric Eel (Fish) — MM p.117
+- Electric Ray (Fish, Tropical) — MCA4 p.36
+- Electric Ray | (Yugoloth/Gacholoth) | — MCA4 p.93
+- Electrum Horror (Clockwork Horror) — MCA4 p.17
+- Elemental Aura (W 9th) — TOM p.46
+- Elemental Composition — DS-WW p.74
+- Elemental Forbiddance (P 5th) — TOM p.91
+- Elemental sphere — PHB p.50
+- Elemental Swarm (P Q) — TOM p.113
+- Elven Cat (Cat, Small) — MM p.38
+- Elves of the Great Sea ...........-4 — PHBR8 p.29
+- Elves of the Sea of the Fallen Stars — PHBR8 p.29
+- elves’ bonuses — PHB p.29
+- elves’ resistance — PHB p.29
+- Emerald Dragon,,.........., — MM p.72
+- Emerald Golem (Golem, Gemstone) — MCA4 p.44
+- Emotion (W 4th) — TOM p.155
+- Emotion Control (P 3rd) — TOM p.65
+- Emotion Perception (P 2nd) — TOM p.58
+- Emotion Read (P Ist) — TOM p.52
+- Empathy with animals — PHB p.41
+- Employing Hirelings ..............- — DMG p.109
+- Enchant an Item (W 6th) — TOM p.175
+- Enchant an Item (Wiz 6) — PHB p.223
+- Enchanted Weapon (W 4th) — TOM p.157
+- Enchanted Weapon (Wiz 4) — PHB p.200
+- Enchantment/charm spells — PHB p.107
+- Encounter Distance — PHB p.148
+- Encounter Options — PHB p.148
+- ENCOUNTER TABLES BY TERRAIN TYPE — OA p.114
+- encumbrance — PHB p.105
+- Encumbrance and Mounts — PHB p.102
+- Endure Cold/Endure Heat (Pr 1) — PHB p.254
+- Endure Heat (P Ist) — TOM p.200
+- Energy Containment — DS-WW p.52
+- energy drain — PHB p.139
+- Energy Drain (W 9th) — TOM p.194
+- Energy Drain (Wiz 9) — PHB p.247
+- Enervation (W 4th) — TOM p.157
+- Enervation (Wiz 4) — PHB p.200
+- Enhanced Strength — DS-WW p.59
+- Enhancement — DS-WW p.98
+- Ensnarement (W 6th) — TOM p.176
+- Ensnarement (Wiz 6) — PHB p.224
+- Enthrall (P 2nd) — TOM p.204
+- Environment — DS-WW p.139
+- Equipment by Time Period — DMG p.35
+- Equipment Descriptions — PHB p.89
+- Equipment for the Thief’s Skills — PHBR2 p.90
+- er een eee — SJ-CONC p.47
+- er: eee — PHBR1 p.60
+- Ermine (Mammal, Small) — MM p.244
+- Estate Transference (W 9th) — TOM p.46
+- Ethereal Traveler — DS-WW p.147
+- Evard’s Black Tentacles (Wiz 4) — PHB p.200
+- Everyman's Madness — PS-POC p.87
+- Evil Priests and Undead — DMG p.68
+- Evil Priests and Undead — PHB p.137
+- Evocation spells — PHB p.108
+- Exaction (P 7th) .........2 — TOM p.233
+- Example of play — PHB p.11
+- Examples of Ninja Characters — PHBR15 p.119
+- Examples of Ninja Clans — PHBR15 p.123
+- Exceptional Strength — PHB p.19
+- exhaustion penalty — PHB p.158
+- Existing Artifacts — DS-PAA p.4
+- Expanding the Schools of Magic 22200 — DMG p.43
+- Expansion — DS-WW p.60
+- Experience — CGR1 p.113
+- Experience Levels of Thieves — PHBR2 p.71
+- Experience, THACO, and Hit Dice — DMGR8 p.9
+- Experience, THACO, and Hit Dice — DMGR8 p.24
+- Experience, THACO, and Hit Dice — DMGR8 p.35
+- Experience, THACO, and Hit Dice — DMGR8 p.47
+- Experience, THACO, and Hit Dice — DMGR8 p.56
+- Experience, THACO, and Hit Dice — DMGR8 p.65
+- Experience, THACO, and Hit Dice — DMGR8 p.76
+- Experience, THACO, and Hit Dice — DMGR8 p.85
+- Experience, THACO, and Hit Dice — DMGR8 p.98
+- Experience, THACO, and Hit Dice — DMGR8 p.109
+- Explanation of Armor Properties — OA p.131
+- Exploring Giustenal — DS-SILT p.42
+- Explosive Runes (W 3rd) — TOM p.148
+- Explosive Runes (Wiz 3) — PHB p.191
+- Extension I (W 4th) — TOM p.157
+- Extension I (Wiz 4) — PHB p.201
+- Extension I] (W Sth) — TOM p.168
+- Extension II (Wiz 5) — PHB p.214
+- Extension II] (W 6th) — TOM p.177
+- Extension III (Wiz 6) — PHB p.225
+- Eye of the Deep (Water) — MM p.21
+- Eyebite (W 6th) — TOM p.177
+- Fabricate (W 5th) — TOM p.168
+- Fabricate (Wiz 5) — PHB p.214
+- Facing (Changing Direction) — WCC3 p.6
+- Faerie Dragon — MM p.89
+- Faerie Dragon (Dragonet) — MM p.89
+- Faerie Fire (Pr 1) — PHB p.254
+- failure, scrolls — PHB p.23
+- Falling Softener .................06 — MAGENC1 p.56
+- False Scabbard..............- — PHBR2 p.102
+- False Sensory Input — DS-WW p.84
+- False Vision (W 5th) — TOM p.168
+- False Vision (Wiz 5) — PHB p.214
+- Fangus Man (iyconla) ence — MM p.264
+- Far Reaching I (W 3rd) — TOM p.25
+- Far Reaching II (W 4th) — TOM p.28
+- Far Reaching III (W Sth) — TOM p.34
+- Farrying (Optiunal Rule) ©. 22... 00.0.0 — DMG p.61
+- Farworld...............2 — SJR2 p.46
+- Fauchard, fauchard-fork — PHB p.98
+- Faun (Satyr) — MM p.308
+- Fear Contagion (PQ) — TOM p.115
+- Feather Fall (W Ist) — TOM p.134
+- Feather Fall (Wiz 1) — PHB p.173
+- Feather Token, Quaal’s — MAGENC1 p.56
+- Feats of Strength — PHB p.20
+- Features of a Sacred Grove — PHBR13 p.107
+- Feeblemind (W Sth) — TOM p.168
+- Feeblemind (Wiz 5) — PHB p.215
+- Feel Light — DS-WW p.34
+- Feel Moisture — DS-WW p.139
+- Feel Sound — DS-WW p.34
+- Feign Death (P 3rd) — TOM p.210
+- Feign Death (Pr 3) — PHB p.267
+- Feign Death (Wiz 3) — PHB p.191
+- Fenmarel Mestarine — DMGR4 p.24
+- Field plate armor — PHB p.100
+- Fifth-level ... 00.2.0... 2.005 — PHBR13 p.93
+- Fighter/mage/thief kits — PHBR8 p.92
+- Fighter/Mage/Thief Kits ..).......6 — PHBR8 p.0
+- Fighting Trance — DS-WW p.91
+- fighting with two weapons — PHB p.127
+- Figuring the To-Hit Number — PHB p.119
+- Figuring the To-Hit Number. 0000 — DMG p.52
+- Find Familiar (W Ist) — TOM p.134
+- Find Familiar (Wiz 1) — PHB p.174
+- Find the Path (P 6th) — TOM p.227
+- Find the Path (Pr 6) — PHB p.288
+- Find Traps (P 2nd) — TOM p.204
+- Find/remove traps — PHB p.56
+- Finding a Spelleaster.....00 — DMG p.113
+- Finding and Removing Traps — PHBR2 p.93
+- Finding the Right People — DMG p.110
+- Finger of Death (W 7th) — TOM p.184
+- Finger of Death (Wiz 7) — PHB p.233
+- Fire Burst (W Ist) — TOM p.17
+- Fire Charm (W 4th) — TOM p.158
+- Fire Charm (Wiz 4) — PHB p.201
+- Fire Kin)... 0.0 — MM p.103
+- Fire Purge (P 4th) — TOM p.78
+- Fire Seeds (P 6th) — TOM p.227
+- Fire Shield (W 4th) — TOM p.158
+- Fire Shield (Wiz 4) — PHB p.201
+- Fire Storm (P 7th) — TOM p.234
+- Fire Trap (W 4th) — TOM p.158
+- Fireball (W 3rd) — TOM p.149
+- Firing into a Melee — PHB p.132
+- firing into melee — PHB p.132
+- First Generation Dray — DS-SILT p.92
+- First Level Spells 2.0.00... 000.0000 — OA p.74
+- Fish, Chandos — SJR2 p.82
+- Fist of Stone (W Ist) — TOM p.17
+- Flame Arrow (Wiz 3) — PHB p.192
+- Flame Blade (P 2nd) — TOM p.205
+- Flame Blade (Pr 2) — PHB p.260
+- Flame Strike (P 5th) — TOM p.223
+- Flame Strike (Pr 5) — PHB p.282
+- Flame Walk (P 3rd) — TOM p.210
+- Flame Walk (Pr 3) — PHB p.268
+- Flaming Sphere (W 2nd) — TOM p.141
+- Flaming Sphere (Wiz 2) — PHB p.182
+- Flesh Armor — DS-WW p.60
+- Fleshing out Guildmembers — PHBR2 p.73
+- Flying and Teleportation — DS-SILT p.42
+- Focus Forgiveness — DS-WW p.150
+- Fog Cloud (Wiz 2) — PHB p.183
+- Fool's Gold (W 2nd) — TOM p.141
+- Fool's Speech** (W 3rd) — TOM p.25
+- Fool’s Gold (Wiz 2) — PHB p.183
+- Forbiddance (P 6th) — TOM p.228
+- Forbiddance (Pr 6) — PHB p.289
+- Forcecage (W 7th) — TOM p.184
+- Forcecage (Wiz 7) — PHB p.234
+- Forced Symmetry — DS-WW p.144
+- Foresight (W 9th) — TOM p.195
+- Foresight (Wiz 9) — PHB p.247
+- Forest Druid. .........-.- — PHBR13 p.000
+- Forest Ridge — DS-IT-CMD p.6
+- Forgery and Coin Clipping — PHBR2 p.56
+- Forgery and Counterfeiting — PHBR2 p.110
+- Forget (W 2nd) i... esessea28 — TOM p.142
+- FORGOTTEN REALMS® Campaign World — PHBR8 p.25
+- FORGOTTEN REALMS® World Deities and Avatars — DMGR4 p.20
+- Fourth-Level Spells — PHB p.198
+- Fourth-Level Spells — PHB p.273
+- Fourth-Level Spells — PHBR15 p.20
+- Fox (Mammal, Small} — MM p.244
+- Free Action (Pr 4) — PHB p.275
+- Frisky Chest (P 2nd) — TOM p.58
+- from the Player’s Handbook — PHBR15 p.31
+- Full plate armor — PHB p.100
+- Fumble (W 4th)............- — TOM p.158
+- Gacholoth (Yugoloth, Lesser) — MCA4 p.93
+- Gaerdal Ironhand — DMGR4 p.35
+- Gajin and Rates of Exchange ...................0..00000 — OA p.38
+- Galeb Duhr.........2 — MM p.122
+- Galleon, Spacesea Giant ........0 0.2.4 — WCC2 p.24
+- Gar] Glittergold...............00 — DMGR4 p.33
+- Gargoyle (Golem) — MM p.169
+- Gates of the Moon — PS-POC p.116
+- Gathering Power (side bar) — DS-DP p.12
+- Gauth (Beholder) — MM p.21
+- Gaze Reflection (W Ist) — TOM p.135
+- Gaze Reflection (Wiz 1) — PHB p.174
+- Generation Tables — PHB p.308
+- Genius (P 4th) — TOM p.80
+- Geography of Oerth — GA p.89
+- Geography of the Under-Regions — DS-SILT p.58
+- Getting Into and Out of Armor — PHB p.101
+- Getting into the City — DS-SILT p.33
+- Ghast (Ghoul), — MM p.131
+- Ghost Writing — DS-WW p.142
+- Giant Clam (Clam, Giant) — MCA4 p.16
+- Giant Fogwarden (Fogwarden) — MCA4 p.38
+- Giant Grouper (Fish, Tropical) — MCA4 p.36
+- Giant Gulper Eel aka Vurgens — MCA4 p.37
+- Giant Insect (P 4th) — TOM p.217
+- Giant Insect (Pr 4) — PHB p.276
+- Giant Oyster (see Clam, Giant) — MCA4 p.16
+- Giant Pike (Fish) — MM p.17
+- Giant Piranha (Fish) — MM p.117
+- Giant Starfish (Starfish, Giant) — MCA4 p.82
+- Giant, Fhoimorien — MCA4 p.41
+- Gibberslug (Gibberling, Brood) — MCA4 p.42
+- Giff — CGR1 p.17
+- Giustenal Locations — DS-SILT p.46
+- Giustenal Through the Ages — DS-SILT p.6
+- Glaive, glaive-guisarme — PHB p.98
+- Glassee (W 6th) — TOM p.177
+- Glassteel (Wiz 8) — PHB p.240
+- Glitterdust (W 2nd) — TOM p.142
+- Glitterdust (Wiz 2) — PHB p.183
+- Globe of Invulnerability (Wiz 6) — PHB p.225
+- Glossary of Thief Slang — PHBR2 p.50
+- Glossography of the Tilvanot — SB p.24
+- Glutton, Sea (Sea Serpent) — MCA4 p.65
+- Glyph of Warding (P 3rd) — TOM p.210
+- Glyph of Warding (Pr 3) — PHB p.268
+- Gnarldan Steelshield — DMGR4 p.32
+- Goblinoid Deities — DMGR4 p.2
+- Gods of the Goblins — DMGR4 p.0
+- Gold Horror (Clockwork Horror) — MCA4 p.17
+- Golden Ammonite (Ammonite) — MCA4 p.6
+- Golem, Brass Minotaur — MCA4 p.43
+- Golem, Greater — MM p.166
+- Good alignment — PHB p.65
+- Good, Neutrality, and Evil — PHB p.65
+- Good-Guy Outlaws and Pirates — PHBR1 p.0
+- Gorellik — DMGR4 p.0
+- Gorilla (Macimal)' — MM p.241
+- Graft Weapon — DS-WW p.60
+- Grain Nymph (Nymph, Grain) — MCA4 p.59
+- Grandfather Oak.............44 — PS-POC p.44
+- Granted powers, mythos priests — PHB p.50
+- Grappling 2... 0... cee ee eee eee eee 11 — WCC3 p.14
+- Gravity Variation (P 6th) — TOM p.100
+- Gray Death Conditions — DS-SILT p.43
+- Greater Malison (W 4th) — TOM p.29
+- Greater Sea Demon (Sea Demon) — MCA4 p.62
+- Greater Shadowrath (Shadowrath) — MCA4 p.70
+- Green Slime, — MM p.278
+- Grenade-Like Missiles... ........0.0...5 — DMG p.62
+- Grenadelike Missiles — PHB p.132
+- Groaning City Locations — DS-SILT p.71
+- Grommams — CGR1 p.18
+- Grounding (P 5th) — TOM p.92
+- Group Crossovers — PHB p.77
+- Group Experience Awards — PHB p.117
+- group initiative — PHB p.125
+- Group Initiative (Optional Rule) oo — DMG p.56
+- Group Mind (P 6th) — TOM p.101
+- Grouper, Giant (Fish, Tropical) — MCA4 p.36
+- Groups, character classes — PHB p.34
+- Guaranteed hit or miss — PHB p.121
+- Guardian sphere — PHB p.50
+- Guards and Wards (W 6th) — TOM p.178
+- Guards and Wards (Wiz 6) — PHB p.226
+- Guild Background — PHBR2 p.67
+- Guild Rulership............0....05 — PHBR2 p.70
+- Guildmasters and Guild Structures — PHBR2 p.64
+- Guildmembers and the Rest — PHBR2 p.71
+- Guisarme, guisarme-voulge — PHB p.98
+- Gulguthra (Gtyugh) — MM p.233
+- Gulper Eel, Giant (aka Fish, Vurgens) — MCA4 p.37
+- Gust of Wind (W 3rd) — TOM p.149
+- Gust of Wind (Wiz 3) — PHB p.192
+- Hadozee — CGR1 p.19
+- halfling bonus — PHB p.32
+- Halfling, Anadian — SJR2 p.83
+- halfling’s bonus — PHB p.32
+- Hallucination — DS-WW p.86
+- Hallucinatory Forest (P 4th) — TOM p.218
+- Hallucinatory Forest (Pr 4) — PHB p.276
+- Hallucinatory Terrain (W 4th) — TOM p.158
+- Hallucinatory Terrain (Wiz 4) — PHB p.202
+- Hammer of Gesen — BOA p.33
+- Hand Warming Lamp — PHBR2 p.102
+- Haste (W 3rd) — TOM p.149
+- Healing Proficiency and Poison — PHBR2 p.113
+- Healing sphere — PHB p.50
+- Health Blessing (PQ) — TOM p.115
+- Hear Light — DS-WW p.34
+- Heat Metal (P 2nd) — TOM p.205
+- Heightened Senses — DS-WW p.61
+- Helm, Spelljamming — MAGENC1 p.80
+- Helmeted Figurehead .... 0060 — WCC1 p.79
+- Helping Hand (P 3rd) — TOM p.66
+- Henchmen and Hirelings of Thieves — PHBR2 p.125
+- Herald of Mei Lung — BOA p.37
+- Herbalism & Healing Proficiencies — DMG p.74
+- Herbalism and Healing Proficiencies — PHB p.141
+- Heroes’ Feast (P 6th) — TOM p.228
+- Heroes’ Feast (Pr 6) — PHB p.289
+- Hesitation (P 2nd) — TOM p.59
+- Heward's Mystical Organ — BOA p.39
+- Hideous Laughter (Wiz 2) — PHB p.189
+- Hideout — SJR2 p.51
+- Hiding in shadows — PHB p.56
+- Hierophant druids — PHB p.53
+- High-Level Characters.....0.00 — DMG p.20
+- High-level Druids — PHBR13 p.45
+- Highway (P Q)...........4 — TOM p.115
+- Hisracoephins (Shing) — MM p.304
+- History, ancient — PHB p.77
+- hit point bonus — PHB p.36
+- Hit probability adjustments — PHB p.19
+- Hold Animal (P 3rd) — TOM p.211
+- Hold Animal (Pr 3) — PHB p.268
+- Hold Attack 2.00 — PHBR1 p.2
+- Hold Monster (W 5Sth) — TOM p.169
+- Hold Monster (Wiz 5) — PHB p.215
+- Hold Person (P 2nd) — TOM p.205
+- Hold Person (Pr 2) — PHB p.261
+- Hold Person (W 3rd) — TOM p.150
+- Hold Person (Wiz 3) — PHB p.193
+- Hold Plant (P 4th) — TOM p.218
+- Hold Portal (W Ist) — TOM p.135
+- Hold Portal (Wiz 1) — PHB p.175
+- Hold Undead (W 3rd) — TOM p.150
+- Hold Undead (Wiz 3) — PHB p.193
+- Holding breath — PHB p.160
+- Holding Your Breath — PHB p.160
+- Holy Word (P 7th) — TOM p.234
+- Homunculus Shield (W 8th) — TOM p.44
+- Hooded lantern — PHB p.93
+- Hook fauchard — PHB p.99
+- Hook Horror — MM p.193
+- Horn .. 2 — MAGENC1 p.2
+- Hornung’s Guess** (W Ist) — TOM p.17
+- Horses’ encumbrance — PHB p.102
+- Houdeam (Vaati)..................6 — MCA4 p.85
+- Housebreaker's Harness — PHBR2 p.97
+- Household Provisioning — PHB p.90
+- Hovering Road (P 7th) — TOM p.106
+- How the Rule Books are Organized — PHB p.8
+- How to Make a Morale Check... 2.0 — DMG p.71
+- Hsing-sing (Mammal) — MM p.241
+- Hurwaeti — CGR1 p.20
+- Hyena (Mammal) ......- — MM p.241
+- Hypnotic Pattern (W 2nd) — TOM p.142
+- Hypnotic Pattern (Wiz 2) — PHB p.183
+- Hypnotism (W Ist) — TOM p.135
+- Hypnotism (Wiz 1) — PHB p.175
+- I Magical Weapon List..........00....4 — DMG p.183
+- Id Insinuation — DS-WW p.84
+- Ideas — SJR2 p.64
+- Identify (W Ist) — TOM p.135
+- Identify plants and animals — PHB p.52
+- Identifying Too-Powerful Characters — DMG p.11
+- Identity Penetration — DS-WW p.85
+- ie aiticiare toa tidc = <i — MCA4 p.12
+- Illusionary Script (W 3rd) — TOM p.150
+- Illusionary Script (Wiz 3) — PHB p.193
+- Illusionary Wall (W 4th) — TOM p.159
+- Illusionary Wall (Wiz 4) — PHB p.202
+- Illusory Artillery (P 5th) — TOM p.92
+- Illusory Fortification (P 7th) — TOM p.107
+- Imago Interrogation (P Q) — TOM p.116
+- Imbue with Spell Ability (Pr 4) — PHB p.277
+- Immovability — DS-WW p.61
+- Immunity, druids — PHB p.52
+- Impeding Permission (P Sth) — TOM p.92
+- Implosion/Inversion (P Q) — TOM p.116
+- Impossible Task — DS-WW p.151
+- Impossible To-Hit Numbers — PHB p.121
+- Impressions — DS-WW p.32
+- Imprisonment (W 9th) — TOM p.195
+- Imprisonment (Wiz 9) — PHB p.248
+- Improved Invisibility (W 4th) — TOM p.159
+- Improved Invisibility (Wiz 4) — PHB p.203
+- Improved Phantasmal Force (Wiz 2) — PHB p.184
+- Improvised Lockpicks — PHBR2 p.91
+- Incarnation Awareness — DS-WW p.85
+- Incendiary Cloud (W 8th) — TOM p.189
+- Incendiary Cloud (Wiz 8) — PHB p.240
+- Increased ThicknesS ........0 — WCC1 p.0
+- Individual Experience Awards — PHB p.117
+- Individual Initiative — PHB p.126
+- Individual Initiative (Optional Rule — DMG p.56
+- Inertial Barrier — DS-WW p.46
+- Inescapable Death — PHB p.141
+- Inflict Pain — DS-WW p.85
+- Information Gathering — PHBR2 p.18
+- infravision (Optional Rule} — DMG p.119
+- Infravision (W 3rd) — TOM p.150
+- Infravision (Wiz 3) — PHB p.193
+- Initiative Modifiers — PHB p.124
+- Insatiable Thirst (W 2nd) — TOM p.21
+- Insect Mind — DS-WW p.151
+- Insect Plague (P Sth) — TOM p.223
+- Insect Plague (Pr 5) — PHB p.282
+- Insect, Swarm — MM p.206
+- Inside the Box of Magical Sand — DS-SILT p.62
+- Instrument, Bardic — MAGENC1 p.83
+- Integrating Human and Nonhuman Pantheons — DMGR4 p.7
+- Intellect Fortress — DS-WW p.86
+- Intelligent Weapon Alignment , — DMG p.187
+- Intelligent weapons — PHB p.143
+- Intelligent) — MM p.293
+- Intelligent) ............0 — MM p.293
+- Intensify — DS-WW p.98
+- Intensify Summoning (W 7th) — TOM p.41
+- Interdiction (P Q) — TOM p.116
+- Into the Depths and Out Again — PS-POC p.12
+- Introduction — CGR1 p.2
+- Inverted Ethics (P 4th) — TOM p.80
+- Invincible Foes — DS-WW p.86
+- Invisibility — DS-WW p.86
+- Invisibility (W 2nd) — TOM p.142
+- Invisibility (Wiz 2) — PHB p.184
+- Invisibility Purge (P 3rd) — TOM p.67
+- Invisibility to Animals (P Ist) — TOM p.200
+- Invisibility to Undead (P 1st) — TOM p.200
+- Invisibility to Undead (Pr 1) — PHB p.255
+- Invisibility, 10’ Radius (Wiz 3) — PHB p.193
+- Invisible Stalker — MM p.208
+- Invisible Stalker (W 6th) — TOM p.178
+- Invisible Stalker (Wiz 6) — PHB p.226
+- Invocation/evocation spells — PHB p.108
+- Invulnerable Coat and Arnd — BOA p.43
+- Iron Bow of Gesen — BOA p.44
+- Iron Flask of Tuerny the Merciless — BOA p.45
+- Irritation (W 2nd) — TOM p.142
+- Irritation (Wiz 2) — PHB p.184
+- is This Encounter Necessary? — DMG p.101
+- Is This Injury Necessary? ..........0 — DMG p.74
+- Ivory Chain of Pao — BOA p.46
+- Jacinth of Inestimable Beauty — BOA p.46
+- Jackal (Mammal) ...---- — MM p.241
+- Jaguar (Cat, Great), — MM p.36
+- Jelly (Ooze/Slime/Jelly) — MM p.276
+- Jermalaine).............- — MM p.176
+- Jogging and Running — PHB p.157
+- JTable 1-2: Large Weapon Proficiencies — WCC1 p.7
+- Kataal the Mover — DS-SILT p.6
+- Keeping Players in the Dark. 200000 — DMG p.28
+- Khazid’s Procurement (W 5th) — TOM p.34
+- Kheirdeam (Vaati) — MCA4 p.85
+- Killer Mimic (Mimic) — MM p.250
+- Killmoulis (Brownie) — MM p.31
+- Kindori-Riders, Krynn — WCC1 p.20
+- Kinetic Control — DS-WW p.69
+- Kingfisher (Bird), ..-...- — MM p.27
+- Kit Descriptions ...............5005 — PHBR15 p.12
+- Kit Organization — CGR1 p.29
+- Kits and Character Creation — CGR1 p.28
+- Kits and Character Creation — PHBR2 p.23
+- Kits and the Thief Classes — PHBR2 p.23
+- knockout chance — PHB p.129
+- Know Age (P Ist) — TOM p.52
+- Know Alignment (P 2nd) — TOM p.206
+- Know Alignment (Pr 2) — PHB p.261
+- Know Alignment (W 2nd) — TOM p.143
+- Know Alignment (Wiz 2) — PHB p.185
+- Know Course — DS-WW p.68
+- Know Customs (P 3rd) — TOM p.67
+- Know Direction — DS-WW p.34
+- Know Direction (P Ist) — TOM p.52
+- Know Location — DS-WW p.36
+- Know Time (P Ist) — TOM p.53
+- Kobold. , — MM p.60
+- Kole-Maying Alignment... .0....6 — DMG p.24
+- Korred (Satyr)... ........00 — MM p.308
+- Kragmorta Locations — DS-SILT p.76
+- Kreel (Fish, Athasian) — MCA4 p.32
+- Labelas Enoreth................- — DMGR4 p.25
+- Lamprey, Land (Fish) — MM p.117
+- Land of Stability (P 6th) — TOM p.101
+- Land Shark (Bulette) — MM p.33
+- Land-based riding — PHB p.83
+- Large (body) shield — PHB p.101
+- Lasting Breath (W Ist) — TOM p.19
+- Laughter (W 2nd) — TOM p.146
+- Lavaworm — SJR2 p.85
+- Law, Neutrality, and Chaos — PHB p.64
+- Laying on hands — PHB p.39
+- Leadership (P 4th) — TOM p.81
+- Learning MartialArts — OA p.00
+- Learning the game — PHB p.8
+- Leather armor — PHB p.101
+- Leatherworking — PHB p.82
+- Legal Thoughts (P 6th) — TOM p.101
+- Legend Lore (W 6th) — TOM p.178
+- Legend Lore (Wiz 6) — PHB p.226
+- Lend Health — DS-WW p.62
+- Leomund's Tiny Hut (W 3rd) — TOM p.151
+- Leomund's Trap (W 2nd) — TOM p.143
+- Leomund’s Secret Chest (Wiz 5) — PHB p.215
+- Leomund’s Secure Shelter (Wiz 4) — PHB p.203
+- Leomund’s Tiny Hut (Wiz 3) — PHB p.194
+- Leomund’s Trap (Wiz 2) — PHB p.185
+- Leopard (Cat, Great) — MM p.36
+- Lernaean (Hydra) — MM p.200
+- Lesser Sea Demon (Sea Demon) — MCA4 p.62
+- Level advancement — PHB p.117
+- Level Training by Meditation — DS-WW p.58
+- Levels of Operations — PHBR2 p.80
+- Leviathan (Whale) — MM p.358
+- Levitate (W 2nd) — TOM p.143
+- Levitation — DS-WW p.47
+- LIBRAMS, MANUALS, TOMES) — DMG p.137
+- Life Detection — DS-WW p.87
+- Life Draining — DS-WW p.52
+- Lifting, maximum weight — PHB p.20
+- Lighten Load (P 2nd) — TOM p.59
+- Lightning Bolt (W 3rd) — TOM p.151
+- Lightning Bolt (Wiz 3) — PHB p.194
+- Limited Wish (W 7th) — TOM p.184
+- Limited Wish (Wiz 7) — PHB p.234
+- Line of Protection® (P 3rd) — TOM p.67
+- Line of sight, casting spells — PHB p.114
+- Lion (Cat, Great) — MM p.36
+- Liveoak (P 6th) — TOM p.228
+- Living in the Shadow of the Ruins — DS-SILT p.10
+- Lizard Men — CGR1 p.21
+- Locate Animals or Plants (Pr 1) — PHB p.255
+- Locate Creature (W 4th) — TOM p.29
+- Locate Object (P 3rd) — TOM p.211
+- Locate Object (Pr 3) — PHB p.268
+- Locate Object (W 2nd) — TOM p.143
+- Locate Object (Wiz 2) — PHB p.185
+- Lockpicking/Trap Removing Noise — PHBR2 p.112
+- Log of Everburning (P Ist) — TOM p.53
+- Losing and Regaining Balance — PHBR2 p.32
+- Loss of Maneuverability — WCC3 p.6
+- Lower Resistance (W Sth) — TOM p.34
+- Lower Water (P 4th) — TOM p.218
+- Lower Water (Pr 4) — PHB p.277
+- Lower Water (W 6th) — TOM p.178
+- Lower Water (Wiz 6) — PHB p.227
+- Lucern hammer — PHB p.99
+- Lycanthrope, General — MM p.230
+- Lycosidilith (Spyder-Fiend) — MCA4 p.76
+- Lythari (Lyc., Lythari) — MCA4 p.54
+- m Chapter 1: Setting Upthe Game — WCC3 p.4
+- M Chapter 6: Boarding ......... becca ees — WCC3 p.14
+- M Chapter 8: Magic and Spell Use — WCC3 p.18
+- M@ Chapter 10: Advanced Optional Rules — WCC3 p.21
+- M@ Chapter 7: Ship and Crew Damage — WCC3 p.16
+- M@ Chapter 9: Optional Rules — WCC3 p.19
+- Machine of Lum the Mad — BOA p.53
+- Maggot Golem (Golem, Maggot) — MCA4 p.46
+- Magic — CGR1 p.105
+- Magic Effects on Life Shaped Items — DS-PAA p.53
+- Magic Font (P Sth) — TOM p.223
+- Magic Jar (W 5th) — TOM p.169
+- Magic Mirror (W 4th) — TOM p.159
+- Magic Mirror (Wiz 4) — PHB p.203
+- Magic Missile (W Ist) — TOM p.136
+- Magic Missile (Wiz 1) — PHB p.176
+- Magic Mouth (W 2nd) — TOM p.143
+- Magic Mouth (Wiz 2) — PHB p.185
+- Magic of Menzoberranzan: Items — MENZO-CITY p.61
+- Magic of Menzoberranzan: Mage Spells — MENZO-CITY p.64
+- Magic of Menzoberranzan: Priest Spells — MENZO-CITY p.76
+- Magic Staff (W 5th) — TOM p.35
+- Magical aging — PHB p.33
+- Magical Alignment Changes — DMG p.26
+- Magical and Special Treasures — PHBR15 p.81
+- Magical Armor and Encumbrance — PHB p.105
+- Magical Conditions — PS-POC p.104
+- Magical Conditions ..........-.-+54 — PS-POC p.37
+- Magical Conditions ............+++4 — PS-POC p.15
+- Magical defense adjustment — PHB p.23
+- Magical item, identify — PHB p.61
+- magical items — PHB p.143
+- Magical Items for Thieves — PHBR2 p.103
+- Magical Items of Greyhawk — GA p.72
+- Magical Items Usable by Character Class — OA p.129
+- Magical research — PHB p.113
+- Magical Sacred Groves — PHBR13 p.112
+- Magical Spell Failure............ « — DMG p.145
+- Magical Stone (P Ist) — TOM p.201
+- Magical Stone (Pr 1) — PHB p.256
+- Magical treasures — PHB p.143
+- Magical Vestment (P 3rd) — TOM p.211
+- Magical Vestment (Pr 3) — PHB p.269
+- Magical Weapon Speeds — PHB p.127
+- Magical weapons — PHB p.143
+- Magic—Rare or Common — DMG p.83
+- Magnetize — DS-WW p.72
+- Magnifying glass — PHB p.93
+- Magnifying Glass/Lens — PHBR2 p.92
+- Mahogany Constrictor (Snake) — MCA4 p.74
+- Major Creation (W 5th) — TOM p.170
+- Major Creation (Wiz 5) — PHB p.217
+- Major Helms — WCC1 p.66
+- Making Monsters — MM p.375
+- Malenti (Elf, Aquatic) — MM p.110
+- Malephus (Titan) — MM p.343
+- Maneuverability ........0 — WCC1 p.00
+- Maneuverability Class and Rigging — WCC1 p.61
+- Maneuverability Classin3-D — WCC3 p.23
+- Maneuvers inthe Campaign — PHBR1 p.22
+- Manifestation .......00++seeeee — PHBR8 p.33
+- Manta Ray (Fish) ........++ — MM p.117
+- Marid (Genie) ..........+.+ — MM p.126
+- Marilith (Tanar'ri) .....- — MM p.337
+- Martial Arts Results — PHBR15 p.39
+- Martial Trance — DS-WW p.100
+- Mask of Death (W 4th) — TOM p.29
+- Mass Charm (W 8th) — TOM p.190
+- Mass Charm (Wiz 8) — PHB p.241
+- Mass Contact — DS-WW p.86
+- Mass Domination — DS-WW p.75
+- Mass Invisibility (W 7th) — TOM p.184
+- Mass Invisibility (Wiz 7) — PHB p.234
+- Mass Manipulation — DS-WW p.73
+- Mass Suggestion (W 6th) — TOM p.179
+- Mass Suggestion (Wiz 6) — PHB p.227
+- massive damage — PHB p.141
+- Massmorph (W 4th) — TOM p.160
+- Massmorph (Wiz 4) — PHB p.203
+- Mastodon (Elephant) — MM p.107
+- Materials Needed to Play — DS-SILT-ADV p.3
+- maximum learnable spell level — PHB p.22
+- maximum per level — PHB p.22
+- Maximum press — PHB p.20
+- Maximum spells per level — PHB p.22
+- Maze (W 8th) ..........- — TOM p.190
+- MC: Avariel (Winged Elf) ...).......0.0.0.005 — PHBR8 p.116
+- Medieval Occupations — DMG p.104
+- Meditation Requirements — DS-WW p.57
+- Medium shield — PHB p.101
+- Medusa, Maedar..........+ — MM p.248
+- Megakinesis — DS-WW p.71
+- Meld Into Stone (P 3rd) — TOM p.211
+- Meld Into Stone (Pr 3) — PHB p.269
+- Melf's Acid Arrow (W 2nd) — TOM p.144
+- Melf’s Acid Arrow (Wiz 2) — PHB p.186
+- Melf’s Minute Meteors (Wiz 3) — PHB p.194
+- Memorizing spells — PHB p.107
+- Memory Read (P 3rd) — TOM p.68
+- Memory Wrack (P 5th) — TOM p.93
+- Mental and Physical Training .....................00005 — OA p.105
+- Mental Barrier — DS-WW p.87
+- Mental Domination (P 4th) — TOM p.81
+- Menzoberranzan the Mighty — MENZO-CITY p.4
+- Menzoberranzan’s Merchants — MENZO-CITY p.26
+- Mephit (Imp. Mephit) — MM p.202
+- Mercenary Psionicist — DS-WW p.24
+- Merchant’s scale — PHB p.93
+- Mercury Dragon.........--- — MM p.83
+- Message (W Ist) — TOM p.136
+- Messenger (P 2nd) — TOM p.206
+- Metamorphose Liquids (W 1st) — TOM p.19
+- Metamorphosis — DS-WW p.53
+- Metapsionic Devotions — DS-WW p.70
+- Metapsionic Sciences — DS-WW p.87
+- Meteor Swarm (W 9th) — TOM p.195
+- Meteor Swarm (Wiz 9) — PHB p.248
+- Methad | (4dé.in order} 00000 — DMG p.7
+- Method IV (3d6 Iwice, arranged to taste) — DMG p.10
+- Mighty Servant of Leuk-o — BOA p.58
+- Mind Blank — DS-WW p.88
+- Mind Blank (W 8th) — TOM p.190
+- Mind Blank (Wiz 8) — PHB p.241
+- Mind Flayer (Illithid) , — MM p.251
+- Mind Over Body — DS-WW p.62
+- Mind Read (P 2nd) — TOM p.59
+- Mind Thrust — DS-WW p.88
+- Mind Tracker (P 7th) — TOM p.107
+- Mindshatter (P 5th) — TOM p.94
+- Mindswipe — DS-WW p.75
+- Mini-Blade..............--.2.2206 — PHBR2 p.91
+- minimum and maximum — PHB p.26
+- Minimum and Maximum Ability Scores — PHB p.26
+- Mink (Mammal, Small) — MM p.244
+- Minnow, Death (Fish, Deep) — MCA4 p.34
+- Minor Creation (W 4th) — TOM p.160
+- Minor Creation (Wiz 4) — PHB p.203
+- Minor Globe of Invulnerability (Wiz 4) — PHB p.204
+- Minor Malison (W 3rd) — TOM p.26
+- Minor Spell Turning (W 4th) — TOM p.29
+- Mirage Arcana (W 6th) — TOM p.179
+- Mirage Arcana (Wiz 6) — PHB p.227
+- Mirror Image (W 2nd) — TOM p.144
+- Mirror Image (Wiz 2) — PHB p.186
+- Misc. Magic: Clothing and Jewelry — PHBR2 p.105
+- Misc. Magic: Other Sneaky Stuff — PHBR2 p.106
+- Miscast Magic (P 3rd) — TOM p.69
+- Miscellaneous Equipment — PHB p.91
+- Miscellaneous Equipment — PHB p.93
+- Miscellaneous Equipment — PHBR15 p.76
+- Miscellaneous Magic: Jewels, Jewelry, Phylacteries — DS-PAA p.98
+- Misdirection (W 2nd), — TOM p.144
+- Misdirection (Wiz 2) — PHB p.186
+- Mislead (W 6th) — TOM p.179
+- Missile Fire from Horseback .............0...... 0.000.000 — OA p.99
+- Missile Weapon Ranges — PHBR15 p.75
+- Missile Weapons in Combat — DMG p.61
+- Missile Weapons in Combat — PHB p.131
+- Mist, Crimson Death — MM p.253
+- Mistaken Missive (P Ist) — TOM p.53
+- Mixing New and Old Characters — DMG p.21
+- Modern languages — PHB p.82
+- Modifications to Standard Magical Items — OA p.129
+- modifier with bow — PHB p.132
+- Modifiers to the Attack Roll — PHB p.120
+- modifiers with bows — PHB p.131
+- Modify Memory (P 4th) — TOM p.83
+- Modifying Powers by Meditation — DS-WW p.58
+- Modifying Saving Throws — DMG p.66
+- Modifying Saving Throws — PHB p.135
+- Mole (Mammal, Small) — MM p.244
+- Molecular Agitation — DS-WW p.48
+- Molecular Bonding — DS-WW p.73
+- Molecular Manipulation — DS-WW p.49
+- Molecular Rearrangement — DS-WW p.40
+- Moment (P 2nd) — TOM p.60
+- Moment Reading (P 3rd) — TOM p.69
+- Momentum Theft — DS-WW p.74
+- Money & Nonmagical Treasures — SB p.65
+- Money & Nonmagical Treasures — SB p.46
+- Money and Equipment — CGR1 p.105
+- Monkey (Mammal, Small) — MM p.244
+- Monkey Spider (Mammal) — MM p.241
+- Monocle of Bagthalos — BOA p.61
+- monster actions — PHB p.122
+- Monster Mount (P 6th) — TOM p.102
+- Monster Summoning I (Wiz 3) — PHB p.195
+- Monster Summoning II (Wiz 4) — PHB p.204
+- Monster Summoning III (Wiz 5) — PHB p.217
+- Monster Summoning IV (Wiz 6) — PHB p.228
+- Monster Summoning V (Wiz 7) — PHB p.234
+- Monster Summoning VI (Wiz 8) — PHB p.241
+- Monster Summoning VII (Wiz 9) — PHB p.249
+- Monsters of Greyhawk — GA p.20
+- Monsters of Menzoberranzan — MENZO-CITY p.84
+- Monsters of the Underdark — FOR2 p.112
+- Monstrous Compendium — SJR2 p.80
+- Monty Haul Campaigns — DMG p.82
+- Moon Dancer (aka Firestar), — MCA4 p.30
+- Moonbeam (P 5th) — TOM p.223
+- Mordenkainen’s Disjunction (Wiz 9) — PHB p.249
+- Mordenkainen’s Faithful Hound (Wiz 5) — PHB p.217
+- Mordenkainen’s Lucubration (Wiz 6) — PHB p.228
+- More Than Just Hack-and-Slash — DMG p.51
+- More Than Just Hack-and-Slash — PHB p.118
+- Morena (Fish, Tropical) — MCA4 p.36
+- Mount Olympus and Yggdrasil — PS-POC p.8
+- Mounted Combat .........0.......6 — DMG p.76
+- Move Earth (W 6th) — TOM p.179
+- Move Earth (Wiz 6) — PHB p.228
+- Movement and Missile Combat — PHB p.128
+- Movement aril Missile Combat — DMG p.58
+- Movement in Cambat......., — DMG p.58
+- Movement in Combat — PHB p.127
+- Movement in Melee — PHB p.128
+- Muamman Duathal — DMGR4 p.30
+- Mud Zombie (Zombie, Mud) — MCA4 p.94
+- Mugging—the Thief's KO — PHBR2 p.114
+- Multi- and Dual-Class Druids — PHBR13 p.20
+- Multi- or Dual classed Thieves — PHBR2 p.125
+- Multi-Class and Dual-Class Characters — OA p.28
+- Multi-Class and Dual-Class Characters — PHB p.61
+- Multi-Class Benefits and Restrictions — PHB p.61
+- Multi-class characters — PHB p.61
+- Multi-Class Combinations — PHB p.61
+- Multi-classed Thieves — PHBR2 p.72
+- multiple attacks — PHB p.126
+- multiple attacks — PHB p.36
+- Multiple Attacks and Initiative — PHB p.126
+- Multiple Character Problems — DMG p.12
+- Multiple Style Specializations .............-...-.4 — PHBR1 p.62
+- Multiple Styles and Combining Styles — OA p.106
+- Mummy, Bog ...............000000 — MCA4 p.57
+- Mummy, Greater — MM p.262
+- Music of the Spheres (P 2nd) — TOM p.60
+- Musical Instrument — PHB p.83
+- Mustard Jelly — MM p.276
+- Mutate, Troll (Troll) — MCA4 p.84
+- Myrlochar — FOR2 p.117
+- Mysterious Traveler — DS-WW p.151
+- Mystic Transfer* (P 2nd) — TOM p.61
+- Mystical Organ — BOA p.159
+- Myth Drannor ,......66.-eeee0s — PHBR8 p.25
+- Narwhal (Whale) — MM p.358
+- Natural armor class — PHB p.102
+- Natural weapons — PHB p.120
+- ncaa eae — MAGENC1 p.47
+- ne eeae — WCC2 p.16
+- Nebelun (the Meddler) — DMGR4 p.36
+- Necromancy spells — PHB p.108
+- Necromantic sphere — PHB p.50
+- Necrophidius (Death Worm) — MM p.170
+- Negative Plane Protection (Pr 3) — PHB p.269
+- Neo-Otyugh (Otyugh) ..... 283 = Plant, Intelligent — MM p.293
+- Nerve Manipulation — DS-WW p.75
+- Neutralize Poison (P 4th) — TOM p.219
+- Neutralize Poison (Pr 4) — PHB p.277
+- New Giustenal Locations — DS-SILT p.81
+- New Magical ltems — SJR2 p.69
+- New Nonweapon Proficiencies — DS-WW p.30
+- New Nonweapon Proficiencies — PHBR15 p.31
+- New Ship Catalogue — SJR2 p.89
+- New Weapon Proficiencies — DS-DP p.90
+- Night Hunter (Bat) — MM p.15
+- Nightmare., — MM p.269
+- Nightwolf (Vodoni Scout) ........-.--- — WCC2 p.36
+- Ninja Class Requirements — PHBR15 p.6
+- Ninja Experience Levels .........-.+ — PHBR15 p.5
+- Ninja in a Non-Ninja Party — PHBR15 p.102
+- Ninja in the Outer World — PHBR15 p.99
+- Ninja Kits in the Campaign — PHBR15 p.115
+- Ninth-Level Spells — PHB p.245
+- Nixie (Sprite) ...........- — MM p.328
+- No Specialist Wizards (side bar) — DS-DP p.21
+- Noble Asperii (Asperii) — MCA4 p.8
+- Non-Aligned Creatures — PHB p.66
+- Non-Detection (W 3rd) — TOM p.152
+- Non-Standard Ammunition — WCC3 p.20
+- Non-Thief Guildmembers — PHBR2 p.73
+- Nonaligned creatures — PHB p.66
+- Nondetection (Wiz 3) — PHB p.195
+- Nonlethal combat — PHB p.128
+- nonlethal combat — PHB p.130
+- Nonlethal Combat and Creatures — PHB p.131
+- nonlethal penalty — PHB p.130
+- Nonplayer character reactions — PHB p.25
+- Nonplayer Characters — CGR1 p.114
+- Nonweapon Proficiencies — PHB p.73
+- Nonweapon Proficiencies — PHB p.74
+- Nonweapon Proficiencies — PHBR15 p.10
+- Nonweapon Proficiencies — PHBR15 p.30
+- Nonweapon Proficiency Descriptions — PHB p.77
+- Now: Current News and Rumors — MENZO-CITY p.19
+- NPC Magical ltems.... . beens — DMG p.114
+- NPGS 56 oy ness cssiscees — MM p.379
+- Nystul’s Magic Aura (W Ist) — TOM p.136
+- Nystul’s Magical Aura (Wiz 1) — PHB p.177
+- Object Reading — DS-WW p.31
+- Obscurement (P 2nd) — TOM p.206
+- Obscurement (Pr 2) — PHB p.262
+- Obsidian Skeleton (Skeleton) — MCA4 p.73
+- oc oc once cc ccc eneee eee ceeeee — GA p.104
+- Ocean Voyaging......... beeerevees — DMG p.126
+- Ochre Jelly......., — MM p.278
+- of spellcaster — PHB p.111
+- Officials and Social Rank ....0...20 — DMG p.22
+- Ogre Mage — MM p.272
+- Ogre, Half- — MM p.374
+- Olive Slime .. 2.000.004 — MM p.276
+- Olive Slime Creature — MM p.276
+- Open doors, by Strength — PHB p.20
+- Opposite Reaction — DS-WW p.142
+- Opposition schools — PHB p.45
+- Opposum (Mammal, Small) — MM p.244
+- Optional Peaceful Proficiency Bonus ..................., — OA p.52
+- Optional Rule: Dodging — PHBR2 p.32
+- Optional Rule: Hide Plating .....0..66.046 — WCC1 p.70
+- Orbs of Dragonkind — BOA p.65
+- Orbus (Beholder) — MM p.26
+- Organization of rule books — PHB p.8
+- Oriental Adventures Armor Illustrations — OA p.44
+- Oriental Adventures Weapon Illustrations — OA p.45
+- Oriental Magical Items — OA p.0
+- Oronis the Reformed Dragon King (side bar) — DS-DP p.34
+- Other Character Creation Notes — PHBR15 p.11
+- Other Characteristics — CGR1 p.27
+- Other Characteristics — PHB p.32
+- Other Duties — PHBR2 p.00
+- Other Encounters ...........-- — PS-POC p.108
+- Other Encounters .............- — PS-POC p.92
+- Other Magical Diseases — DMG p.131
+- Other Ninja-Type Organizations — PHBR15 p.125
+- Otiluke’s Freezing Sphere (Wiz 6) — PHB p.228
+- Otiluke’s Resilient Sphere (Wiz 4) — PHB p.204
+- Otiluke’s Telekinetic Sphere (Wiz 8) — PHB p.241
+- Otter (Mammal, Small), — MM p.244
+- Otto’s Irresistible Dance (Wiz 8) — PHB p.241
+- OVERLAND MOVEMENT ........... 125 | Table 119: WEAPONEGO — DMG p.188
+- Owl (Bird) — MM p.27
+- Owlbear — MM p.284
+- OWS — DMG p.76
+- Oyster, Giant (see Clam, Giant) — MCA4 p.16
+- paladin ability — PHB p.39
+- paladin immunity — PHB p.39
+- paladin limit — PHB p.40
+- Pandemonium’s Inhabitants — PS-POC p.90
+- Part Five: The Groaning City — DS-SILT-ADV p.46
+- Part Four: The Sunken City — DS-SILT-ADV p.43
+- Part One: Tales of the Ruins — DS-SILT-ADV p.6
+- Part Seven: New Giustenal — DS-SILT-ADV p.56
+- Part Three: The Ruins of Giustenal — DS-SILT-ADV p.37
+- Part Two: In the Silt Sea — DS-SILT-ADV p.23
+- Part Water (P 6th) — TOM p.229
+- Part Water (W 6th) — TOM p.180
+- Part Water (Wiz 6) — PHB p.229
+- Pass Plant (P 5th) — TOM p.223
+- Pass Without Trace (P Ist) — TOM p.201
+- Pass Without Trace (Pr 1) — PHB p.256
+- Passive Contact — DS-WW p.88
+- Passwall (W Sth) — TOM p.171
+- Past Life (W 2nd) — TOM p.22
+- Patternweave** (W Ist) — TOM p.20
+- Pech (Elemental, Earth Kin) — MM p.102
+- Pedipalp — FOR2 p.118
+- Perils of Giustenal — DS-SILT p.46
+- Permanency (W 8th) — TOM p.190
+- Permanency (Wiz 8) — PHB p.242
+- Permanent and Crippling Eflecis - — PHBR1 p.0
+- Permanent Illusion (W 6th) — TOM p.180
+- Permanent Illusion (Wiz 6) — PHB p.229
+- Permissible Armor and Weapons............++++ — DMGR8 p.86
+- Permissible Armor and Weapons............-+++ — DMGR8 p.66
+- Permissible Armor and Weapons.............-.++ — DMGR8 p.11
+- Pernicon (Insect) — MM p.204
+- Personal Reading (P Ist) — TOM p.54
+- Personality Types — PHBR13 p.76
+- Petrification, system shock — PHB p.21
+- Phantasmal Force (W Ist) — TOM p.137
+- Phantasmal Force (Wiz 1) — PHB p.177
+- Phantasmal Killer (W 4th) — TOM p.160
+- Phantasmal Killer (Wiz 4) — PHB p.205
+- Phantom Steed (W 3rd) — TOM p.152
+- Phantom Steed (Wiz 3) — PHB p.195
+- Phase Door (W 7th) — TOM p.185
+- Phase Door (Wiz 7) — PHB p.235
+- Phase Object — DS-WW p.82
+- Pheromone Discharge — DS-WW p.144
+- Phisarazu (Spyder-Fiend) — MCA4 p.76
+- Phobia Amplification — DS-WW p.89
+- Phoenix .....---.ssscsc.0- — MM p.288
+- Photosynthesis — DS-WW p.77
+- Physical Mirror (P 6th) — TOM p.102
+- Piercing weapons — PHB p.120
+- Pig, Giant (Mammal, Small) — MM p.244
+- Pig, Wild (Mammal, Small) — MM p.244
+- Pike, Giant (Fish) — MM p.117
+- Piranha (Fish) ........00+00 — MM p.117
+- Pirate Mate with Rapier and Parrot — WCC1 p.86
+- pisses ereisie cis eucerRes sreasie nese MaKe SHSe — GA p.98
+- Pit Snatcher — DS-SILT-MC p.20
+- Placement of Treasure... ......2..,....., — DMG p.80
+- Planar Quest (P Q) — TOM p.117
+- Planar Transposition — DS-WW p.78
+- Plane Shift (P 5th) — TOM p.224
+- Plane Shift (Pr 5) — PHB p.283
+- Planned and Random Encounter Treasures — DMG p.82
+- Plant Door (P 4th) — TOM p.219
+- Plant Growth (P 3rd) — TOM p.212
+- Plant Growth (Pr 3) — PHB p.269
+- Plant Growth (W 4th) — TOM p.161
+- Plant Growth (Wiz 4) — PHB p.205
+- Plant identification — PHB p.52
+- Plant Mind — DS-WW p.88
+- Plant, Dangerous — MM p.291
+- Platinum Horror (Clockwork Horror) — MCA4 p.17
+- Player Character Ability Scores — CGR1 p.100
+- Player Character Alignment — DMG p.24
+- Player Character Classes — CGR1 p.102
+- Player Character Obligations — PHB p.153
+- Player Character Races — CGR1 p.102
+- Player character races — PHB p.26
+- Player Characters and Specialists — DMGR8 p.121
+- Player-Character Guildmasters — PHBR2 p.79
+- Players with Multiple Characters ....0 — DMG p.12
+- Playing the Character’s Alignment — PHB p.66
+- Playing The Lone Wolf — PHBR15 p.104
+- Pocket Dimension — DS-WW p.83
+- Poison and Sedatives — PHBR2 p.112
+- Poison Sense — DS-WW p.36
+- Poison Simulation — DS-WW p.76
+- Poisonous Frog (Frog) — MM p.119
+- Pole weapon, charging — PHB p.128
+- Polymorph Any Object (Wiz 8) — PHB p.242
+- Polymorph Other (W 4th) — TOM p.161
+- Polymorph Other (Wiz 4) — PHB p.205
+- Polymorph Self (W 4th) — TOM p.161
+- Polymorph Self (Wiz 4) — PHB p.206
+- Polymorph, system shock — PHB p.21
+- Poor Conditions, ...0.0..2......0---5 — DMG p.34
+- poor visibility — PHB p.79
+- Porcupine Fish (Fish, Tropical) — MCA4 p.36
+- Portals, Gates, Paths, and More — PS-POC p.6
+- Position of Attackers and Anack Rolls — DMG p.58
+- Post-Hypnotic Suggestion — DS-WW p.89
+- Potent & Useful Symbols & Runes — SB p.64
+- Potion, drinking in combat — PHB p.122
+- Power Word, Blind (W 8th) — TOM p.191
+- Power Word, Blind (Wiz 8) — PHB p.243
+- Power Word, Kill (W 9th) — TOM p.196
+- Power Word, Kill (Wiz 9) — PHB p.249
+- Power Word, Stun (W 7th) — TOM p.185
+- Power Word, Stun (Wiz 7) — PHB p.235
+- Praying for spells — PHB p.111
+- Pre-Campaign Learning — PHBR15 p.43
+- Pre-Rolled Characters....0.00.0.0.000 — DMG p.21
+- Precognition — DS-WW p.31
+- Predestination — DS-WW p.139
+- Predicting weather — PHB p.87
+- Preparing a Calendar — DMG p.122
+- Prerequisites to Learning Martial Arts — PHBR15 p.42
+- Preservation (P Q) — TOM p.118
+- Priest Kits — CGR1 p.45
+- Priesthoods, Powers, and Deity Strength — DMGR4 p.6
+- Priests of Specific Mythoi — PHB p.49
+- Prime requisite — PHB p.36
+- Prismatic Dragon (Dragon, Prismatic) — MCA4 p.26
+- Prismatic Sphere (W 9th) — TOM p.196
+- Prismatic Sphere (Wiz 9) — PHB p.249
+- Prismatic Spray (W 7th) — TOM p.186
+- Prismatic Spray (Wiz 7) — PHB p.235
+- Prismatic Wall (W 8th) — TOM p.191
+- Prismatic Wall (Wiz 8) — PHB p.243
+- Probability Control (P 4th) — TOM p.83
+- Probability Manipulation — DS-WW p.91
+- Probability Travel — DS-WW p.64
+- Problem Backgrounds., — DMG p.53
+- Produce Fire (P 4th) — TOM p.219
+- Produce Fire (Pr 4) — PHB p.278
+- Produce Flame (P 2nd) — TOM p.206
+- Produce Flame (Pr 2) — PHB p.262
+- Producing Antidotes — PHBR2 p.113
+- Proficiencies — CGR1 p.105
+- proficiencies — PHB p.71
+- Proficiencies and Martial Arts — PHBR15 p.30
+- Proficiency Descriptions — PHBR15 p.31
+- Proficiency Tables ...........0 — OA p.0
+- Programmed Illusion (W 6th) — TOM p.180
+- Programmed Illusion (Wiz 6) — PHB p.229
+- Project Force — DS-WW p.41
+- Project Image (W 6th) — TOM p.180
+- Project Image (Wiz 6) — PHB p.229
+- Prone and Entangled Opponents — PHBR15 p.62
+- Properties — OA p.1
+- Protection aura, paladin — PHB p.39
+- Protection from Cantrips (Wiz 2) — PHB p.186
+- Protection From Evil (P 1st) — TOM p.201
+- Protection from Evil (Pr 1) — PHB p.256
+- Protection From Evil (W 1st) — TOM p.137
+- Protection from Evil (Wiz 1) — PHB p.177
+- Protection from Evil, 10’ Radius (Pr 4) — PHB p.278
+- Protection From Evil, 10’ Radius (Wiz 3) — PHB p.195
+- Protection From Fire (P 3rd), — TOM p.212
+- Protection From Fire (Pr 3) — PHB p.270
+- Protection from Lightning (Pr 4) — PHB p.278
+- Protection Rackets ...........-0605 — PHBR2 p.56
+- Protection sphere — PHB p.50
+- Providing Information — PHBR2 p.54
+- Pseudodragon (Dragonet) — MM p.1
+- Psionic Blast — DS-WW p.89
+- Psionic Inflation — DS-WW p.101
+- Psionic Residue — DS-WW p.153
+- Psionic Sense — DS-WW p.101
+- Psionic Vampirism — DS-WW p.92
+- Psionics and Race — DS-WW p.5
+- Psionics and Society — DS-WW p.7
+- Psionics on Athas — DS-WW p.3
+- Psychic Blade — DS-WW p.92
+- Psychic Clone — DS-WW p.94
+- Psychic Crush — DS-WW p.76
+- Psychic Drain — DS-WW p.101
+- Psychic Impersonation — DS-WW p.90
+- Psychic Messenger — DS-WW p.90
+- Psychic Surgery — DS-WW p.95
+- Psychokinetic Devotions — DS-WW p.72
+- Psychokinetic Sciences — DS-WW p.67
+- Psychometabolic Devotions — DS-WW p.76
+- Psychometabolic Sciences — DS-WW p.74
+- Psychometron of Nerad — BOA p.77
+- Psychoportive Sciences — DS-WW p.78
+- Puddingfish (Fish, Athasian) — MCA4 p.32
+- Punching and Wrestling — PHB p.128
+- Punching and Wrestling Specialization .........+...44 — PHBR1 p.61
+- Purify Food & Drink (P 1st) — TOM p.202
+- Purify Food & Drink (Pr 1) — PHB p.256
+- Putting on armor — PHB p.101
+- Pygmy (Human, Pygmy) — MCA4 p.50
+- Pyrotechnics (P 3rd) — TOM p.212
+- Pyrotechnics (Pr 3) — PHB p.270
+- Pyrotechnics (W 2nd) — TOM p.144
+- Pyrotechnics (Wiz 2) — PHB p.186
+- Quaggoth — MM p.298
+- Queen Ehlissa's Marvelous Nightingale — BOA p.78
+- Quest (P 5th). ............-- — TOM p.224
+- Quick-draw shot ......+++++5004 — PHBR8 p.74
+- Quorlinn — DMGR4 p.00
+- Race, character class options — PHB p.16
+- Racial Ability Adjustments — PHB p.27
+- Racial Ability Requirements — PHB p.27
+- racial adjustments — PHB p.27
+- Radial Navigation — DS-WW p.36
+- Rainbow (P Sth) — TOM p.224
+- Rainbow Pattern (W 4th) — TOM p.162
+- Rainbow Pattern (Wiz 4) — PHB p.206
+- Raise Dead (P 5th) — TOM p.224
+- Rakshasa — MM p.290
+- Rakuplis (Spyder-Fiend) — MCA4 p.76
+- Ramming Damage .......-......04.4 — WCC3 p.8
+- Ramming Restrictions ...............04 — WCC3 p.8
+- Rams and Ship Construction — WCC1 p.61
+- Random Causality (P 3rd) — TOM p.69
+- Random Encounter Tables — DMG p.96
+- Random encounters — PHB p.147
+- Random Encounters «6.00.00... 0.0.00 — DMG p.96
+- Random Game Set-Up ...........0 — WCC3 p.19
+- range penalty — PHB p.131
+- Ranged weapons, halfling bonus — PHB p.32
+- Rangers 0.0000 000 -0000.0000 20200 — DMG p.9
+- Rapport (P 4th) — TOM p.84
+- Rary’s Mnemonic Enhancer (Wiz 4) — PHB p.206
+- Rastipedes — CGR1 p.22
+- Rate ot Advancement .....000.000.2.0.0 — DMG p.49
+- Ravenloft Siren (Siren, Ravenloft) — MCA4 p.72
+- RAVENLOFT® Campaign World .,..........,++ — PHBR8 p.27
+- Ray of Enfeeblement (W 2nd) — TOM p.145
+- Ray of Enfeeblement (Wiz 2) — PHB p.187
+- Ray, Electric (Fish, Tropical) — MCA4 p.36
+- Reaction adjustment — PHB p.20
+- Read Magic (W Ist) — TOM p.137
+- Read Magic (Wiz 1) — PHB p.178
+- Reading, bards — PHB p.60
+- Reading/writing — PHB p.83
+- Reading/Writing ............seseeeee — PHBR2 p.19
+- receiving from deity — PHB p.48
+- Receptacle — DS-WW p.102
+- Recharging Magical ftems.............., — DMG p.88
+- Recorder of Ye'Cind — BOA p.79
+- Recording Kits on the Character Sheet — PHBR2 p.44
+- Recovering Frem Temporary Damage .......----.-- — PHBR1 p.82
+- Red Abishai (Baatezu) — MM p.11
+- Red Dragon..........- — MM p.68
+- Reduction — DS-WW p.62
+- Reflecting Pool (P 4th), — TOM p.219
+- Reflecting Pool (Pr 4) — PHB p.278
+- Regalia of Neutrality — BOA p.80
+- Regenerate — DS-WW p.76
+- Regenerate (P 7th) — TOM p.234
+- Regenerate (Pr 7) — PHB p.297
+- regeneration — PHB p.21
+- Regional language — PHB p.27
+- Reincarnate (P 7th) — TOM p.234
+- Reincarnate (Pr 7) — PHB p.297
+- Reincarnation (W 6th) — TOM p.181
+- Reincarnation (Wiz 6) — PHB p.230
+- Related Weapon Bonus — PHB p.72
+- related weapons — PHB p.72
+- Relations with Others — PHBR13 p.73
+- Relationship with Merchants — PHBR2 p.69
+- Relationships with other Guilds — PHBR2 p.69
+- Religion inthe Stars — SJR2 p.73
+- Religious Factors. ..........0...566 — PHBR2 p.59
+- Remove Curse (P 3rd) — TOM p.213
+- Remove Curse (Pr 3) — PHB p.270
+- Remove Curse (W 4th) — TOM p.162
+- Remove Curse (Wiz 4) — PHB p.207
+- Remove Fear (P 1st) — TOM p.202
+- Remove Fear (Pr 1) — PHB p.256
+- Remove Paralysis (P 3rd) — TOM p.213
+- Remove Paralysis (Pr 3) — PHB p.271
+- Removing armor — PHB p.101
+- renee eee — SJ-CONC p.51
+- Repeat Action (P 5th) — TOM p.95
+- Repel Insects (P 4th) — TOM p.220
+- Repel Insects (Pr 4) — PHB p.279
+- Reptile Mind — DS-WW p.152
+- Repugnance — DS-WW p.90
+- Repulsion (W 6th) — TOM p.181
+- Repulsion (Wiz 6) — PHB p.230
+- Required Materials — PHB p.11
+- Requirements of the Priesthood — DMGR4 p.15
+- Research, spells — PHB p.113
+- Researching Magical Items — DMG p.84
+- Resist Fire (P 2nd) — TOM p.206
+- Resist Fire/Resist Cold (Pr 2) — PHB p.262
+- Resistance to charm — PHB p.30
+- Resistance to spells — PHB p.29
+- Resistance to|sleep/charm — PHBR8 p.76
+- resistance, elves — PHB p.29
+- resistance, half-elves — PHB p.30
+- Responsibilities of Guild Membership — PHBR2 p.53
+- Restoration (P 7th) — TOM p.235
+- Restoration (Pr 7) — PHB p.298
+- restrictions — PHB p.27
+- resurrection — PHB p.141
+- Resurrection (Pr 7) — PHB p.298
+- Resurrection survival — PHB p.21
+- Retinae — SJR2 p.46
+- Retrospection — DS-WW p.103
+- Return Flight — DS-WW p.146
+- Revelation (P Q) — TOM p.118
+- Revenant .......-..ss.00s40 — MM p.302
+- Reverse Gravity (W 7th) — TOM p.186
+- Reverse Gravity (Wiz 7) — PHB p.236
+- Reverse Time (P 6th) — TOM p.103
+- Reversion (PQ) — TOM p.118
+- Ride the Wind (W 2nd) — TOM p.23
+- Riding Horse (Horse) — MM p.194
+- Right or left handed characters — PHB p.32
+- Rigid Thinking (P 3rd) — TOM p.70
+- Ring of Hands* (P Ist) — TOM p.54
+- rising as after death — PHB p.140
+- Risks al Horse Buying. ....00000 0.0260 — DMG p.37
+- Robbing the Robbers — PHBR2 p.110
+- Robe of Healing (PQ) — TOM p.119
+- Rocky badland — DS-IT-CMD p.3
+- Rod of Seven Parts — BOA p.91
+- Rogue Kits — CGR1 p.51
+- Role-playing Druids — PHBR13 p.58
+- Roll of 20 or 1 — PHB p.121
+- Rolling Ability Scores — PHB p.18
+- Rolling Saving Throws — PHB p.133
+- Rolling Saving Throws .... 2.0.2... 2 — DMG p.65
+- Rope Trick (W 2nd) — TOM p.145
+- Rope Trick (Wiz 2) — PHB p.187
+- Rothe — FOR2 p.120
+- Rothé (Mammal) — MM p.241
+- Ruby Golem (Golem, Gemstone) — MCA4 p.44
+- Rudder of Maneuverability ......0.0...0.004 — WCC1 p.85
+- Running this Adventure — DS-SILT-ADV p.5
+- Sacred Groves........+..++ — PHBR13 p.107
+- Sacred Guardian (P Ist) — TOM p.55
+- Safe Path — DS-WW p.68
+- Safeguarding (W 5th) — TOM p.35
+- Sanctuary (P Ist) — TOM p.202
+- Sapphire Dragon .,, — MM p.73
+- saving throw — PHB p.168
+- saving throw bonus — PHB p.114
+- saving throw bonus — PHB p.28
+- saving throw bonus — PHB p.135
+- Saving Throw Priority — PHB p.134
+- Scallion (aka Fish, Ascallion). 2.0.00. .04 — MCA4 p.31
+- Scepter of the Sorcerer-Kings — BOA p.95
+- Scho aa a Eeokmebes Beh gider) — MM p.21
+- Screen (W 8th) — TOM p.192
+- Scro — CGR1 p.23
+- Scrub plain — DS-IT-CMD p.2
+- Sea Anemone, Giant (Anemone) — MCA4 p.7
+- Sea Elf (Elf, Aquatic) — MM p.110
+- Sea Hermit .............0...0 — MCA4 p.63
+- Sea Serpent, Sea Glutton — MCA4 p.65
+- Sea Worm, Echyan — MCA4 p.66
+- Seahorse, Giant (Fish) — MM p.117
+- Seal of Jafar al-Samal — BOA p.97
+- Seamstress/tailor — PHB p.84
+- Seatter Diagram. .....200..00000-5--20 — DMG p.63
+- Seawolf (Lycanthope) — MM p.232
+- Seclusion (P 6th) — TOM p.103
+- Second Generation Dray — DS-SILT p.93
+- Second-Level Spells — PHB p.180
+- Second-Level Spells — PHB p.257
+- Secrecy Within the Campaign — PHBR15 p.105
+- Secret Page (W 3rd) — TOM p.152
+- Secret Page (Wiz 3) — PHB p.196
+- See Ethereal — DS-WW p.68
+- See Magic — DS-WW p.68
+- See Sound — DS-WW p.37
+- Seeming (W Sth) — TOM p.171
+- Segojan Earthcaller — DMGR4 p.37
+- Sehanine (Moonbow) — DMGR4 p.22
+- Selected Psionic Items — DS-WW p.63
+- Self-Improvement by Meditation — DS-WW p.58
+- Self-Protection and Combat ., — PHBR2 p.100
+- Send Thoughts — DS-WW p.91
+- Sense Shifting (W 2nd) — TOM p.23
+- Sensitivity to Observation — DS-WW p.69
+- Sensory Suppression — DS-WW p.88
+- Sepia Snake Sigil (W 3rd) — TOM p.152
+- Sepia Snake Sigil (Wiz 3) — PHB p.196
+- Sequester (W 7th) — TOM p.186
+- Sequester (Wiz 7) — PHB p.236
+- Serpent, Sea (Sea Serpent) — MCA4 p.65
+- Serten’s Spell Immunity (Wiz 8) — PHB p.244
+- Seventh-Level Spells — PHB p.232
+- Seventh-Level Spells — PHB p.292
+- sf (Elf, Drow). ....-... 113. ~=«- Faerie (Elf, Grey) — MM p.108
+- Shades (W 6th) — TOM p.181
+- Shadow Door (W Sth) — TOM p.171
+- Shadow Door (Wiz 5) — PHB p.218
+- Shadow Dragon — MM p.85
+- Shadow Engines (P 7th) — TOM p.108
+- Shadow Magic (W Sth) — TOM p.171
+- Shadow Magic (Wiz 5) — PHB p.218
+- Shadow Monsters (W 4th) — TOM p.162
+- Shadow Monsters (Wiz 4) — PHB p.207
+- Shadow Walk — DS-WW p.83
+- Shadow Walk (W 7th) — TOM p.186
+- Shadow Walk (Wiz 7) — PHB p.236
+- Shadow, Slow Shadow — MCA4 p.69
+- Shape Change (W 9th) — TOM p.196
+- Shape Change (Wiz 9) — PHB p.250
+- Shapechange, druid ability — PHB p.52
+- Share Strength — DS-WW p.63
+- Shark (Fish) — MM p.117
+- Shark, Athasian (Fish, Athasian) — MCA4 p.32
+- SHELLFISH, GIANT (see Clam, Giant) — MCA4 p.16
+- Shillelagh (P Ist) — TOM p.202
+- Shillelagh (Pr 1) — PHB p.257
+- Ship Construction Tables — WCC1 p.65
+- Ship Design and Architecture — WCC1 p.63
+- Ship Movement while Grappled ......- — WCC3 p.14
+- Ship Tonnage and Hull Construction — WCC1 p.60
+- Ship's Wheel of Manewverability — WCC1 p.90
+- Shocking Grasp (W Ist) — TOM p.137
+- Shocking Grasp (Wiz 1) — PHB p.178
+- Shooting Stars (P Q) — TOM p.119
+- Short-Change Swindles .........- — PHBR2 p.109
+- Should You Use Randam Encounters? — DMG p.96
+- Shrieking Walls (P Sth) — TOM p.95
+- Sideways-Glancing Figurehead — WCC1 p.79
+- Siege Damage........000000000 000000 — DMG p.76
+- Sight Link — DS-WW p.91
+- Silence, 15’ Radius (P 2nd) — TOM p.206
+- Silence, 15’ Radius (Pr 2) — PHB p.263
+- Silencer of Bodach — BOA p.98
+- Silent movement — PHB p.56
+- Silt Serpent — DS-SILT-MC p.24
+- Silt Skimmer Construction — DS-SILT p.21
+- Silver Horror (Clockwork Horror) — MCA4 p.17
+- Silver Shadow (Lyc., Lythari) «2.2.2.0 — MCA4 p.54
+- Simulacrum (W 7th) — TOM p.186
+- Simulacrum (Wiz 7) — PHB p.236
+- Single-Weapon Proficiency Weapon Specialization — PHBR1 p.58
+- Sinister (Bat) ...-.2...2..2 — MM p.15
+- Sink (W 8th) — TOM p.192
+- Siren, Ravenloft — MCA4 p.72
+- Size and Wealth of Communities — PHBR2 p.57
+- Skeleton Ship (Boneship) — WCC2 p.42
+- Skeleton, Obsidian (Defiler) — MCA4 p.75
+- Skeleton, Warrior — MM p.317
+- Skunk (Mammal) — MM p.241
+- Skyfish (Fish, Athasian) — MCA4 p.32
+- Skyfisher (Bird) — MM p.27
+- Slashing weapons — PHB p.120
+- Sleek (Mammal) — MM p.241
+- Slime (Ooze/Slime/Jelly) — MM p.276
+- Slings, halfling bonus — PHB p.32
+- Slow Poison (P 2nd) — TOM p.207
+- Slow Poison (Pr 2) — PHB p.263
+- Slow Rot (P 3rd) — TOM p.70
+- Slow Shadow (Shadow) — MCA4 p.69
+- Slug, Giant ............,, — MM p.319
+- Smilodon (Cat, Great) — MM p.36
+- Snagtooth Shipbuilding — WCC1 p.35
+- Snake Charm (P 2nd) — TOM p.207
+- Snake Charm (Pr 2) — PHB p.263
+- Snake, Mahogany Constrictor — MCA4 p.74
+- Social Campaign Environment — PHBR2 p.117
+- Social Overview of Thieves ..., — PHBR2 p.117
+- Solid Fog (W 4th) — TOM p.163
+- Solifugid — FOR2 p.122
+- Solipsism (P 4th) — TOM p.84
+- Solonor Thelandira — DMGR4 p.25
+- Solving the Problems ot a New Spell — DMG p.44
+- Sol’s Searing Orb (P 6th) — TOM p.104
+- Some Known Traps of Menzoberranzan — MENZO-CITY p.95
+- Sonic Mold (Mold) — MCA4 p.56
+- Sound Link — DS-WW p.91
+- Sources of Energy (side bar) — DS-DP p.62
+- Spacefaring Companies — SJR2 p.57
+- Spacewarp (P 7th) — TOM p.109
+- Spatial Distortion — DS-WW p.83
+- Speak with Animals (P 2nd) — TOM p.207
+- Speak with Animals (Pr 2) — PHB p.263
+- Speak With Dead (P 3rd) — TOM p.214
+- Speak With Dead (Pr 3) — PHB p.271
+- Speak With Monsters (P 6th) — TOM p.229
+- Speak With Monsters (Pr 6) — PHB p.290
+- Speak With Plants (P 4th) — TOM p.220
+- Speak With Plants (Pr 4) — PHB p.279
+- Special disadvantages — PHBR8 p.78
+- Special Events and Occurrences — PHBR2 p.81
+- Special Function Arrows .........+ — PHBR2 p.96
+- Special Maneuvers ........000.00 00.000 — OA p.102
+- Special Social Factors — PHBR2 p.68
+- specialist bonus — PHB p.45
+- Specialist Wizards — PHB p.45
+- Specializing in Martial Arts — PHBR15 p.40
+- Species enemy — PHB p.40
+- Specific Encumbrance — PHB p.102
+- Specific Injuries (Optional Rule)...., — DMG p.74
+- specific mythos — PHB p.49
+- Spectral Force (W 3rd) — TOM p.153
+- Spectral Force (Wiz 3) — PHB p.197
+- Spectral Hand (W 2nd) — TOM p.145
+- Spectral Hand (Wiz 2) — PHB p.188
+- Spectral Scion — MCA4 p.75
+- speed factors — PHB p.127
+- Spell Components — PHB p.113
+- Spell Descriptions — PHB p.113
+- Spell Immunity (P 4th) — TOM p.220
+- Spell Immunity (Pr 4) — PHB p.279
+- Spell Shape** (W 7th) — TOM p.42
+- Spell Turning (W 7th) — TOM p.187
+- Spell Turning (Wiz 7) — PHB p.237
+- Spellcasting and Initiative — PHB p.127
+- spellcraft proficiency — PHB p.85
+- Spells Allowed (Spheres of Influence) — PHB p.49
+- spells and initiative — PHB p.127
+- spells, paladin casting — PHB p.39
+- spells, ranger casting — PHB p.41
+- Sphere of Security (P Q) — TOM p.119
+- Spider Climb (W Ist) — TOM p.138
+- Spider Climb (Wiz 1) — PHB p.179
+- Spider Touch — DS-WW p.77
+- Spider, Subterranean — FOR2 p.123
+- Spike Growth (P 3rd) — TOM p.214
+- Spike Growth (Pr 3) — PHB p.271
+- Spike Stones (P 5th) — TOM p.225
+- Spike Stones (Pr 5) — PHB p.285
+- Spikes and Line.,.............--.- — PHBR2 p.97
+- Spiral of Degeneration (P Q) — TOM p.120
+- Spirit Armor (W 3rd) — TOM p.26
+- Spirit Lore — DS-WW p.66
+- Spirit of Power” (P 7th) — TOM p.109
+- Spirit Sense — DS-WW p.37
+- Spiritual Hammer (P 2nd) — TOM p.207
+- Spiritual Hammer (Pr 2) — PHB p.263
+- Spiritual Wrath" (P 6th) — TOM p.105
+- Spithriku (Spyder-Fiend) — MCA4 p.76
+- Spitting Crawler — FOR2 p.125
+- Split Personality — DS-WW p.96
+- Spriggan (Gnome, Spriggan) — MM p.159
+- Springing traps — PHB p.56
+- Spyder-Fiend — MCA4 p.76
+- Squaring the Circle (W 3rd) — TOM p.27
+- Squeaking Floors (P 3rd) — TOM p.70
+- Squid, Giant ,....... 0.00.4 — MM p.331
+- Squirrel (Mammal, Small) — MM p.244
+- Squirrel-Folk (aka Kercpa) — MCA4 p.52
+- ss nace — MM p.358
+- Stabbing in the back — PHB p.57
+- Stabilize** (W 9th) — TOM p.47
+- Stalker, Dream (Dream Stalker) — MCA4 p.29
+- Standard Initiative Procedure — PHB p.124
+- Standard Initiative Procedure oo. ..00 — DMG p.55
+- Stapling shot ........------.-+ — PHBR8 p.74
+- Starfish, Giant — MCA4 p.82
+- Starfish, Giant Sunstar — MCA4 p.82
+- Starshine (P 3rd)., — TOM p.214
+- Starting a SPELLJAMMER® Campaign — CGR1 p.97
+- Starting fires — PHB p.81
+- Starting funds — PHB p.89
+- Stasis Field — DS-WW p.104
+- Static Discharge — DS-WW p.74
+- Steal Enchantment (W 7th) — TOM p.42
+- Stegosaurus (Dinosaur)... ., — MM p.54
+- Stench Kow (Mammal) — MM p.241
+- Step-by-Step Character Generation — PHB p.16
+- Stepping into Chaos — PS-POC p.61
+- Stes ues — MCA4 p.59
+- Stewardship — PHBR13 p.108
+- Sticks to Snakes (P 4th) — TOM p.220
+- Sticks to Snakes (Pr 4) — PHB p.280
+- Stinking Cloud (W 2nd) — TOM p.145
+- Stinking Cloud (Wiz 2) — PHB p.188
+- Stone Giant........-2 — MM p.145
+- Stone Shape (P 3rd) — TOM p.214
+- Stone Shape (Pr 3) — PHB p.272
+- Stone Shape (W Sth) — TOM p.171
+- Stone Shape (Wiz 5) — PHB p.218
+- Stone Tell (P 6th) — TOM p.229
+- Stone to Flesh (W 6th) — TOM p.181
+- Stone to Flesh (Wiz 6) — PHB p.230
+- Stonemasonry — PHB p.85
+- Stoneskin (W 4th) — TOM p.163
+- Stoneskin (Wiz 4) — PHB p.208
+- Stony barren — DS-IT-CMD p.2
+- Stories of Ages Past — DS-SILT p.5
+- Storm of Vengeance (P Q) — TOM p.121
+- Strength (W 2nd) — TOM p.146
+- Strength of One (P 3rd) — TOM p.71
+- Strength of the Land — DS-WW p.147
+- Studded leather armor — PHB p.101
+- Stunning and Incapacitating — PHBR15 p.61
+- Subjective Reality — DS-WW p.89
+- Successful Magic Resistance Rolls — DMG p.67
+- Successful Magic Resistance Rolls — PHB p.136
+- Suffocate (W 7th) — TOM p.43
+- Suggestion (W 3rd) — TOM p.153
+- Suggestion (Wiz 3) — PHB p.197
+- Summary of the Combat Sequence ..................0 — OA p.98
+- Summon Insects (P 3rd) — TOM p.214
+- Summon Insects (Pr 3) — PHB p.272
+- Summon Lycanthrope (W 4th) — TOM p.30
+- Summon Object — DS-WW p.83
+- Summon Planar Creature — DS-WW p.66
+- Summon Planar Energies — DS-WW p.78
+- Summon Shadow (W Sth) — TOM p.171
+- Summon Shadow (Wiz 5) — PHB p.218
+- Summon Slow Shadow — MCA4 p.69
+- Summon Swarm (W 2nd) — TOM p.146
+- Summon Swarm (Wiz 2) — PHB p.188
+- Summoning Monsters — MM p.377
+- Summoning spells — PHB p.107
+- Summoning sphere — PHB p.50
+- Sunken City Locations — DS-SILT p.63
+- Sunray (P 7th) — TOM p.235
+- Sunstar (aka Starfish, Giant) — MCA4 p.82
+- Superior Invisibility — DS-WW p.78
+- Suppress Fear — DS-WW p.88
+- Suppress Magic — DS-WW p.89
+- Surfaces for climbing — PHB p.161
+- Surike/TRrust 2.0 — PHBR1 p.2
+- Survivable Layers — PS-POC p.20
+- Survival in the Abyss — PS-POC p.14
+- Surviving death — PHB p.21
+- Suspend Animation — DS-WW p.63
+- Swan (Bird), — MM p.27
+- swimming penalty — PHB p.158
+- Switch Personality — DS-WW p.78
+- Swordsman) ......-.........20-5 — MCA4 p.19
+- Symbol (W 8th) — TOM p.193
+- Synaptic Static — DS-WW p.91
+- Tabie 11-1: Altitude Movement — WCC3 p.24
+- Table 1-1: Non-Weapon Proficiencies — WCC1 p.7
+- Table 10-1: Ship Locations — WCC3 p.22
+- Table 107; SPECIAL ARMORS — DMG p.139
+- Table 10: Average Height and Weight — PHB p.33
+- TABLE 10: RACIAL ABILITY SCORE LIMITS — OA p.11
+- Table 11-2: 3-D Fire Arcs Lee eens — WCC3 p.24
+- Table 111: POTION COMPATIBILITY — DMG p.141
+- Table 114: WEAPON ALIGNMENT — DMG p.187
+- Table 117; SPECIAL PURPOSE WEAPONS — DMG p.187
+- TABLE 11: HENGEYOKAI CREATURES — OA p.12
+- Table 12: Aging Effects — PHB p.33
+- TABLE 12: CLASS ABILITY SCORE REQUIREMENTS — OA p.14
+- TABLE 13: ARMOR AND WEAPONS PERMITTED BY CLASS — OA p.14
+- Table 13: Class Ability Minimums — PHB p.35
+- Table 14: Warrior Experience Levels — PHB p.36
+- TABLE 15: BARBARIAN BONUSES — OA p.15
+- Table 15: Warrior Melee Attacks per Round — PHB p.36
+- TABLE 16: BARBARIAN CAPABILITIES ..............0 — OA p.15
+- Table 16: Fighter’s Followers — PHB p.38
+- Table 17: Paladin Spell Progression — PHB p.40
+- Table 18. OPTIONAL ABILITIES — DMG p.23
+- Table 18: Ranger Abilities — PHB p.41
+- TABLE 19: KENSAIBONUSES ..........0.0.0.000....0...000 — OA p.17
+- Table 19: Ranger’s Followers — PHB p.41
+- Table 19: THIEF AVERAGE ABILITY TABLE — DMG p.23
+- Table 1: METHOD I CHARACTERS — DMG p.9
+- TABLE 1: STRENGTH....... | 00000..0...0 — OA p.0
+- TABLE 1: STRENGTH.........0...0 — OA p.0
+- Table 20: RESTRICTIONS — DMG p.3
+- Table 20: Wizard Experience Levels — PHB p.42
+- TABLE 21: MONK CAPABILITIES ............00.000..0......0 — OA p.18
+- Table 21: Wizard Spell Progression — PHB p.43
+- Table 22: Wizard Specialist Requirements — PHB p.45
+- TABLE 23: NINJA DEXTERITY ADJUSTMENTS — OA p.19
+- Table 23: Priest Experience Levels — PHB p.47
+- Table 24: LOCK QUALITY, «..........++ — DMG p.36
+- Table 24: Priest Spell Progression — PHB p.47
+- Table 25: Rogue Experience Levels — PHB p.53
+- Table 26: HORSE TRAITS — DMG p.36
+- Table 26: Thieving Skill Base Scores — PHB p.54
+- TABLE 27: SHUKENJA WISDOM ADJUSTMENTS — OA p.23
+- Table 27: Thieving Skill Racial Adjustments — PHB p.54
+- TABLE 28: SHUKENJA SPELLS USABLE BY LEVEL — OA p.23
+- Table 28: Thieving Skill Dexterity Adjustments — PHB p.54
+- Table 29: ITEM SAVING THROWS — DMG p.39
+- Table 29: Thieving Skill Armor Adjustments — PHB p.56
+- Table 2: Races and Wizard Types — DS-DP p.28
+- TABLE 2: STRENGTH ADJUSTMENTS .....................0 — OA p.8
+- Table 3-1: Maneuverability — WCC3 p.6
+- Table 30: Backstab Damage Multipliers — PHB p.57
+- TABLE 30: SOHEI SPELLS USABLE BY LEVEL — OA p.24
+- Table 31: Thief’s Followers — PHB p.58
+- Table 32: Bard Spell Progression — PHB p.59
+- TABLE 32: WU JEN INTELLIGENCE ADJUSTMENTS — OA p.25
+- Table 33: Bard Abilities — PHB p.59
+- TABLE 33: WU JEN SPELLS USABLE BYLEVEL — OA p.25
+- Table 34: Proficiency Slots — PHB p.71
+- Table 35: Specialist Attacks per Round — PHB p.71
+- TABLE 35: YAKUZA CAPABILITIES ..........0.0...0........00 — OA p.27
+- Table 36: Secondary Skills — PHB p.75
+- TABLE 37: BIRTH REQUIREMENTS BY CLASS — OA p.31
+- Table 37: Nonweapon Proficiency Groups — PHB p.76
+- Table 37; THACO ADVANCEMENT... 53 | Table 8: GEM VARIATIONS — DMG p.134
+- Table 39: Tracking Modifiers — PHB p.86
+- TABLE 3: DEXTERITY — OA p.00
+- Table 3: Racial Class and Level Limits — DS-DP p.29
+- Table 4-10: Ships Never Sold — WCC1 p.46
+- Table 4-11: Common Ships — WCC1 p.46
+- Table 4-1: Standard Repair Modifiers — WCC1 p.34
+- Table 4-2: Blackdog Repair Costs — WCC1 p.39
+- Table 4-3: Kristophan NPC Encounters — WCC1 p.41
+- Table 4-4: Kristophan Repair Costs — WCC1 p.42
+- Table 4-5: Kristophan Repair Modifiers — WCC1 p.42
+- Table 4-6: Frequency of Ships — WCC1 p.45
+- Table 4-7: Very Rare Ships — WCC1 p.45
+- Table 4-9: Uncommon Ships — WCC1 p.46
+- Table 40: Movement While Tracking — PHB p.87
+- Table 41: Weapon Construction — PHB p.87
+- Table 42: Standard Exchange Rates — PHB p.89
+- TABLE 43: CURRENCY VALUES .........0..00.0.0.......00.0 — OA p.37
+- Table 43: Initial Character Funds — PHB p.89
+- TABLE 44: BARTER UNITS STANDARD VALUE — OA p.38
+- Table 45: GRENADE-LIKE MISSILE EFFECTS — DMG p.63
+- TABLE 45: INITIAL CHARACTER FUNDS — OA p.38
+- Table 45: Missile Weapon Ranges — PHB p.95
+- Table 46: Armor Class Ratings — PHB p.99
+- TABLE 46: CURRENCY EXCHANGE RATES — OA p.38
+- Table 47: Character Encumbrance — PHB p.103
+- Table 48: Modified Movement Rates — PHB p.103
+- TABLE 48: WEAPON EQUIVALENTS ....................004 — OA p.41
+- Table 49: Carrying Capacities of Animals — PHB p.105
+- TABLE 49: WEIGHT AND DAMAGE BY WEAPON TYPE — OA p.41
+- Table 4: Exceeding Racial Level Limits — DS-DP p.29
+- Table 4: METHOD IV CHARACTERS — DMG p.10
+- Table 5-10: Engine Weight Requirements — WCC1 p.66
+- Table 5-13: Tonnage Cost Per Weapon — WCC1 p.67
+- Table 5-14: Large Weapons List — WCC1 p.67
+- Table 5-15: Weapon Turrets ...... 0.0006 — WCC1 p.67
+- Table 5-2: Tonnage/Cube Table — WCC1 p.65
+- Table 5-4: Precious Gems — WCC1 p.65
+- Table 5-5: Precious Metals — WCC1 p.65
+- Table 5-6: Basic Armor Ratings — WCC1 p.65
+- Table 5-7: Basic Ship Saving Throws — WCC1 p.66
+- Table 5-9: Base MC Table ..........-.5 — WCC1 p.66
+- Table 50: SITUATIONAL MODIFIERS — DMG p.70
+- Table 50: Stowage Capacity — PHB p.105
+- Table 51: Combat Modifiers — PHB p.120
+- TABLE 51: HURLED WEAPONS AND MISSILES — OA p.43
+- Table 52: Weapon Type vs. Armor Modifiers — PHB p.121
+- Table 53: Calculated THAC0s — PHB p.121
+- TABLE 53: INDIVIDUAL PIECE ARMOR CLASS — OA p.48
+- Table 54: THAC0 Advancement — PHB p.121
+- TABLE 54: TYPES OF ARMOR AND ENCUMBRANCE — OA p.49
+- TABLE 55: BARDED WARHORSE BASE MOVEMENT RATES — OA p.50
+- Table 55: Standard Modifiers to Initiative — PHB p.125
+- TABLE 56: CHARACTER PROFICIENCIES — OA p.51
+- Table 56: Optional Modifiers to Initiative — PHB p.125
+- Table 57: Armor Modifiers for Wrestling — PHB p.128
+- TABLE 57: MISSILE WEAPON SPECIALIZATIONS — OA p.51
+- TABLE 58: ARTISAN PROFICIENCIES — OA p.53
+- Table 58: Punching and Wrestling Results — PHB p.129
+- Table 58; ENCOUNTER DISTANCE — DMG p.302
+- TABLE 59: BARBARIAN PROFICIENCIES — OA p.53
+- Table 59: Cover and Concealment Modifiers — PHB p.132
+- Table 5: Wizard Spell Progression Past 20th Level — DS-DP p.29
+- Table 5; METHOD V CHARACTERS — DMG p.10
+- Table 6-1: Grappling Modifiers — WCC3 p.14
+- Table 6-3: Morale Modifiers — WCC3 p.15
+- Table 60: Character Saving Throws — PHB p.134
+- TABLE 60: COMMON PROFICIENCIES — OA p.54
+- TABLE 61: COURT PROFICIENCIES — OA p.55
+- Table 61: Turning Undead — PHB p.137
+- Table 62: Visibility Ranges — PHB p.155
+- TABLE 63: DIVINATION RESULTS .......0..00.00.0.0.0.0..0 — OA p.59
+- Table 63: Light Sources — PHB p.155
+- Table 63: RESEARCH TIMES — DMG p.108
+- Table 64: Base Movement Rates — PHB p.157
+- TABLE 64: SPEAK WITH DEAD .....................0.....0 — OA p.64
+- Table 65: Base Climbing Success Rates — PHB p.161
+- Table 66: Climbing Modifiers — PHB p.161
+- TABLE 67: HORSEBACK BOWFIRE MODIFIERS — OA p.99
+- Table 67: ORIENTAL TITLES — DMG p.112
+- Table 67: Rates of Climbing — PHB p.163
+- TABLE 68: COMMON MARTIAL STYLES — OA p.101
+- TABLE 69: MARTIAL STYLE COMBINATIONS — OA p.102
+- Table 6: Dragon and Avangion Experience Levels — DS-DP p.38
+- Table 6: METHOD V1 CHARACTERS — DMG p.16
+- Table 7-1: Ship Saving Throws — WCC3 p.16
+- Table 7-2: Critical Hit Causes — WCC3 p.16
+- Table 7-3: Critical Hit Effects — WCC3 p.17
+- Table 70: GENERAL TRAITS — DMG p.114
+- TABLE 70: MARTIAL ARTS SPECIAL MANEUVERS — OA p.103
+- TABLE 72: MONTHLY EVENTS .............0000..0..00005 — OA p.108
+- TABLE 74: MONETARY TREASURE AND MAGICALITEMS — OA p.129
+- Table 76. BOAT MOVEMENT — DMG p.126
+- TABLE 76: MAGICAL ARMOR PROPERTIES — OA p.131
+- TABLE 77: SPECIAL PROPERTIES — OA p.131
+- TABLE 79: WEAPON PROPERTIES — OA p.132
+- Table 7: Nonweapon Proficiency Groups — DS-DP p.91
+- TABLE 80: SWORD CLASS ............00 — OA p.00
+- TABLE 81: BOW, CROSSBOW, AND SLING CLASS — OA p.132
+- TABLE 82: MISCELLANEOUS MELEE CLASS — OA p.132
+- TABLE 83: MISSILE CLASS ..............0000.0....0..0045 — OA p.132
+- TABLE 84: MARTIAL ARTS CLASS ............0..00.0......04 — OA p.132
+- Table 84: TREASURE TYPES — DMG p.133
+- TABLE 86: ORIENTAL MAGICAL ITEMS — OA p.133
+- Table 89: POTIONS AND OILS — DMG p.135
+- TABLE 8: COMELINESS ADJUSTMENTS — OA p.10
+- TABLE 9: CHARACTER CLASS LIMITS — OA p.11
+- Table I-1: Air-Days By Creature Size — WCC1 p.5
+- TABLE I1.A(ORIENT): MONETARY TREASURE — OA p.130
+- TABLE Ill. (ORIENT): MAGICALITEMS — OA p.130
+- Table XXXIV: Defiler Magical Destruction — DS-DP p.13
+- Taer (Mammal) — MM p.241
+- Taking Cover Against Missile Fire — DMG p.62
+- Taking Cover Against Missile Fire — PHB p.132
+- Taking off armor — PHB p.101
+- Talisman of Al'Akbar — BOA p.30
+- Talking to monsters — PHB p.148
+- Tanar’ri, Least — Uridezu — MCA4 p.83
+- Tanar’ri, Least—Uridezu — MCA4 p.83
+- Tanglefoot (P 4th) — TOM p.85
+- Tarrasque... 222.002.2025 — MM p.339
+- Taste Link — DS-WW p.92
+- Telekinesis — DS-WW p.41
+- Telekinesis (W Sth), — TOM p.171
+- Telekinesis (Wiz 5) — PHB p.218
+- Telekinetic Barrier — DS-WW p.71
+- Telekinetic Flight — DS-WW p.72
+- Telempathic Projection — DS-WW p.92
+- Telepathy (P 3rd) — TOM p.71
+- Teleport — DS-WW p.67
+- Teleport (W 5th) — TOM p.172
+- Teleport Lock — DS-WW p.84
+- Teleport Object — DS-WW p.142
+- Teleport Other — DS-WW p.68
+- Teleport Trigger — DS-WW p.72
+- Teleport Without Error (Wiz 7) — PHB p.238
+- Telethaumaturgy (P 3rd) — TOM p.72
+- Temporal Stasis (W 9th) — TOM p.197
+- Temporal Stasis (Wiz 9) — PHB p.251
+- tems — DMG p.60
+- Tenser's Floating Disc (W Ist) — TOM p.138
+- Tenser’s Floating Disc (Wiz 1) — PHB p.179
+- Tenser’s Transformation (Wiz 6) — PHB p.231
+- Tentacle Walls (P 7th) — TOM p.110
+- Terrors of the Region — DS-SILT p.27
+- Thanatos, the Belly of Death — PS-POC p.29
+- The  State  of  Life  Shaped  Objects — DS-PAA p.50
+- The Amedio’s Influence — SB p.63
+- The Assassin. the Spy, and the Sage — DMG p.106
+- The Batship — SJR2 p.89
+- The Caller in Darkness — DS-SILT p.30
+- The Caller in Giustenal — DS-SILT p.43
+- The Celestial Emperor and the Celestial Bureaucracy — OA p.116
+- The Color of Magic (side bar) — DS-DP p.12
+- The Combat Sequence — PHB p.122
+- The Coming of the War-Bringer — DS-SILT p.7
+- The Contemplative Life — DS-WW p.56
+- The Corundrum Wormskin — DS-PAA p.78
+- The Druidic Order — PHBR13 p.43
+- The Effect of Wishes on Ability Scores .............0.0 — OA p.7
+- The Elder Elemental God — DMGR4 p.66
+- The Encounter is Too Difficult — DMG p.103
+- The Encounter Was Too Easy...... 0 — DMG p.103
+- The End of Giustenal — DS-SILT p.58
+- The Entrance to the Valley of the Mage — GA p.109
+- The Essential Druid — PHBR13 p.5
+- The Ethereal Planes. ....00....000 — DMG p.132
+- The Evermeet Blockade — WCC1 p.54
+- The Githzerai.............4: r — PS-POC p.72
+- The Good-Aligned Guild — PHBR2 p.79
+- The Great Artifact — PHBR2 p.122
+- The Great Circle” (P 6th) — TOM p.100
+- The Groaning City — DS-SILT p.70
+- The Guild of Honorable Gentlemen — PHBR2 p.78
+- The High History of the Drow — FOR2 p.46
+- The Importance of Experience 00.0000 — DMG p.45
+- The Infinite Layers of the Abyss — PS-POC p.19
+- The Law Within the Raging Chaos — MENZO-HOUSES p.3
+- The Legend of Fiona Cassiltenirra — PHBR8 p.54
+- The Life Shaped: Products, Tissues, and Creatures — DS-PAA p.55
+- The Limits of NPC Alignment ...... 0 — DMG p.25
+- The LionÆs Den — DS-SILT p.67
+- The Locust — SJR2 p.93
+- The Long Arm of the Law — PHBR2 p.80
+- The Mage Lords of Menzoberranzan — MENZO-CITY p.55
+- The Middle Ages...........0.00 — DMG p.35
+- The Mysterious Client — PHBR2 p.122
+- The Nature of Dark Elves — FOR2 p.5
+- The Neighborhoods of the City — MENZO-CITY p.30
+- The Neutral Alignment — PHBR13 p.59
+- The Petitioners .............004 — PS-POC p.39
+- The Plain of Infinite Portals — PS-POC p.23
+- The Prime Material Planes — DMG p.432
+- The Queen of Air and Darkness — DMGR4 p.125
+- The Recalcitrant PC Thief — PHBR2 p.55
+- The Ring-givers .............- — PS-POC p.108
+- The Rings of Glyth — SJR2 p.42
+- The Role-Playing Solution — DMG p.69
+- The Schools of Magic — PHB p.44
+- The Shadow Circle — PHBR13 p.53
+- The Ship Record Sheet ...............05 — WCC3 p.4
+- The Silt Stalkers — DS-SILT p.14
+- The Society of Sensation — PS-POC p.40
+- The Spawning Stone — PS-POC p.2
+- The Spirit of Kragmorta — DS-SILT p.75
+- The Sundering of the Paths — DS-DP p.18
+- The Tears of Selune — SJR2 p.29
+- The Thief Kit Creation Sheet — PHBR2 p.46
+- The Traveling Guild.............46 — PHBR2 p.78
+- The Tsunami — SJR2 p.94
+- The Undead Dragon King — DS-SILT p.88
+- The Underdark — FOR2 p.111
+- The Various Types of Weapons — PHB p.120
+- The Various Types of Weapors 0.000 — DMG p.52
+- The Weekly Wage ..00.0000-0.0000 — DMG p.11
+- The “Lone Wolf": Unique Thieves — PHBR2 p.46
+- Then: The Spider Mage’s History — MENZO-CITY p.22
+- There/Not There** (W 4th) — TOM p.32
+- Thief Kit Creation Sheet .........++ — PHBR2 p.47
+- Thief Kits and Thieving Skills — PHBR2 p.24
+- thief restrictions — PHB p.54
+- Thief Types and Dual-Class Characters — PHBR2 p.45
+- Thief’s Lament (P 3rd) — TOM p.72
+- Thieves and Assassins — PHBR2 p.62
+- Thieves and Beggars.............0 — PHBR2 p.64
+- Thieves and Merchants — PHBR2 p.61
+- Thieves and Other Guilds — PHBR2 p.62
+- Thieves and the Law ...............5 — PHBR2 p.59
+- Thieves’ Guild of Mallain ...........- — PHBR2 p.76
+- Thieves’ Guilds and Other Groups — PHBR2 p.59
+- Thieves’ Guilds in the Campaign World — PHBR2 p.57
+- Third-level — PHBR13 p.90
+- Third-Level Spells .............0000 — PHBR15 p.19
+- Thought Broadcast (P 4th) — TOM p.85
+- Thought Capture (P Ist) — TOM p.55
+- Thought Shield — DS-WW p.92
+- Thoughtwave* (P Sth) — TOM p.96
+- Throne of the Gods — BOA p.103
+- Thrown-Weapon and Missile Disarms .............+- — PHBR1 p.68
+- Thunder Staff (W 4th) — TOM p.32
+- Tiger, Wild (Cat, Great) — MM p.36
+- tightrope walking — PHB p.86
+- Time Dilation — DS-WW p.85
+- Time Duplicate — DS-WW p.85
+- Time Pool (P 5th) — TOM p.96
+- Time Shaft — DS-WW p.72
+- Time Stop (W 9th) — TOM p.197
+- Time Stop (Wiz 9) — PHB p.251
+- Time Travel — DS-WW p.79
+- Time/Space Anchor — DS-WW p.73
+- Timelessness (P 7th) — TOM p.110
+- Titles, Offices, and Pasitions — DMG p.112
+- to-hit numbers — PHB p.121
+- To-hit numbers, impossible — PHB p.121
+- Tongues (P 4th) — TOM p.220
+- Tongues (W 3rd) — TOM p.153
+- Touch Spells and Combat — PHB p.131
+- Tower of Iron Will — DS-WW p.79
+- Trail of Destruction — DS-WW p.140
+- Training Under the Master — PHBR15 p.43
+- Transformation (PQ) — TOM p.121
+- Transmute Metal to Wood (Pr 7) — PHB p.299
+- Transmute Rock to Mud (Pr 5) — PHB p.285
+- Transmute Rock to Mud (Wiz 5) — PHB p.219
+- Transmute Water to Dust (Pr 6) — PHB p.291
+- Transmute Water to Dust (Wiz 6) — PHB p.231
+- Transport Via Plants (P 6th) — TOM p.229
+- Transport Via Plants (Pr 6) — PHB p.291
+- Trap the Soul (W 8th) — TOM p.193
+- Trap the Soul (Wiz 8) — PHB p.245
+- Traps, find/remove — PHB p.56
+- Traveling within Limbo — PS-POC p.62
+- Treating poison — PHB p.140
+- Treating Poison Victims — PHB p.140
+- Tree Steed (P 4th) — TOM p.86
+- Trees, climbing — PHB p.162
+- Triad of Betryal — BOA p.105
+- Trip (P 2nd)............0000 — TOM p.207
+- Tropical Fish (Fish, Tropical) — MCA4 p.36
+- True Seeing (P Sth) — TOM p.225
+- True Seeing (Pr 5) — PHB p.285
+- True Seeing (W 6th) — TOM p.182
+- True Seeing (Wiz 6) — PHB p.231
+- True Sight — DS-WW p.67
+- True Worship — DS-WW p.152
+- Truthear — DS-WW p.92
+- tumbling bonus — PHB p.87
+- Turn Wood (P 6th) — TOM p.229
+- Turnbetl — SJR2 p.49
+- turning undead — PHB p.136
+- Turtle Ship (Battleboat) -............. 1 — WCC2 p.49
+- Two Methods: The Gathering of Power — DS-DP p.13
+- Tying with rope — PHB p.84
+- Types of Grenade-Like Missiles,.... 2 — DMG p.63
+- Types of Grenadelike Missiles — PHB p.133
+- Types of Surfaces — PHB p.162
+- Ultrablast — DS-WW p.96
+- unarmed combat — PHB p.130
+- Uncontrolled Weather (P 7th) — TOM p.111
+- Undead Plague (PQ) — TOM p.121
+- Undead Ward (P Sth) — TOM p.97
+- Unearthly Choir” (P 3rd) — TOM p.73
+- Unique Buildings and Structures — PHBR2 p.119
+- Unknown or Unusual Qualities — DMG p.182
+- Unluck** (W 4th) — TOM p.33
+- Unseelie Nymph (Nymph, Unseelie) — MCA4 p.60
+- Unseen Servant (W Ist) — TOM p.138
+- Unseen Servant (Wiz 1) — PHB p.180
+- Unusual Combat Situalions — DMG p.75
+- Uplift" (P 4th) — TOM p.86
+- Urd (Kobold) — MM p.214
+- Uridezu (Tanar’ri, Least—Uridezu) — MCA4 p.83
+- use by thieves — PHB p.57
+- Using a Spelljamming Helm — WCC1 p.6
+- Using Area Alignments. 2.00. 0-2.00.0 — DMG p.25
+- Using framune Monsters in a Campaign — DMG p.69
+- Using Kits from Previous Handbooks — CGR1 p.56
+- Using Magical Equipment ....................- — GA p.124
+- Using Nonweapon Proficiencies — PHB p.75
+- Using Psionic Power Cards — DS-WW p.38
+- Using This Set — DS-SILT p.4
+- Using What You Know — PHB p.74
+- Vacancy (W 4th), — TOM p.163
+- Vampire, Cerebral — MCA4 p.88
+- Vampiric Touch (W 3rd) — TOM p.153
+- Vampiric Touch (Wiz 3) — PHB p.197
+- Vanish (W 7th) — TOM p.187
+- Varying Social Alignment. 0000.00.00 — DMG p.26
+- Vegepygmy (Mold Man) — MM p.256
+- Ventriloquism — PHB p.87
+- Ventriloquism (W Ist) — TOM p.139
+- Ventriloquism (Wiz 1) — PHB p.180
+- Verdant belt — DS-IT-CMD p.2
+- Vhaeraun — FOR2 p.43
+- Viperfish (Fish, Deep) — MCA4 p.34
+- Vipership (Darkviper) ..... bbe eee eee — WCC2 p.92
+- Visibility, casting spells — PHB p.114
+- Visitors, The (aka Fraal) — MCA4 p.39
+- Voadkyn (Giant, Wood) — MM p.148
+- Vodoni Diarmond ........- Decent — WCC2 p.93
+- Voluntarily Failing Saving Throws — PHB p.135
+- Voluntarily Failing Saving Throws ..., — DMG p.65
+- Von Gasik’s Refusal (W Sth) — TOM p.36
+- Vortex** (W Sth) — TOM p.36
+- Vs. Armored Opponents — PHBR15 p.60
+- vs. creatures — PHB p.131
+- vs. weapon types — PHB p.120
+- Vulture (Bird) — MM p.27
+- Vurgens (Fish, Vurgens) — MCA4 p.37
+- W Chapter 4: Ramming — WCC3 p.8
+- Wail of the Banshee (W 9th) — TOM p.47
+- Wall  Walker — DS-SILT-MC p.30
+- Wall of Fire (P Sth) — TOM p.225
+- Wall of Fire (Pr 5) — PHB p.286
+- Wall of Fire (W 4th) — TOM p.163
+- Wall of Fire (Wiz 4) — PHB p.208
+- Wall of Fog (W Ist) — TOM p.139
+- Wall of Fog (Wiz 1) — PHB p.180
+- Wall of Force (W Sth) — TOM p.172
+- Wall of Force (Wiz 5) — PHB p.219
+- Wall of Ice (W 4th). 0.0.2.0 — TOM p.164
+- Wall of Ice (Wiz 4) — PHB p.208
+- Wall of Iron (W Sth) — TOM p.172
+- Wall of Iron (Wiz 5) — PHB p.220
+- Wall of Stone (W Sth) — TOM p.173
+- Wall of Stone (Wiz 5) — PHB p.220
+- Wall of Thorns (P 6th) — TOM p.230
+- Wall of Thorns (Pr 6) — PHB p.291
+- Wall, Living (Living Wall) — MM p.224
+- Wan nS SAAN? 26 = Catfish, Giant (Fish) — MM p.117
+- Warband Quest (P Q) — TOM p.122
+- Ward Matrix (P Q) — TOM p.122
+- Warp Wood (P 2nd) — TOM p.208
+- Warrior Kits — CGR1 p.30
+- Warrior Kits and Dual-Class Characters ...........-.- — PHBR1 p.37
+- Warrior Kits and Multi-Class Characters ........-.-+-+5 — PHBR1 p.36
+- Warthog (Mammal) — MM p.241
+- Wasp, Giant (Insect) — MM p.204
+- Watcher (Beholder) — MM p.25
+- WatcherÆs Ward — DS-WW p.69
+- Water Breathing (P 3rd)., — TOM p.215
+- Water Breathing (Pr 3) — PHB p.273
+- Water Breathing (W 3rd) — TOM p.153
+- Water Breathing (Wiz 3) — PHB p.197
+- Water Walk (P 3rd) — TOM p.215
+- Watery Double (W 3rd) — TOM p.27
+- Waveform** (W Sth) — TOM p.36
+- Wealth of Community ...........54 — PHBR2 p.68
+- Weapon Descriptions ...........0.0..0 — OA p.0
+- Weapon Equivalents .............0..0 — OA p.00
+- Weapon Modifications — PHBR15 p.80
+- Weapon Proficiencies — DS-WW p.23
+- Weapon Proficiencies — PHB p.71
+- Weapon Proficiencies and Weapon Specialization — OA p.51
+- weapon size restriction — PHB p.130
+- Weapon Specialization — PHB p.73
+- Weapon Specialization and Weapon Groups — PHBR1 p.60
+- weapon speed — PHB p.127
+- Weapon Speed and Initiative — PHB p.127
+- Weapon Type vs. Armor Modifiers — PHB p.120
+- weapon types vs. armor — PHB p.120
+- Weapons Allowed — PHB p.49
+- Weapons in Non-Lethal Combat — DMG p.60
+- Weapons in Nonlethal Combat — PHB p.130
+- Weapons, Armor & Clothing — SB p.65
+- Weaponsmithing — PHB p.87
+- Weasel (Mammal), — MM p.241
+- Weather Prediction — DS-WW p.140
+- Weather sense — PHB p.87
+- Weather sphere — PHB p.50
+- Weather Stasis (P 4th) — TOM p.87
+- Weather Summoning (P 6th) — TOM p.230
+- Weather Summoning (Pr 6) — PHB p.292
+- Weight allowance, by Strength — PHB p.20
+- Weight carried — PHB p.102
+- Weight, of armor — PHB p.101
+- Weight, of characters — PHB p.32
+- Weighty Chest (P Ist) — TOM p.56
+- Weird (W 9th). ............5 — TOM p.197
+- Welcome to the AD&D™ Game — PHB p.8
+- Wendeam (Vaati).................04 — MCA4 p.85
+- Werebat (Lycanthrope) — MM p.233
+- Werebear (Lycanthrope) — MM p.234
+- Wereboar (Lycanthrope) — MM p.235
+- Werefox (Foxwoman) — MM p.236
+- Werefox (Lycanthrope) — MM p.236
+- Wererat (Lycanthrope) — MM p.237
+- Wereraven (Lycanthrope) — MM p.238
+- Weretiger (Lycanthrope) — MM p.239
+- Werewolf (Lycanthrope) — MM p.240
+- Wergadeam (Vaati)...............04 — MCA4 p.85
+- Whaieship ....... bbe eee eee ees 1 — WCC2 p.04
+- What is a Thieves Guild Anyway — PHBR2 p.51
+- What the Numbers Mean — PHB p.25
+- What You Can Do in One Round — PHB p.122
+- What’s Contained Within — DS-PAA p.4
+- When Magic Resistance Applies — PHB p.136
+- When ta Award Experience Points — DMG p.48
+- Where’s the Specific Info? — PHB p.117
+- while casting spells — PHB p.111
+- Whispering Wind (W 2nd) — TOM p.147
+- Whispering Wind (Wiz 2) — PHB p.189
+- White Blindheim (Blindheim) — MCA4 p.1
+- Who Can Use Scroll Spells?... 2 — DMG p.145
+- Who Might Be Offended — DMG p.109
+- Who's Got the Treasure........00 00.0 — DMG p.81
+- Why No Critical Hit Tables? 22000 — DMG p.61
+- Wildcat (Cat, Small) — MM p.38
+- WILDERNESS ENCOUNTERS — DMG p.101
+- Wildfire** (W 9th) — TOM p.48
+- Wildshield** (W 6th) — TOM p.39
+- Wildstrike** (W 6th) — TOM p.39
+- Wildwind** (W 9th) — TOM p.48
+- Wildzone** (W 8th) — TOM p.45
+- Will-O'- Wisp ........----- — MM p.361
+- Wind Duke (aka Vaati) ............40.4 — MCA4 p.85
+- Wind Walk (P 7th) — TOM p.236
+- Wind Wall (W 3rd) — TOM p.154
+- Winged) — MM p.320
+- Wisdom bonus — PHB p.23
+- Wish (W 9th) — TOM p.197
+- with creatures — PHB p.131
+- Withdraw (P 2nd) — TOM p.208
+- Wizard Eye (W 4th) — TOM p.164
+- Wizard Eye (Wiz 4) — PHB p.209
+- Wizard Kits — CGR1 p.37
+- Wizard Lock (W 2nd) — TOM p.147
+- Wizard Lock (Wiz 2) — PHB p.189
+- Wizard Mark (W Ist) — TOM p.139
+- Wizard Mark (Wiz 1) — PHB p.180
+- Wizard Player Characters — DS-DP p.28
+- wizard restrictions — PHB p.42
+- Wizard Sight (W 3rd) — TOM p.28
+- Wizards Under the Crimson Sun — DS-DP p.6
+- Wizards Working With Thieves . - — PHBR2 p.124
+- Wolf Spirits (PQ) — TOM p.122
+- Wolverine (Mammal) — MM p.241
+- Wood (Voadkyn) — MM p.148
+- Word of Recall (P 6th) — TOM p.230
+- Word of Recall (Pr 6) — PHB p.292
+- Worm, Albino (Dragon) — MCA4 p.28
+- Worm, Death (Necrophidius) — MM p.170
+- Worm, Sea (Sea Worm).............- — MCA4 p.66
+- Wraithform (W 3rd) — TOM p.154
+- Wraithform (Wiz 3) — PHB p.198
+- wrestling bonus — PHB p.129
+- wrestling modifiers — PHB p.128
+- Wrist Sheath — PHBR2 p.60
+- Writing/reading — PHB p.83
+- Wyvern Watch (P 2nd) — TOM p.208
+- Wyvern Watch (Pr 2) — PHB p.264
+- Xixchil — CGR1 p.24
+- Yochlol — FOR2 p.126
+- You Can’t Get There from Here (side bar) — DS-DP p.10
+- Ysgard’s Inhabitants — PS-POC p.106
+- Yuan-ti, Histachii — MM p.370
+- Yugoloth, Guardian — MM p.371
+- Yugoloth, Lesser — Gacholoth — MCA4 p.93
+- Yugoloth, Lesser—Gacholoth — MCA4 p.93
+- Zombie, Mud — MCA4 p.94
+- Zone of Sweet Air (P 3rd) — TOM p.73
+- Zone of Truth (P 2nd) — TOM p.62
+- | Table 115: WEAPON PRIMARY ABILITIES — DMG p.187
+- | | 15 | Dragon Turtle .............0 — MM p.88
+- ~=Cave Cricket (Insect) — MM p.204
+- ~=Ferret (Mammal, Small) — MM p.244
+- ‘Continedésscoss.iaiauiie cain — MM p.42
+- ‘Miscellaneous Equipment .....- — PHBR2 p.97
+- “Bluehand” Ajathar, Lone Wolf — PHBR2 p.48
+
+## Monsters
+
+_956 entries._
+
+- +2 bonus to its attack rolls for that round. — DS-SILT-MC sheet: +2 bonus to its attack rolls for that round.
+- -RAFATOSK — PS-POC-MC sheet: -RAFATOSK
+- 2 era — MCA1 sheet: 2 era
+- 5 SS — MM p.187
+- = SS — MCA1 sheet: = SS
+- =I — MC5 sheet: =I
+- _ PEs Sees SSS A — MCA1 sheet: _ PEs Sees SSS A
+- _‘Temperate/Forest, mountain, subterranean — MC14 sheet: _‘Temperate/Forest, mountain, subterranean
+- A Be — MC2 sheet: A Be
+- a EE — MCA1 sheet: a EE
+- Aarakocra — MC2 sheet: Aarakocra
+- Aartuk — SJ-MC6 sheet: Aartuk; SJ-MC6 sheet: Aartuk (2)
+- AASIMON — AGATHINON — PS-MCA1 p.5
+- AASIMON — LIGH+ — PS-MCA1 p.8
+- Aballin — MCA1 sheet: Aballin
+- Aboleth — MC2 sheet: Aboleth
+- About This Product — SJ-MC6 sheet: About This Product
+- Absalom (Unique Morg) — DS-SILT-MC sheet: Absalom (Unique Morg)
+- ABYSSAL L®RD — PS-POC-MC sheet: ABYSSAL L®RD
+- ACTIVITY — DS-MC1 sheet: ACTIVITY
+- ACTIVITY CYCEE— — MCA1 sheet: ACTIVITY CYCEE—
+- ACTIVITY CYCL — MC2 sheet: ACTIVITY CYCL
+- ACTIVITY/CYCLE — DS-MC2 sheet: ACTIVITY/CYCLE
+- Adult — MM p.207
+- Adult Female — MCA4 p.31
+- Afanc — MCA1 sheet: Afanc
+- agical metal... — MCA1 sheet: agical metal...
+- Albari — SJ-MC6 sheet: Albari
+- Alchemy Plant — SJ-MC9 sheet: Alchemy Plant
+- Alhoon (Illithilich) — MENZO-CITY p.88
+- Allosaurus — MCA2 p.35
+- Allura — SJ-MC9 sheet: Allura
+- alone in the wilderness. — DS-MC2 sheet: alone in the wilderness.
+- ALPHABETICAL INDEX TO SPELLJAMMERTM MONSTERS — SJ-MC9 sheet: ALPHABETICAL INDEX TO SPELLJAMMERTM MONSTERS
+- Amethyst Dragon — MM p.70
+- Anadjiin — SJR2 p.80
+- Ancient Mariner — SJ-MC6 sheet: Ancient Mariner
+- and caves — MCA2 p.113
+- Animal — MCA2 p.89
+- Animal, Herd — DS-MC1 sheet: Animal, Herd; DS-MC1 sheet: Animal, Herd (2)
+- Animal, Household — DS-MC1 sheet: Animal, Household
+- Animals, Domestic — DS-JOURNAL p.85
+- Ankheg — MC2 sheet: Ankheg
+- Annis — MM p.181
+- Ant Lion, Giant — MC2 sheet: Ant Lion, Giant
+- Antloid, Desert — DS-MC1 sheet: Antloid, Desert; DS-MC1 sheet: Antloid, Desert (2)
+- Any — DS-MC2 sheet: Any; DS-MC2 sheet: Any (2); DS-MC2 sheet: Any (3); DS-MC2 sheet: Any (4); DS-MC2 sheet: Any (5); DS-MC2 sheet: Any (6) (+5 more)
+- Any (Tablelands) — DS-MC2 sheet: Any (Tablelands); DS-MC2 sheet: Any (Tablelands) (2)
+- Any air — DS-MC2 sheet: Any air
+- Any arid land — MCA1 sheet: Any arid land
+- Any dry land — DS-MC2 sheet: Any dry land; DS-MC2 sheet: Any dry land (2)
+- Any dry terrain — MCA1 sheet: Any dry terrain
+- Any except forest — DS-MC2 sheet: Any except forest
+- Any fresh or salt water — MCA1 sheet: Any fresh or salt water
+- Any land — DS-MC2 sheet: Any land; DS-MC2 sheet: Any land (2); DS-MC2 sheet: Any land (3); DS-MC2 sheet: Any land (4); DS-MC2 sheet: Any land (5); MCA1 sheet: Any land (+6 more)
+- Any nonarctic, nondry land — MCA1 sheet: Any nonarctic, nondry land
+- Any plains — DS-MC2 sheet: Any plains
+- Any sea — MCA1 sheet: Any sea
+- Any silt — DS-MC2 sheet: Any silt
+- Any slit, mudflats. — DS-MC2 sheet: Any slit, mudflats.
+- Any space — SJ-LS p.84
+- Any subterranean — MCA1 sheet: Any subterranean
+- Any tropical — MCA1 sheet: Any tropical
+- Any volcanic — DS-MC2 sheet: Any volcanic
+- Any volcanic area — DS-MC2 sheet: Any volcanic area
+- Any, subterranean — MCA1 sheet: Any, subterranean
+- Any/any — FOR2 p.126
+- Any/Below ground — PHBR5 §Brain Mole
+- Any/subterranean — FOR2 p.120
+- Anywhere it has recently rained — DS-MC2 sheet: Anywhere it has recently rained
+- Aperusa — SJ-MC9 sheet: Aperusa; SJ-MC9 sheet: Aperusa (2)
+- Aprig — DS-MC2 sheet: Aprig
+- Arcane, The — SJ-LORE p.67
+- Arch-Shadow — MCA2 p.10
+- are encouraged. — DS-MC2 sheet: are encouraged.
+- Argos — SJ-MC6 sheet: Argos
+- art 1 — DS-MC1 sheet: art 1; DS-MC2 sheet: art 1; MC14 sheet: art 1; MC2 sheet: art 1; MC5 sheet: art 1; MC7 sheet: art 1 (+4 more)
+- art 2 — MCA1 sheet: art 2
+- art 32 — DS-SILT-MC sheet: art 32
+- art 65 — MC5 sheet: art 65
+- art 66 — MC14 sheet: art 66; MC5 sheet: art 66; MC7 sheet: art 66; SJ-MC6 sheet: art 66
+- art 67 — MC14 sheet: art 67; MC5 sheet: art 67; MC7 sheet: art 67; SJ-MC6 sheet: art 67
+- art 68 — MC14 sheet: art 68; MC5 sheet: art 68; MC7 sheet: art 68; SJ-MC6 sheet: art 68
+- art 69 — MC14 sheet: art 69; MC7 sheet: art 69; SJ-MC6 sheet: art 69
+- art 70 — MC7 sheet: art 70
+- art 98 — DS-MC1 sheet: art 98
+- art 99 — DS-MC1 sheet: art 99
+- As host — PHBR5 §Vagabond
+- Aspis — MC5 sheet: Aspis; MC5 sheet: Aspis (2)
+- ASRAI — PS-POC-MC sheet: ASRAI
+- Astereater — SJ-MC6 sheet: Astereater
+- AT — PS-POC-MC sheet: AT
+- ators with weapons of their — DS-MC2 sheet: ators with weapons of their
+- Attack — DS-MC2 sheet: Attack
+- Autognome — SJ-MC9 sheet: Autognome; SJ-MC9 sheet: Autognome (2)
+- Automaton, Triobrand's — MCA2 p.14
+- Avangion — DS-DK p.158
+- Avariel (Winged Elf) — PHBR8 p.116
+- Axe — MCA2 p.97
+- Azer (Garrash) — SJR4 p.53
+- B(K, L, Mx 5) — MC2 sheet: B(K, L, Mx 5)
+- Baatezu, Greater—Pit Fiend — MC8 sheet: Baatezu, Greater—Pit Fiend
+- Baatezu, Lesser—Erinyes — MC8 sheet: Baatezu, Lesser—Erinyes
+- Baatezu, Lesser—Osyluth — MC8 sheet: Baatezu, Lesser—Osyluth
+- Baboon — MC2 sheet: Baboon
+- BACCHAE — PS-POC-MC sheet: BACCHAE
+- Background — DS-MC2 sheet: Background
+- Badger — MC2 sheet: Badger
+- Baelnorn — MCA1 sheet: Baelnorn
+- Bajang — MC7 sheet: Bajang
+- Bakemono — MC7 sheet: Bakemono
+- Balor — MM p.337
+- Banelar — MCA1 sheet: Banelar
+- Banshee, Dwarf — DS-MC1 sheet: Banshee, Dwarf
+- Barracuda — MC2 sheet: Barracuda
+- Basilisk — MM p.14
+- Bat, Deep — FOR2 p.113
+- Beetle — MC2 sheet: Beetle; MC2 sheet: Beetle (2); MC5 sheet: Beetle
+- Beetle, Agony — DS-MC1 sheet: Beetle, Agony
+- Beetle, Giant — MM p.18
+- Beholder — MM p.21
+- Beholder Eater, Thagar (“Grimgobbler’”) ;;,; — SJ-LS p.85
+- Beholder-Kin — SJ-MC6 sheet: Beholder-Kin; SJ-MC6 sheet: Beholder-Kin (2)
+- Belgoi — DS-JOURNAL p.87
+- Beyond Random Encounters — MCA1 sheet: Beyond Random Encounters
+- Bi-Nou — MCA2 p.20
+- Bionoid — SJ-MC9 sheet: Bionoid; SJ-MC9 sheet: Bionoid (2)
+- Bisan — MC7 sheet: Bisan
+- Black — MCA1 sheet: Black
+- Blazing Bones — MCA1 sheet: Blazing Bones
+- Blazozoid — SJ-MC6 sheet: Blazozoid
+- Bloodsac — SJ-MC9 sheet: Bloodsac
+- Bloodthorn — MCA2 p.95
+- Blue Dragon — MM p.66
+- Bog Wader — DS-MC1 sheet: Bog Wader; DS-MC1 sheet: Bog Wader (2)
+- Bonesnapper — MC5 sheet: Bonesnapper
+- Boreal forest or plains — MCA1 sheet: Boreal forest or plains
+- Brambleweed (and Tree) — DS-MC1 sheet: Brambleweed (and Tree)
+- Braxat — DS-JOURNAL p.88
+- breeding beds. — DS-MC2 sheet: breeding beds.
+- Broken One — MM p.30
+- Bronze Dragon — MM p.76
+- Brown — MM p.255
+- Brownie — MM p.31
+- Brownie, Buckawn — MC5 sheet: Brownie, Buckawn
+- Brownie, Quickling — MC5 sheet: Brownie, Quickling; MCA2 p.24
+- Bullywug — MC2 sheet: Bullywug
+- Burnflower — DS-MC1 sheet: Burnflower
+- Buso — MC7 sheet: Buso
+- Buzzjewel — SJ-MC9 sheet: Buzzjewel
+- BÆrohg — DS-MC1 sheet: BÆrohg; DS-MC1 sheet: BÆrohg (2)
+- C L I M A T E / T E R R A I N : A n y — DS-MC1 sheet: C L I M A T E / T E R R A I N : A n y
+- Caller in Darkness — DS-SILT-MC sheet: Caller in Darkness
+- Camel — MM p.243
+- Carp, Giant — MC7 sheet: Carp, Giant
+- Carrionette — MCA1 sheet: Carrionette
+- Caryatid Column — MM p.171
+- CASTLES & FORTRESSES (Optional) — MC2 sheet: CASTLES & FORTRESSES (Optional)
+- Cat, Crypt — MCA2 p.26
+- Cat, Psionic — DS-MC1 sheet: Cat, Psionic
+- Cat, Small — MM p.38
+- Cat, Winged — MCA1 sheet: Cat, Winged
+- caught by the sinews. — DS-SILT-MC sheet: caught by the sinews.
+- Centaur-Kin, Gnoat — MCA2 p.28
+- Centipede — MM p.42
+- Centipede, Spirit — MC7 sheet: Centipede, Spirit
+- Chattur — SJ-MC6 sheet: Chattur
+- CHA®@S IMP — PS-POC-MC sheet: CHA®@S IMP
+- CHA®S BEAS+ — PS-POC-MC sheet: CHA®S BEAS+
+- Child of the Sea — MCA4 p.15
+- ChnÆthrang — DS-MC1 sheet: ChnÆthrang
+- Chu-u — MC7 sheet: Chu-u
+- Cilops — DS-IT p.93
+- Cistern Fiend — DS-MC1 sheet: Cistern Fiend
+- City by the Silt Sea — DS-SILT-MC sheet: City by the Silt Sea
+- Clam, Giant — MCA4 p.16
+- Cloaker Lord — MENZO-CITY p.89
+- Clockwork Horror — SJ-MC6 sheet: Clockwork Horror; SJ-MC6 sheet: Clockwork Horror (2)
+- Cloud Ray — DS-MC1 sheet: Cloud Ray
+- CN VR — MC2 sheet: CN VR
+- Cold Region Encounters — MC5 sheet: Cold Region Encounters
+- Colossus — SJ-MC6 sheet: Colossus
+- come — PS-POC-MC sheet: come
+- Common — MM p.15; MM p.358; MM p.373
+- Con-tinh — MC7 sheet: Con-tinh
+- Constellate — SJ-MC9 sheet: Constellate
+- Contemplator — SJ-MC9 sheet: Contemplator
+- Cooshee — PHBR8 p.118
+- Copper — MCA4 p.17
+- Crag Giant — MCA4 p.41
+- Crocodile — MC2 sheet: Crocodile; MM p.49
+- Crodlu — DS-DT p.96; DS-MC2 sheet: Crodlu
+- Crustacean, Giant — MC2 sheet: Crustacean, Giant; MM p.50
+- Crypt Servant — MCA1 sheet: Crypt Servant
+- Crypt Thing — MC5 sheet: Crypt Thing
+- Crystalmist — MC5 sheet: Crystalmist
+- Cyclopskin — MM p.133
+- Dark — DS-MC2 sheet: Dark
+- Dark areas/Wilderness and subterranean — PHBR5 §Su-Monster
+- Ddiigéons& Dragons — MCA4 p.23
+- Deep desert — DS-MC2 sheet: Deep desert
+- Delphinid — SJ-MC6 sheet: Delphinid
+- Dependent upon task — MCA1 sheet: Dependent upon task; MCA1 sheet: Dependent upon task (2); MCA1 sheet: Dependent upon task (3)
+- DER, — MC5 sheet: DER,
+- Desert — DS-MC2 sheet: Desert
+- Desert, subterranean — MCA2 p.19
+- Design Coordinator and Noodger: Jeff Grubb — SJ-MC6 sheet: Design Coordinator and Noodger: Jeff Grubb
+- DIE — MC2 sheet: DIE
+- Dimetrodon — MCA2 p.37
+- Dinosaur — MCA2 p.38; MM p.54
+- Dinosaur, Aquatic — MCA2 p.40
+- Dizantar — SJ-MC6 sheet: Dizantar
+- Doc cu’o’c — MC7 sheet: Doc cu’o’c
+- Dog, Bog Hound — MCA2 p.42
+- Dohwar — SJ-MC9 sheet: Dohwar; SJ-MC9 sheet: Dohwar (2)
+- Doppleganger — MC2 sheet: Doppleganger
+- Dracon — SJ-LORE p.71
+- Dragon Beetle — DS-SILT-MC sheet: Dragon Beetle
+- Dragon of Tyr — DS-DK p.154
+- Dragon, Air — SJR2 p.81
+- Dragon, Chromatic — MM p.65; MM p.67
+- Dragon, Cloud — MC5 sheet: Dragon, Cloud
+- Dragon, Deep — FOR2 p.115
+- Dragon, Fang (Draco Dentus Terribilus) — MCA1 sheet: Dragon, Fang (Draco Dentus Terribilus)
+- Dragon, Gem — MM p.71; MM p.73
+- Dragon, Greyhawk — MC5 sheet: Dragon, Greyhawk
+- Dragon, Linnorm, Corpse Tearer — MCA1 sheet: Dragon, Linnorm, Corpse Tearer
+- Dragon, Linnorm, Flame — MCA1 sheet: Dragon, Linnorm, Flame
+- Dragon, Linnorm, Frost — MCA1 sheet: Dragon, Linnorm, Frost
+- Dragon, Linnorm, Land — MCA1 sheet: Dragon, Linnorm, Land
+- Dragon, Linnorm, Rain — MCA1 sheet: Dragon, Linnorm, Rain
+- Dragon, Metallic — MM p.75; MM p.77; MM p.79
+- Dragon, Mist — MC5 sheet: Dragon, Mist
+- Dragon, Moon — SJ-MC9 sheet: Dragon, Moon
+- Dragon, Neutral, Jacinth — MCA1 sheet: Dragon, Neutral, Jacinth
+- Dragon, Neutral, Pearl — MCA1 sheet: Dragon, Neutral, Pearl
+- Dragon, Radiant (Celestial) — SJ-LORE p.73
+- Dragon, Shadow — MC5 sheet: Dragon, Shadow
+- Dragon, Stellar — SJ-MC9 sheet: Dragon, Stellar; SJ-MC9 sheet: Dragon, Stellar (2)
+- Dragon, Sun — SJ-MC9 sheet: Dragon, Sun
+- Dragon-kin, Sea Wyrm — MCA2 p.46
+- Dragonet, Firedrake — MM p.90
+- Dragonet, Pseudodragon — MM p.91
+- Dragonfly, Giant — MC5 sheet: Dragonfly, Giant
+- Dragonne — MC2 sheet: Dragonne; MM p.92
+- Dragonnel — MC5 sheet: Dragonnel
+- Dragons — MC5 sheet: Dragons; MC5 sheet: Dragons (2)
+- Drake, Air — DS-MC1 sheet: Drake, Air
+- Drake, Athasian ù General Information — DS-MC1 sheet: Drake, Athasian ù General Information
+- Drake, AthasianùGeneral  Information — DS-MC1 sheet: Drake, AthasianùGeneral  Information
+- Drake, Earth — DS-MC1 sheet: Drake, Earth
+- Drake, Fire — DS-MC1 sheet: Drake, Fire
+- Drake, Water — DS-MC1 sheet: Drake, Water
+- Dray — DS-SILT-MC sheet: Dray
+- Dray Height and Weight — DS-SILT-MC sheet: Dray Height and Weight
+- Dray Natural Abilities — DS-SILT-MC sheet: Dray Natural Abilities
+- Dread — MCA1 sheet: Dread
+- Dreamslayer — SJ-MC9 sheet: Dreamslayer
+- Dregothé the Undead Dragon King — DS-SILT-MC sheet: Dregothé the Undead Dragon King
+- Drik — DS-MC2 sheet: Drik
+- Drone — DS-MC2 sheet: Drone; DS-MC2 sheet: Drone (2)
+- Dryad — MC2 sheet: Dryad
+- Du ngeons/y)ragons — MC14 sheet: Du ngeons/y)ragons
+- Dune Freak (Anakore) — DS-JOURNAL p.90
+- Dune Runner — DS-MC1 sheet: Dune Runner
+- Dune Trapper — DS-MC1 sheet: Dune Trapper
+- Dungeon Encounters — MC7 sheet: Dungeon Encounters
+- Dungeon Level IT — MC2 sheet: Dungeon Level IT
+- Durigsons&<Dragons’ — MCA4 p.25
+- Duruch’i-lin — MC7 sheet: Duruch’i-lin
+- Duster — MCA1 sheet: Duster
+- Dwarf — MC2 sheet: Dwarf; MC2 sheet: Dwarf (2); MM p.94; MM p.96
+- dwarf meat. — DS-MC2 sheet: dwarf meat.
+- Dwarf, Duergar — MC2 sheet: Dwarf, Duergar; MC2 sheet: Dwarf, Duergar (2)
+- Dwarfé Cursed Dead — DS-SILT-MC sheet: Dwarfé Cursed Dead
+- Dweomerborn — SJ-MC9 sheet: Dweomerborn
+- E,S,T,V (╫2) — DS-MC2 sheet: E,S,T,V (╫2)
+- Editor: David Wise — MCA1 sheet: Editor: David Wise
+- EE SES SS SS AML CL — MC2 sheet: EE SES SS SS AML CL
+- EG SRS — MCA1 sheet: EG SRS
+- Eldena has become known as a, great healer — DS-MC2 sheet: Eldena has become known as a, great healer
+- Elemental Kin, Earth, Crysmal — MCA1 sheet: Elemental Kin, Earth, Crysmal
+- Elemental Vermin — MCA1 sheet: Elemental Vermin
+- Elemental, Athasian ù General Information — DS-MC1 sheet: Elemental, Athasian ù General Information
+- Elemental, AthasianùGeneral Information — DS-MC1 sheet: Elemental, AthasianùGeneral Information
+- Elemental, Clerical — DS-DK p.156
+- Elemental, Earth Kin — MM p.102
+- Elemental, Greater Air — DS-MC1 sheet: Elemental, Greater Air
+- Elemental, Greater Earth — DS-MC1 sheet: Elemental, Greater Earth
+- Elemental, Greater Fire — DS-MC1 sheet: Elemental, Greater Fire
+- Elemental, Greater Water — DS-MC1 sheet: Elemental, Greater Water
+- Elemental, Lesser Air/Earth — DS-MC1 sheet: Elemental, Lesser Air/Earth
+- Elemental, Lesser Fire/Water — DS-MC1 sheet: Elemental, Lesser Fire/Water
+- Elemental, Sandman — MCA1 sheet: Elemental, Sandman
+- Elemental, Water Kin — MM p.104
+- Elemental, Wind Walker — MCA1 sheet: Elemental, Wind Walker
+- Elementral Kin, Fire, Azer — MCA1 sheet: Elementral Kin, Fire, Azer
+- Elf — MM p.108
+- Elf, Drow — MC2 sheet: Elf, Drow; MC2 sheet: Elf, Drow (2); MM p.112
+- Elf, Grugach — MC5 sheet: Elf, Grugach
+- Elf, Valley — MC5 sheet: Elf, Valley
+- ELLIGENC — MC2 sheet: ELLIGENC
+- Elmarin — SJ-LORE p.75
+- ELS — MC2 sheet: ELS
+- Emerald Dragon — MM p.72
+- ENCE — MC2 sheet: ENCE
+- enough to swallow and consume. — DS-SILT-MC sheet: enough to swallow and consume.
+- Ephemeral — SJ-LORE p.76
+- Erdland — DS-MC1 sheet: Erdland
+- ES — MCA1 sheet: ES
+- ES SS SSE — MCA1 sheet: ES SS SSE
+- ES ST — MCA1 sheet: ES ST
+- ES TAL EE — MCA1 sheet: ES TAL EE
+- Esperweed — DS-MC1 sheet: Esperweed
+- ESS Se SA — MCA1 sheet: ESS Se SA
+- Esthetic — SJ-MC6 sheet: Esthetic
+- ET — MC2 sheet: ET; MCA1 sheet: ET
+- Ethereal Plane — PHBR5 §Thought Eater
+- even been seen devouring each other. — PS-POC-MC sheet: even been seen devouring each other.
+- EW, II/M-, TS, +1 — PHBR5 §Brain Mole /3
+- Ex-slaves — DS-MC2 sheet: Ex-slaves
+- F lage — GA p.29
+- Faerie, Petty — MCA1 sheet: Faerie, Petty
+- Fal — SJ-MC9 sheet: Fal
+- Feesu — SJ-MC9 sheet: Feesu
+- FENSIR — PS-POC-MC sheet: FENSIR
+- Feyr — MM p.116
+- fi ie — SB p.90
+- Firebird — SJ-MC9 sheet: Firebird
+- Firelich — SJ-MC9 sheet: Firelich
+- First Generation Mutations — DS-SILT-MC sheet: First Generation Mutations
+- Fish — MCA2 p.52
+- Fish, Athasian — MCA4 p.32
+- Fish, Chandos — SJR2 p.82
+- Fish, Deep Ocean — MCA4 p.34
+- Fish, Giant — MC2 sheet: Fish, Giant
+- Fish, Tropical — MCA4 p.36
+- Flailer — DS-MC1 sheet: Flailer
+- Flame Spirit — MC7 sheet: Flame Spirit
+- Flame Swallow (ignia, — SJR4 p.54
+- Flameskull — MCA1 sheet: Flameskull
+- Floater — DS-MC1 sheet: Floater
+- Flow Barnacle — SJ-LS p.86
+- Flowfiend — SJ-MC9 sheet: Flowfiend
+- Flumph — MCA2 p.58
+- Focoid — SJ-MC6 sheet: Focoid
+- Focusing the Mirror — DS-SILT-MC sheet: Focusing the Mirror
+- Foo Creature — MC7 sheet: Foo Creature
+- for these little furry rodents. — PHBR5 §Brain Mole /1
+- Forest Ridge and mudflats — DS-MC2 sheet: Forest Ridge and mudflats
+- Foulwing — MENZO-CITY p.90
+- found. — MC2 sheet: found.
+- FR — MC2 sheet: FR
+- Fractine — SJ-MC6 sheet: Fractine
+- FREQ — MC2 sheet: FREQ
+- Fresh Water Encounters — MC2 sheet: Fresh Water Encounters
+- Fungus — MC2 sheet: Fungus; MC2 sheet: Fungus (2); MM p.120
+- ga St SS ETI eS Sl PT A — MC2 sheet: ga St SS ETI eS Sl PT A
+- Gadabout — SJ-MC9 sheet: Gadabout
+- Gaj — DS-JOURNAL p.91
+- Gaki — MC7 sheet: Gaki; MC7 sheet: Gaki (2)
+- Gambado — MCA1 sheet: Gambado
+- Gammaroid — SJ-MC9 sheet: Gammaroid
+- Gargantua — MC7 sheet: Gargantua; MC7 sheet: Gargantua (2)
+- Gargoyle — MC2 sheet: Gargoyle; MM p.125; MM p.169
+- Genie — MC2 sheet: Genie; MC2 sheet: Genie (2); MM p.126
+- Genie, Tasked, Messenger — MCA1 sheet: Genie, Tasked, Messenger
+- Genie, Tasked, Oathbinder — MCA1 sheet: Genie, Tasked, Oathbinder
+- Ghost — MM p.130
+- Ghoul — MM p.131
+- Giant — MM p.119
+- Giant, Athasian — DS-JOURNAL p.92; DS-MC1 sheet: Giant, Athasian
+- Giant, Fog — MM p.138
+- Giant, Reef — MM p.144
+- Giant, Spacesea — SJ-MC6 sheet: Giant, Spacesea
+- Giant-kin, Cyclops — MC2 sheet: Giant-kin, Cyclops
+- Giant-kin, Firbolg — MC2 sheet: Giant-kin, Firbolg
+- Giant-kin, Fomorian — MC2 sheet: Giant-kin, Fomorian
+- Giant-kin, Spriggan — MC5 sheet: Giant-kin, Spriggan
+- Giant-kin, Voadkyn — MC5 sheet: Giant-kin, Voadkyn
+- Gibbering Mouther, Greater — SB p.89
+- Gibberling, Brood (Far Realm) — MCA4 p.42
+- Giff — SJ-LORE p.77
+- Gith — DS-JOURNAL p.93
+- Githyanki — MC8 sheet: Githyanki
+- Gnasher — MCA1 sheet: Gnasher
+- Gnoll — MM p.158
+- Goblin Rat — MC7 sheet: Goblin Rat
+- Gold Dragon — MM p.78
+- Golem, Bone, Doll — MM p.168
+- Golem, Burning Man — MCA2 p.66
+- Golem, Furnace — SJ-MC6 sheet: Golem, Furnace
+- Golem, Gemstone — MCA4 p.44
+- Golem, General — MM p.164
+- Golem, Magma — DS-VDF p.82
+- Golem, Radiant — SJ-MC6 sheet: Golem, Radiant
+- Golems, Ash/Chitin — DS-MC1 sheet: Golems, Ash/Chitin
+- Golems, AthasianùGeneral Information — DS-MC1 sheet: Golems, AthasianùGeneral Information
+- Golems, Obsidian/Rock — DS-MC1 sheet: Golems, Obsidian/Rock
+- Golems, Sand/Wood — DS-MC1 sheet: Golems, Sand/Wood
+- Gonn — SJ-MC9 sheet: Gonn
+- goo and dies. — DS-SILT-MC sheet: goo and dies.
+- Gossamer — SJ-MC9 sheet: Gossamer
+- Grav — SJ-MC9 sheet: Grav
+- Gravislayer — SJ-MC6 sheet: Gravislayer
+- GREA+ER VARRANG@IN — PS-POC-MC sheet: GREA+ER VARRANG@IN
+- Great Dreamer — SJ-MC9 sheet: Great Dreamer
+- Greater — MCA1 sheet: Greater
+- Greatswan — SJ-MC9 sheet: Greatswan
+- Grell — MC5 sheet: Grell
+- Grell, Colonial — SJ-MC9 sheet: Grell, Colonial
+- Gremlin — MM p.174
+- Groaning Spirit (Banshee) — MC2 sheet: Groaning Spirit (Banshee)
+- Grommam — SJ-MC6 sheet: Grommam
+- Grung — MC5 sheet: Grung
+- Gullion — SJ-MC9 sheet: Gullion
+- Gyre (Bod) — SJR4 p.55
+- Hadozee — SJ-MC6 sheet: Hadozee
+- Hag — MC2 sheet: Hag; MC2 sheet: Hag (2)
+- Hai Nu — MC7 sheet: Hai Nu; MC7 sheet: Hai Nu (2)
+- Halfling, Anadian — SJR2 p.83
+- Halfling, Renegade — DS-MC1 sheet: Halfling, Renegade
+- Hamster, Giant Space — SJ-MC6 sheet: Hamster, Giant Space; SJ-MC6 sheet: Hamster, Giant Space (2)
+- Hannya — MC7 sheet: Hannya
+- Harpy — MM p.184
+- has passed since entering the rage. — DS-MC2 sheet: has passed since entering the rage.
+- Haunt — MC2 sheet: Haunt
+- HD — MC2 sheet: HD
+- Hej-kin — DS-MC1 sheet: Hej-kin
+- Helian — SJR2 p.84
+- Hell Hound — MC2 sheet: Hell Hound
+- Hengeyokai — MC7 sheet: Hengeyokai
+- Heucuva — MC2 sheet: Heucuva
+- him. — DS-SILT-MC sheet: him.
+- Hippogriff — MC2 sheet: Hippogriff
+- Hive Mother — MM p.25
+- Hobgoblin, Norker — MC5 sheet: Hobgoblin, Norker
+- Holbag (Alabeth) — SJR4 p.57
+- Hook Horror — MC5 sheet: Hook Horror
+- Horg — SJR6 p.93
+- Horgar — MC5 sheet: Horgar
+- Hound, Yeth — MC5 sheet: Hound, Yeth
+- How To Use This Book — DS-MC1 sheet: How To Use This Book; DS-MC1 sheet: How To Use This Book (2); DS-MC1 sheet: How To Use This Book (3); DS-MC1 sheet: How To Use This Book (4); MC7 sheet: How To Use This Book; MC7 sheet: How To Use This Book (2)
+- How to Use this Book — DS-MC2 sheet: How to Use this Book
+- How to Use This Book — MCA1 sheet: How to Use This Book
+- HOWLER — PS-POC-MC sheet: HOWLER
+- Hsing-sing — MC7 sheet: Hsing-sing
+- Hu Hsien — MC7 sheet: Hu Hsien
+- Human, Pygmy — MCA4 p.50
+- Hydra — MM p.200
+- i his chapter describes the many and varied — GA p.20
+- ical, any terrain — MM p.45
+- Ice Mephit — MC14 sheet: Ice Mephit
+- Id Fiend — DS-MC1 sheet: Id Fiend
+- ie — MCA1 sheet: ie
+- Iguana, Giant — MC5 sheet: Iguana, Giant
+- Imp, Mephit — MM p.202
+- Insect Swarm, Athasian — DS-MC1 sheet: Insect Swarm, Athasian
+- Insectare — SJ-MC9 sheet: Insectare; SJ-MC9 sheet: Insectare (2)
+- Instructions for the Blank Monster Form — MC2 sheet: Instructions for the Blank Monster Form
+- INTELLIG — MC2 sheet: INTELLIG
+- INTELLIGEN — MC2 sheet: INTELLIGEN; MC5 sheet: INTELLIGEN
+- into the Abyss, thus gaining a fourth plane. — PS-POC-MC sheet: into the Abyss, thus gaining a fourth plane.
+- Jammer Leech — SJ-MC6 sheet: Jammer Leech
+- Jermlaine — MC2 sheet: Jermlaine; MC2 sheet: Jermlaine (2)
+- Jhakar — DS-VDF p.83
+- Jishin Mushi — MC7 sheet: Jishin Mushi
+- JK — MC2 sheet: JK
+- join the adults. — PS-POC-MC sheet: join the adults.
+- Jozhal — DS-JOURNAL p.94
+- Jungle — MCA1 sheet: Jungle
+- JÆez — DS-MC2 sheet: JÆez
+- K,Q — MC5 sheet: K,Q
+- Kaisharga — DS-VDF p.84
+- Kala — MC7 sheet: Kala
+- Kalin — DS-SILT-MC sheet: Kalin
+- Kaluk — MC7 sheet: Kaluk
+- Kank, Wild — DS-MC1 sheet: Kank, Wild
+- Kappa — MC7 sheet: Kappa; MC7 sheet: Kappa (2)
+- Kelpie — MC2 sheet: Kelpie
+- Kenku — MC2 sheet: Kenku
+- Kercpa — MCA4 p.52
+- Killmoulis — MC2 sheet: Killmoulis
+- Kindori (Space Whale) — SJ-LORE p.79
+- Kirre — DS-MC1 sheet: Kirre
+- Kluzd — DS-ADV p.15
+- knights. — DS-MC2 sheet: knights.
+- Kobold — MM p.214
+- Korobokuru — MC7 sheet: Korobokuru; MC7 sheet: Korobokuru (2)
+- Krag — DS-SILT-MC sheet: Krag
+- Kragling (lesseré greater) — DS-SILT-MC sheet: Kragling (lesseré greater)
+- Kragmorta, — DS-MC2 sheet: Kragmorta,
+- Krajen — SJ-LORE p.81
+- Krakentua — MC7 sheet: Krakentua
+- Kuo-Toa — MC2 sheet: Kuo-Toa; MC2 sheet: Kuo-Toa (2)
+- Kyuss, Son of — MC5 sheet: Kyuss, Son of
+- Laerti — MCA2 p.77
+- Lakshu — SJ-MC6 sheet: Lakshu
+- Lamia — MC2 sheet: Lamia; MM p.217
+- Lammasu — MC2 sheet: Lammasu; MM p.218
+- Large — FOR2 p.122
+- Lavaworm — SJR2 p.85
+- Least — MM p.371
+- Leek ie | — SB p.94
+- Leprechaun — MC2 sheet: Leprechaun
+- Lesser — MM p.313; PHBR5 §Shedu
+- Leucrotta — MC2 sheet: Leucrotta
+- Level one (wizard) audible glamer, — DS-MC2 sheet: Level one (wizard) audible glamer,
+- level). They are led by the High Templar Mon — DS-SILT-MC sheet: level). They are led by the High Templar Mon
+- Lhee — SJ-MC9 sheet: Lhee
+- Lich, Arch — SJ-LS p.87
+- Lich, Psionic — MCA1 sheet: Lich, Psionic
+- Life-Shaped Creations: Guardians — DS-WJC p.124
+- Life-Shaped Creations: Transport — DS-WJC p.126
+- LILLEND — PS-POC-MC sheet: LILLEND
+- Living Steel — MCA1 sheet: Living Steel
+- Living Wall — MM p.224
+- Lizard, Subterranean — MENZO-CITY p.91
+- Locathah — MC2 sheet: Locathah; MM p.228
+- lodge and wore a single type of mask. Things — PS-POC-MC sheet: lodge and wore a single type of mask. Things
+- Loveri — MC8 sheet: Loveri
+- Loxo — MCA1 sheet: Loxo
+- LS — MCA1 sheet: LS
+- LSS ee — PS-POC-MC sheet: LSS ee
+- Lumineaux — SJ-MC6 sheet: Lumineaux
+- Lurker — MM p.229
+- Lurker Above — MC2 sheet: Lurker Above
+- Lutum (Mud-Woman) — SJ-MC6 sheet: Lutum (Mud-Woman)
+- Lycanthrope, Seawolf — MM p.232
+- Lycanthrope, Werebadger — MCA1 sheet: Lycanthrope, Werebadger
+- Lycanthrope, Werebear — MM p.234
+- Lycanthrope, Wereboar — MC2 sheet: Lycanthrope, Wereboar
+- Lycanthrope, Werefox (Foxwoman) — MC2 sheet: Lycanthrope, Werefox (Foxwoman)
+- Lycanthrope, Werewolf — MM p.240
+- Lythlyx — MCA1 sheet: Lythlyx
+- magical bonus. — DS-MC2 sheet: magical bonus.
+- MALE Ds, le — MC2 sheet: MALE Ds, le
+- Mammal, Small — MM p.244
+- Manticore — MM p.246
+- Marrashi — MCA1 sheet: Marrashi
+- MAS. — MCA4 p.61
+- MC12 — DS-MC1 sheet: MC12
+- MC14 — MC14 sheet: MC14; MC14 sheet: MC14 (10); MC14 sheet: MC14 (11); MC14 sheet: MC14 (12); MC14 sheet: MC14 (13); MC14 sheet: MC14 (14) (+53 more)
+- MC8 — MC8 sheet: MC8; MC8 sheet: MC8 (10); MC8 sheet: MC8 (11); MC8 sheet: MC8 (12); MC8 sheet: MC8 (13); MC8 sheet: MC8 (14) (+76 more)
+- MC9 — SJ-MC9 sheet: MC9
+- MCs — MC8 sheet: MCs; MC8 sheet: MCs (2)
+- Medusa, Maedar — MM p.248
+- Megapede — DS-MC1 sheet: Megapede
+- Memedi — MC7 sheet: Memedi
+- Men — MC7 sheet: Men
+- Men (Draxans) — DS-VDF p.85
+- Men (KaÆArdani) — DS-VDF p.87
+- Men: Wonderseeker — SJ-LS p.89
+- ments as high as +3. — DS-MC2 sheet: ments as high as +3.
+- Mercurial Slime — SJ-MC9 sheet: Mercurial Slime
+- Merman — MC2 sheet: Merman
+- Meteorspawn — SJ-MC9 sheet: Meteorspawn
+- Mimic — MC2 sheet: Mimic; MM p.250
+- Mimic, House Hunter — MCA1 sheet: Mimic, House Hunter
+- Mimic, Space — SJ-MC6 sheet: Mimic, Space
+- Misi — SJ-MC6 sheet: Misi
+- Mist, Vampiric — MC5 sheet: Mist, Vampiric
+- Mite — MC5 sheet: Mite
+- Mold — MCA2 p.88
+- Mon Adderath — DS-SILT-MC sheet: Mon Adderath
+- Mongrelman — MC2 sheet: Mongrelman
+- Monitor — SJ-MC9 sheet: Monitor
+- Monster Summoning Tables — MC2 sheet: Monster Summoning Tables
+- Monsters of Greyhawk — GA p.21; GA p.22; GA p.24; GA p.26; GA p.27; GA p.28 (+4 more)
+- MONSTROUS — DS-MC2 sheet: MONSTROUS
+- Monstrous Compendium — MC14 sheet: Monstrous Compendium; SJ-MC9 sheet: Monstrous Compendium
+- MONSTROUS COMPENDIUM® Annual — MCA1 sheet: MONSTROUS COMPENDIUM® Annual
+- Moon, Rogue — SJ-MC6 sheet: Moon, Rogue
+- Morkoth — MC2 sheet: Morkoth
+- Mortiss — SJ-MC6 sheet: Mortiss
+- MOS. — MCA4 p.43; MCA4 p.7; MCA4 p.73
+- Moth — MM p.157
+- Mountains — MM p.83
+- Mul, Wild — DS-MC1 sheet: Mul, Wild
+- Mummy, Greater — MM p.262
+- Murderoid — SJ-MC6 sheet: Murderoid
+- MURSKA — PS-POC-MC sheet: MURSKA
+- Myconid (Fungus Man) — MC2 sheet: Myconid (Fungus Man); MC2 sheet: Myconid (Fungus Man) (2)
+- Myrlochar — FOR2 p.117
+- N (I, O, P, Q (x10), X, Y) — MC2 sheet: N (I, O, P, Q (x10), X, Y)
+- N/A — SJ-MC9 sheet: N/A; SJ-MC9 sheet: N/A (2)
+- Naga — MC2 sheet: Naga; MM p.266
+- Naga, Bone — MCA1 sheet: Naga, Bone
+- Name — MC2 sheet: Name
+- Nat — MC7 sheet: Nat
+- Nay-Churr — SJ-MC6 sheet: Nay-Churr
+- Necrophidius — MC5 sheet: Necrophidius
+- Needleman — MC5 sheet: Needleman
+- Neh-thalggu — MCA4 p.58
+- Neogi — MM p.268
+- Neogi: Undead Old Master — SJ-LS p.90
+- Nereid — MC2 sheet: Nereid
+- Nightmare Beast — DS-MC1 sheet: Nightmare Beast
+- Nightshade — MCA1 sheet: Nightshade
+- Ningyo — MC7 sheet: Ningyo
+- NIonSsTERS — SB p.87
+- Noran — MCA1 sheet: Noran
+- not a particularly sought after assignment. — DS-SILT-MC sheet: not a particularly sought after assignment.
+- Nothosaurus — MCA2 p.41
+- NPC Parties — MC2 sheet: NPC Parties
+- NT ME EDS) LG be, ie aie Sa = — MM p.219
+- O, (C, Y) — MC2 sheet: O, (C, Y)
+- O, M (B) — DS-MC1 sheet: O, M (B)
+- Octopus, Giant — MC2 sheet: Octopus, Giant
+- of Bodach — DS-MC2 sheet: of Bodach
+- of stasis resembling hibernation. — DS-MC2 sheet: of stasis resembling hibernation.
+- Ogre, HalfHalf-Ogre — MM p.274
+- Omnivore — MC2 sheet: Omnivore
+- Oni — MC7 sheet: Oni; MC7 sheet: Oni (2)
+- Oortling — SJR2 p.86
+- Ooze, Slime, Jelly—Ghaunadan — MCA2 p.92
+- Ooze/Slime/Jelly — MM p.280
+- Opinicus — MCA1 sheet: Opinicus
+- OR — MC2 sheet: OR
+- ordered to leave the sharg alone. — DS-SILT-MC sheet: ordered to leave the sharg alone.
+- ORGENIZATION, — MC2 sheet: ORGENIZATION,
+- os — SB p.92
+- other than its native element. — DS-MC2 sheet: other than its native element.
+- Otyugh — MM p.283
+- Parasite — MCA1 sheet: Parasite
+- Patch — MC2 sheet: Patch
+- Pedipalp — FOR2 p.118
+- Per — MC8 sheet: Per
+- Phlog-Crawler — SJ-MC6 sheet: Phlog-Crawler
+- Phoenix — MC8 sheet: Phoenix
+- Piercer — MM p.290
+- Piranha — MC2 sheet: Piranha
+- Pirate of Gith — SJ-MC6 sheet: Pirate of Gith
+- Pit Fiend — MM p.11
+- Pit Snatchers — DS-SILT-MC sheet: Pit Snatchers
+- Plainsjan — SJR2 p.87
+- Plant, Carnivorous — DS-MC1 sheet: Plant, Carnivorous; DS-MC1 sheet: Plant, Carnivorous (2); MC2 sheet: Plant, Carnivorous; MC2 sheet: Plant, Carnivorous (2); MC5 sheet: Plant, Carnivorous; MC5 sheet: Plant, Carnivorous (2)
+- Plant, Dangerous—firethorn — MCA2 p.96
+- Plant, Vampire Moss — MCA1 sheet: Plant, Vampire Moss
+- Plasman — SJ-MC6 sheet: Plasman
+- Plasmoid, DeGleash — SJ-MC6 sheet: Plasmoid, DeGleash
+- Plasmoid, DelNoric — SJ-MC6 sheet: Plasmoid, DelNoric
+- Plasmoid, General — SJ-MC6 sheet: Plasmoid, General
+- Plasmoid, Ontalak — SJ-MC6 sheet: Plasmoid, Ontalak
+- PO — MC2 sheet: PO
+- points of damage. — DS-SILT-MC sheet: points of damage.
+- poison — DS-MC2 sheet: poison
+- polearms, and cleavers. — PS-POC-MC sheet: polearms, and cleavers.
+- Poltergeist — MC2 sheet: Poltergeist
+- Porton — SJR6 p.95
+- PP — PS-POC-MC sheet: PP
+- Praying Mantis, Gargantuan — SJR2 p.88
+- Pristatic — SJ-MC9 sheet: Pristatic
+- psionic force they used to destroy their own — DS-MC2 sheet: psionic force they used to destroy their own
+- Psychoportation - Sciences:  probability travel. — PHBR5 §Brain Mole /2
+- Pterran — DS-MC1 sheet: Pterran; DS-MC1 sheet: Pterran (2)
+- Pterrax — DS-MC1 sheet: Pterrax
+- Puffer — SJ-MC6 sheet: Puffer
+- Pulp Bee — DS-MC1 sheet: Pulp Bee
+- Pyreen (Peace-bringers) — DS-MC1 sheet: Pyreen (Peace-bringers); DS-MC1 sheet: Pyreen (Peace-bringers) (2)
+- P’oh — MC7 sheet: P’oh
+- Q (x10), X — MC2 sheet: Q (x10), X
+- Q, (J, K, L, M, N) — MC2 sheet: Q, (J, K, L, M, N)
+- Q, X — MC5 sheet: Q, X
+- queen spider is an extremely powerful and — DS-MC2 sheet: queen spider is an extremely powerful and
+- Q’nidar — SJ-MC6 sheet: Q’nidar
+- R, S, T, X — MC2 sheet: R, S, T, X
+- Raggamoffyn — MCA2 p.100
+- Rare — MM p.47
+- Rasclinn — DS-MC1 sheet: Rasclinn
+- Rat — MC5 sheet: Rat; MM p.300
+- Rautym — MCA1 sheet: Rautym
+- Raven (Crow) — MC5 sheet: Raven (Crow)
+- Ravenous — SB p.91
+- RE a — MCA1 sheet: RE a
+- Red Dragon — MM p.68
+- Reggelid — DS-WJC p.120
+- Reigar — SJ-MC6 sheet: Reigar; SJ-MC6 sheet: Reigar (2)
+- Remorhaz — MM p.301
+- Reptilian Gargantua — MM p.123
+- RGANIZA — MC2 sheet: RGANIZA
+- Riding Lizard — MENZO-CITY p.92
+- Ring of Fire, Ur Draxa — DS-MC2 sheet: Ring of Fire, Ur Draxa
+- RNS A IS — MCA1 sheet: RNS A IS
+- Roc — MC2 sheet: Roc
+- Roc, Athasian — DS-MC1 sheet: Roc, Athasian; DS-MC1 sheet: Roc, Athasian (2)
+- Rock Hopper — SJ-MC6 sheet: Rock Hopper
+- Rocky plains — SJR4 p.56
+- rolls and saving throws. — DS-MC2 sheet: rolls and saving throws.
+- Roper — MC2 sheet: Roper
+- ROS — MC2 sheet: ROS
+- RRS RSF a Se — MM p.293
+- RS mR a — MCA1 sheet: RS mR a
+- RTL SS UR SSS SSS — MM p.271
+- Rust Monster — MC2 sheet: Rust Monster
+- S p e c i a l — DS-MC2 sheet: S p e c i a l
+- Sahuagin — MC2 sheet: Sahuagin
+- Salamander — MC2 sheet: Salamander; MM p.103
+- Salt Cold/Temp. Water Surface — MC5 sheet: Salt Cold/Temp. Water Surface
+- Salt flats/stony barrens — DS-MC2 sheet: Salt flats/stony barrens
+- Salt Water Encounters — MC2 sheet: Salt Water Encounters
+- Saltwater swamps — MCA1 sheet: Saltwater swamps
+- Sand Bride — DS-MC1 sheet: Sand Bride; DS-MC1 sheet: Sand Bride (2)
+- Sand Cactus — DS-MC1 sheet: Sand Cactus
+- Sand Vortex — DS-MC1 sheet: Sand Vortex
+- Sand wastes, Tablelands — DS-MC2 sheet: Sand wastes, Tablelands
+- Sarphardin (‘‘Watcher’’) — SJ-LS p.91
+- Satyr — MM p.308
+- Scarecrow — MC5 sheet: Scarecrow
+- Scavver, Sky (Alabeth} — SJR4 p.59
+- Scrab — DS-MC1 sheet: Scrab
+- Scro — SJ-MC9 sheet: Scro; SJ-MC9 sheet: Scro (2)
+- SE — MM p.89
+- Sea Demon — MCA4 p.62
+- Sea Horse, Giant — MC2 sheet: Sea Horse, Giant
+- Sea Lion — MC2 sheet: Sea Lion
+- Sea of Silt — DS-MC2 sheet: Sea of Silt
+- Sea of Silt, silt basins — DS-MC2 sheet: Sea of Silt, silt basins
+- Sea Worm (Echyan) — MCA4 p.66
+- SEES Sy — MCA1 sheet: SEES Sy
+- Selkie, Star — SJ-MC9 sheet: Selkie, Star
+- Semitropical/Forests — PHBR5 §Baku
+- SES ESS — MC2 sheet: SES ESS
+- SESSA — MCA1 sheet: SESSA
+- Shade Alignment Table — MCA4 p.69
+- Shadeling — MCA1 sheet: Shadeling
+- Shadow, Slow — MC5 sheet: Shadow, Slow
+- Shadowrath — MCA4 p.70
+- Shadowsponge (‘Air Stealer’’) — SJ-LS p.93
+- Shan Sao — MC7 sheet: Shan Sao
+- Sharg — DS-SILT-MC sheet: Sharg
+- Silatic — SJ-MC9 sheet: Silatic
+- Silt Drake — DS-VDF p.88
+- Silt Horror — DS-MC1 sheet: Silt Horror; DS-MC1 sheet: Silt Horror (2)
+- Silt Horror, Black — DS-VDF p.89
+- Silt Runner — DS-MC1 sheet: Silt Runner
+- Silt Serpent — DS-SILT-MC sheet: Silt Serpent
+- Silt Spawn — DS-SILT-MC sheet: Silt Spawn
+- Sink Worm — DS-MC1 sheet: Sink Worm
+- Skullbird — SJ-MC9 sheet: Skullbird
+- Skum — MCA1 sheet: Skum
+- Skykine — SJR6 p.96
+- Slaad — MM p.318
+- Sleek — SJ-MC9 sheet: Sleek
+- Slinker — SJ-MC6 sheet: Slinker
+- Slithering Tracker — MC2 sheet: Slithering Tracker
+- Sloth, Athasian — DS-MC1 sheet: Sloth, Athasian
+- Slug, Giant — MC2 sheet: Slug, Giant
+- Sluk — SJ-MC9 sheet: Sluk
+- Smoke Mephit — MC14 sheet: Smoke Mephit
+- Sn ee FEDORAS INTE SED — MC2 sheet: Sn ee FEDORAS INTE SED
+- Snail — MC5 sheet: Snail
+- Snake — MM p.320
+- Snake — Sewerm, Mahogany Constrictor — MCA4 p.74
+- Snake, Serpent — MCA2 p.102
+- Snake, Winged — MM p.322
+- SO SP — MC2 sheet: SO SP
+- So-ut (Rampager) — DS-MC1 sheet: So-ut (Rampager)
+- Soultaker — MCA2 p.63
+- Space Swine — SJ-MC9 sheet: Space Swine
+- Spaceworm — SJ-LS p.95
+- Special & Arctic Encounters — MC2 sheet: Special & Arctic Encounters
+- Special Encounters — MC2 sheet: Special Encounters
+- Special Undead Powers — DS-MC2 sheet: Special Undead Powers
+- Spectral Wizard — MCA1 sheet: Spectral Wizard
+- Spell Weaver — MCA1 sheet: Spell Weaver; MCA1 sheet: Spell Weaver (2)
+- Sphinx — MC2 sheet: Sphinx; MM p.324
+- Sphinx, Astro — SJ-MC9 sheet: Sphinx, Astro
+- Spider — MM p.326
+- Spider Cactus — DS-MC1 sheet: Spider Cactus
+- Spider, Asteroid — SJ-MC6 sheet: Spider, Asteroid
+- Spider, Brain — MCA1 sheet: Spider, Brain
+- Spider, Crystal — DS-MC1 sheet: Spider, Crystal
+- Spider, Subterranean — FOR2 p.124
+- Spirit Folk — MC7 sheet: Spirit Folk; MC7 sheet: Spirit Folk (2)
+- Spirit of the Land — DS-MC1 sheet: Spirit of the Land; DS-MC1 sheet: Spirit of the Land (2)
+- Spirit Warrior — SJ-MC9 sheet: Spirit Warrior
+- Spiritjam — SJ-MC6 sheet: Spiritjam
+- Spitting Crawler — FOR2 p.125
+- Sprite — MC5 sheet: Sprite; MM p.328
+- Spyder -Fiend — MCA4 p.76
+- Squid, Giant — MC2 sheet: Squid, Giant
+- Squid, giant — MM p.331
+- SS — MCA1 sheet: SS; MCA1 sheet: SS (2)
+- SS a RS — MCA1 sheet: SS a RS
+- SS EEE SSS — PS-POC-MC sheet: SS EEE SSS
+- SS Se SS SE 8 SE ES Se a — MM p.319
+- SS SS ee — MCA1 sheet: SS SS ee
+- SSS — MM p.235; PS-POC-MC sheet: SSS
+- SSS ST — MM p.269
+- ST — MC2 sheet: ST; MCA1 sheet: ST
+- Stargazer — SJ-MC9 sheet: Stargazer
+- Steelback Beetle (Radole) — SJR4 p.60
+- Stirge — MC2 sheet: Stirge
+- Stone — MCA2 p.99
+- Strangler (Plata) — SJR4 p.61
+- strong, healthy, middle-aged human. — DS-SILT-MC sheet: strong, healthy, middle-aged human.
+- Struthiomimus — MCA2 p.39
+- Subtable G (Roll 2d8) — DS-MC2 sheet: Subtable G (Roll 2d8)
+- Subtable M (Roll 2d6) — DS-MC2 sheet: Subtable M (Roll 2d6)
+- Subterranean — MCA1 sheet: Subterranean
+- Sun beam: A sun beam is 22 feet long and can — DS-SILT-MC sheet: Sun beam: A sun beam is 22 feet long and can
+- Survivor — SJ-MC6 sheet: Survivor
+- Swamp — MCA1 sheet: Swamp
+- Swamps, underground — MCA1 sheet: Swamps, underground
+- Swanmay — MM p.334
+- Sylph — MM p.101
+- Symbiont — SJ-MC6 sheet: Symbiont
+- SZ M; ML Fanatic (18); AL CE — DS-MC2 sheet: SZ M; ML Fanatic (18); AL CE
+- Tabaxi — MM p.335
+- Tablelands — DS-MC2 sheet: Tablelands
+- Taer — MC5 sheet: Taer
+- take itself back home. — DS-MC2 sheet: take itself back home.
+- Tako — MC7 sheet: Tako; MM p.336
+- TANAR’RI, GREATER — GORISFR® — PS-POC-MC sheet: TANAR’RI, GREATER — GORISFR®
+- Tanar’ri, Guardian—Molydeus — MC8 sheet: Tanar’ri, Guardian—Molydeus
+- Tanar’ri, Least—Manes — MC8 sheet: Tanar’ri, Least—Manes
+- TANAR’RI, LESSER — ARMANIFE — PS-POC-MC sheet: TANAR’RI, LESSER — ARMANIFE
+- Tanar’ri, True—Vrock — MC8 sheet: Tanar’ri, True—Vrock
+- Tasloi — MC2 sheet: Tasloi
+- Tatalla — MCA1 sheet: Tatalla
+- teach and preach the word of Dregoth. — DS-SILT-MC sheet: teach and preach the word of Dregoth.
+- Tembo — DS-JOURNAL p.96
+- Temperate Encounters — MC2 sheet: Temperate Encounters; MC5 sheet: Temperate Encounters; MC7 sheet: Temperate Encounters
+- Temperate land — MCA1 sheet: Temperate land
+- Temperate mountains / — MCA1 sheet: Temperate mountains /
+- Temperate or tropical forest — MCA1 sheet: Temperate or tropical forest
+- Temperate oriental forests — MCA1 sheet: Temperate oriental forests
+- Temperate, arctic /forest, hill — MCA1 sheet: Temperate, arctic /forest, hill
+- Tempest — MM p.105
+- Tengu — MC7 sheet: Tengu
+- Tentamort — MC5 sheet: Tentamort
+- Terrain Guide — MC7 sheet: Terrain Guide
+- Terrors of the Desert contains 96 pages — DS-MC1 sheet: Terrors of the Desert contains 96 pages
+- TESS SE SES RT — MCA1 sheet: TESS SE SES RT
+- The Abyss, or temperate forests, — MCA1 sheet: The Abyss, or temperate forests,
+- the nest. — DS-MC2 sheet: the nest.
+- The Planar Gate — DS-SILT-MC sheet: The Planar Gate
+- the vengeful grasp. — DS-SILT-MC sheet: the vengeful grasp.
+- their wares — DS-MC2 sheet: their wares
+- then climb up Yg¢drasil to dive again. — PS-POC-MC sheet: then climb up Yg¢drasil to dive again.
+- think and act independently. — DS-MC2 sheet: think and act independently.
+- this attack. — DS-SILT-MC sheet: this attack.
+- Thousandtooth — SB p.93
+- Thrax — DS-MC1 sheet: Thrax
+- through water. — DS-SILT-MC sheet: through water.
+- throughout most of its nation. — DS-MC2 sheet: throughout most of its nation.
+- TI — MCA1 sheet: TI
+- Tinkerer (‘‘Giant Bubble’’) — SJ-LS p.96
+- TN Dungeons — MCA4 p.21
+- Tohr-kreen (Mantis Noble) — DS-MC1 sheet: Tohr-kreen (Mantis Noble); DS-MC1 sheet: Tohr-kreen (Mantis Noble) (2)
+- Tombs, ruins, subterranean — MCA1 sheet: Tombs, ruins, subterranean
+- Topaz Dragon — MM p.74
+- Treant — MM p.346
+- Treant, Athasian — DS-IT p.94
+- treatment. — DS-MC2 sheet: treatment.
+- Tree, Dark — MCA1 sheet: Tree, Dark
+- Tree, Death’s Head — MCA1 sheet: Tree, Death’s Head
+- Troglodyte — MC2 sheet: Troglodyte
+- Troll — MM p.349
+- Troll, Snow — MCA1 sheet: Troll, Snow
+- Tropical Encounters — MC2 sheet: Tropical Encounters; MC5 sheet: Tropical Encounters; MC7 sheet: Tropical Encounters
+- TSR, Inc, — MC8 sheet: TSR, Inc,
+- TSR, Inc. — DS-MC1 sheet: TSR, Inc.; DS-MC2 sheet: TSR, Inc.; MC2 sheet: TSR, Inc.; MC5 sheet: TSR, Inc.; MC5 sheet: TSR, Inc. (2); MC7 sheet: TSR, Inc. (+4 more)
+- Turtle — MC5 sheet: Turtle
+- Turtle, Giant — MCA2 p.108
+- Tuyewera — MCA1 sheet: Tuyewera
+- Tyrg — MC5 sheet: Tyrg
+- TÆChowb — DS-MC1 sheet: TÆChowb
+- TÆkeech — DS-MC2 sheet: TÆkeech
+- Ulitharid (Noble Illithid) — MCA1 sheet: Ulitharid (Noble Illithid)
+- Undead Lake Monster — MCA1 sheet: Undead Lake Monster
+- Undead, Stellar — SJ-MC9 sheet: Undead, Stellar
+- unnamed-14 — DS-MC2 sheet: unnamed-14
+- unnamed-15 — DS-MC2 sheet: unnamed-15
+- unnamed-16 — DS-MC2 sheet: unnamed-16
+- unnamed-27 — DS-MC2 sheet: unnamed-27
+- unnamed-36 — DS-MC2 sheet: unnamed-36
+- unnamed-40 — DS-MC2 sheet: unnamed-40
+- unnamed-42 — DS-MC2 sheet: unnamed-42
+- unnamed-44 — DS-MC2 sheet: unnamed-44
+- unnamed-45 — DS-MC2 sheet: unnamed-45
+- unnamed-46 — DS-MC2 sheet: unnamed-46
+- unnamed-48 — DS-MC2 sheet: unnamed-48
+- unnamed-51 — DS-MC2 sheet: unnamed-51
+- unnamed-52 — DS-MC2 sheet: unnamed-52
+- unnamed-53 — DS-MC2 sheet: unnamed-53
+- unnamed-54 — DS-MC2 sheet: unnamed-54
+- unnamed-63 — DS-MC2 sheet: unnamed-63
+- unnamed-64 — DS-MC2 sheet: unnamed-64
+- unnamed-73 — DS-MC2 sheet: unnamed-73
+- unnamed-76 — DS-MC2 sheet: unnamed-76
+- unnamed-78 — DS-MC2 sheet: unnamed-78
+- unnamed-80 — DS-MC2 sheet: unnamed-80
+- unnamed-81 — DS-MC2 sheet: unnamed-81
+- unnamed-82 — DS-MC2 sheet: unnamed-82
+- unnamed-83 — DS-MC2 sheet: unnamed-83
+- unnamed-87 — DS-MC2 sheet: unnamed-87
+- unnamed-88 — DS-MC2 sheet: unnamed-88
+- unnamed-90 — DS-MC2 sheet: unnamed-90
+- unnamed-92 — DS-MC2 sheet: unnamed-92
+- unrecoverable after 1d4 turns. — MCA1 sheet: unrecoverable after 1d4 turns.
+- Urchin — MM p.354
+- Urd — MC2 sheet: Urd
+- VARRANGGIN (ABYSSAL BAF) — PS-POC-MC sheet: VARRANGGIN (ABYSSAL BAF)
+- Venger — DS-SILT-MC sheet: Venger
+- Verdant belt — DS-MC2 sheet: Verdant belt
+- Verdant belt, forest — DS-MC2 sheet: Verdant belt, forest
+- Very rare — MCA2 p.105
+- Villichi — DS-MC1 sheet: Villichi; DS-MC1 sheet: Villichi (2)
+- Vine, Infinity — SJ-MC6 sheet: Vine, Infinity
+- VIPER TREE — PS-POC-MC sheet: VIPER TREE
+- Wall-Walker — DS-SILT-MC sheet: Wall-Walker
+- Wang-Liang — MC7 sheet: Wang-Liang; MC7 sheet: Wang-Liang (2)
+- Warm urban areas — MCA1 sheet: Warm urban areas
+- warriors. Slig warriors within the band keep — DS-MC2 sheet: warriors. Slig warriors within the band keep
+- Wastelands, tablelands — DS-MC2 sheet: Wastelands, tablelands
+- Water Weird — MC2 sheet: Water Weird
+- Wattley — MCA2 p.55
+- weapon is made. — DS-MC2 sheet: weapon is made.
+- Weasel — MC2 sheet: Weasel
+- were injured or even killed. — DS-MC2 sheet: were injured or even killed.
+- Wezer — DS-ADV p.16
+- Whale — MC2 sheet: Whale; MC2 sheet: Whale (2)
+- When designing a monster, avoid extremes. It is — MM p.375
+- Wiggle (Hurwaet) — SJ-MC6 sheet: Wiggle (Hurwaet); SJ-MC6 sheet: Wiggle (Hurwaet) (2)
+- Wingless Wonder — MENZO-CITY p.93
+- Witchlight Marauders — SJ-MC9 sheet: Witchlight Marauders; SJ-MC9 sheet: Witchlight Marauders (2)
+- Wizshade — SJ-MC6 sheet: Wizshade
+- Wolf — MM p.362
+- Wolf, Mist — MC5 sheet: Wolf, Mist
+- Wolf, Zombie — MCA1 sheet: Wolf, Zombie
+- Worker — MM p.173
+- Worm — MM p.364
+- Wraith — MC5 sheet: Wraith
+- wrought their harm. — PS-POC-MC sheet: wrought their harm.
+- Wyste (Far Realm) — MCA4 p.92
+- Xantravar (Stinging Horror) — MCA1 sheet: Xantravar (Stinging Horror)
+- Xixchil — SJ-MC9 sheet: Xixchil; SJ-MC9 sheet: Xixchil (2)
+- Xorn — MM p.367
+- XP — MC2 sheet: XP
+- Y/ AGAMA — SJ-MC9 sheet: Y/ AGAMA
+- Yellow — MM p.291
+- Yitsan — SJ-MC9 sheet: Yitsan
+- Yuan-ti, Histachii — MC7 sheet: Yuan-ti, Histachii
+- Yuki-on-na — MC7 sheet: Yuki-on-na
+- Zat (Garrash) — SJR4 p.63
+- Zhackal — DS-MC1 sheet: Zhackal
+- Zodar — SJ-MC6 sheet: Zodar
+- Zombie Plant — DS-MC1 sheet: Zombie Plant
+- Zombie, Salt — DS-IT p.95
+- Zombie, Sea — MC5 sheet: Zombie, Sea
+- Zurchin — SJ-MC9 sheet: Zurchin
+- Zygom — MC5 sheet: Zygom
+- |) RE SRS — MM p.303
+- ®READ a — PS-POC-MC sheet: ®READ a
+- ûeven on their best days. — DS-MC2 sheet: ûeven on their best days.
+- ‘Mountains or barrens — MCA1 sheet: ‘Mountains or barrens
+- “LS — GA p.25
+
+## Spells
+
+_1915 entries._
+
+- 10' Radius — WSC3 p.699; WSC3 p.704; WSC3 p.708; WSC3 p.710
+- 5 HD — WSC1 p.138
+- <div — WSC1 p.102
+- _ (Geometry) — WSC1 p.115
+- a a — WSC3 p.822
+- a ¢ — WSC1 p.233
+- Abi-Dalzim’s Horrid Wilting — WSC1 p.20
+- Absorption — WSC1 p.20
+- Accelerate Metabolism — WSC1 p.22
+- Accuracy (Enchantment/Charm) Reversible — OA p.74
+- Acid Bolt — WSC1 p.23
+- Acid Bolt — Drow — WSC1 p.23
+- Acid Lash — WSC1 p.23
+- Acid Rain — Red Wizard — WSC1 p.24
+- Acid Storm — WSC1 p.24
+- Adhesion — WSC1 p.24
+- Advanced Illusion — WSC1 p.25
+- Advice (Enchantment/Charm) — OA p.67
+- ae — WSC1 p.255; WSC2 p.317
+- Aerial Acceleration — Dragon — WSC1 p.25
+- Affect Normal Fires — WSC1 p.25
+- Afterclap — WSC1 p.26
+- Agannazar’s Scorcher — WSC1 p.26
+- Age Animal — WSC1 p.26
+- Age to Destruction — Ninja — WSC1 p.27
+- Agitate Wounds — Old Empire — WSC1 p.27
+- Agra’s Ambush — WSC1 p.27
+- Aid (Necromantic/Conjuration) — OA p.59
+- Aiming at the Target — WSC1 p.28
+- Aiming at the Target (Invocation) — OA p.87
+- Air Spiral — WSC1 p.28
+- Air Walk (Alteration) — OA p.67
+- Airball — WSC1 p.29
+- Airboat — WSC1 p.29
+- Airbolt — WSC1 p.30
+- Airsphere — WSC1 p.30
+- Airy Water — WSC1 p.30
+- Alacrity — WSC1 p.31
+- Alahandra’s Questing Call — WSC1 p.31
+- Alamanther’s Return — WSC1 p.31
+- Alamir’s Fundamental Breakdown — WSC1 p.32
+- Alarm — WSC1 p.32
+- Algarth’s Embattlement — WSC1 p.32
+- Alter Beast — WSC1 p.34
+- Alter Dream — WSC1 p.34
+- Alter Instrument — Bard — WSC1 p.35
+- Alter Reality — WSC1 p.36
+- Alter Self — WSC1 p.36
+- Alternate Reality* — WSC1 p.36
+- Alustriel’s Banner — WSC1 p.37
+- Alustriel’s Fang — WSC1 p.37
+- Alustriel’s Improved Mantle — WSC1 p.38
+- Alustriel’s Mantle — WSC1 p.38
+- Alustriel’s Sword of Stars — WSC1 p.38
+- Alvira’s Stasis Shell — WSC1 p.39
+- Alyssindra’s Summons — WSC1 p.39
+- Ambush — Hishna — WSC1 p.40
+- Amorphous Blob — WSC1 p.40
+- Analyze Dweomer — WSC1 p.42
+- Ancient Curse (Abjuration) — OA p.70
+- and AC is penalized by 1) for 1 round. — WSC1 p.141
+- and those trained by them; common. — WSC3 p.847
+- Andrui’s Baneful Backfire — WSC1 p.43
+- Anesthesia — WSC1 p.43
+- Animal Companion — WSC1 p.44
+- Animal Companion (Enchantment/Charm) — OA p.57; OA p.78
+- Animal Growth (Alteration) Reversible — OA p.87
+- Animal Magnetism — WSC1 p.45
+- Animal Nonaggression — Bard — WSC1 p.45
+- Animal Sanctuary — WSC1 p.45
+- Animate Dead — WSC1 p.46
+- Animate Dead (Necromantic) — OA p.87
+- Animate Dead Animals — WSC1 p.46
+- Animate Dead Monster — WSC1 p.47
+- Animate Dread Warrior — Red Wizard — WSC1 p.49
+- Animate Fire — WSC1 p.49
+- Animate Fire (Conjuration/Summoning) — OA p.81
+- Animate Skeletons — WSC1 p.49
+- Animate Water — WSC1 p.50
+- Animate Water (Conjuration/Summoning) — OA p.78
+- Animate Wood — WSC1 p.50
+- Animate Wood (Alteration) — OA p.74
+- Animate Zombies — WSC1 p.51
+- Anticipation — WSC1 p.51
+- Antimagic Aura — Elf — WSC1 p.51
+- Antimagic Shell — WSC1 p.52
+- Antipathy-Sympathy — WSC1 p.52
+- Antipathy/Sympathy (Enchantment/Charm) — OA p.94
+- Apparition — WSC1 p.53
+- Apparition (Illusion/Phantasm) — OA p.78
+- appears over dwellings the caster cannot directly — WSC1 p.61
+- apprentices, and select Harpers; rare. — WSC3 p.804
+- Arachnophobia — Neogi — WSC1 p.53
+- Arcane Runes — WSC1 p.54
+- Archveult’s Skybolt — WSC1 p.54
+- Area of Effect: Two or more creatures — GA p.68
+- Argaster’s Cloak of Shadows — WSC1 p.55
+- Armor — WSC1 p.55
+- Army — Old Empire — WSC1 p.55
+- Arnvid’s Unseen Limb — WSC1 p.56
+- Arrowflight — Pluma — WSC1 p.57
+- Articus’s Devolutionary Warrior — WSC1 p.57
+- Articus’s Melee Manager — WSC1 p.57
+- Aryeric’s Cloak of Protection — WSC1 p.58
+- aS — WSC1 p.233
+- Astral Spell — WSC1 p.58
+- Astral Spell (Alteration) — OA p.71
+- Astral Spell (Evocation) — OA p.96
+- Atonement (Abjuration) — OA p.67
+- Attract Ghoul — WSC1 p.59
+- Audible Glamer — WSC1 p.59
+- Augmentation I — WSC1 p.60
+- Augmentation Il — WSC1 p.60
+- Augury (Divination) — OA p.57
+- Aura (Divination) Reversible — OA p.90
+- Aura of Terror — Dragon — WSC1 p.62
+- Avissar’s Bane — WSC1 p.63
+- Avissar’s Flaming Weapon — WSC1 p.64
+- Awaken Intelligence — WSC1 p.65
+- Azure Flame — Paramander — WSC1 p.65
+- Backblast —— Phaerimm — WSC1 p.67
+- Backlash — Drow — WSC1 p.67
+- Bafflement — Pluma — WSC1 p.67
+- Balance — WSC1 p.68
+- Ball Lightning — WSC1 p.68
+- Ballant’s Stonesplit — WSC1 p.69
+- Ballant’s Stonestrength — WSC1 p.69
+- Balliard’s Rejuvenating Touch — WSC1 p.70
+- Bands of Ice — WSC1 p.70
+- Bands of Sirellyn — WSC1 p.71
+- Banish Dazzle — WSC1 p.71
+- Banishment — WSC1 p.73
+- bards and song mages. — WSC1 p.111
+- Bargain — WSC1 p.73
+- Bargain (Enchantment/Charm) — OA p.84
+- Barrier Reaver — WSC1 p.74
+- Barrier — Old Empire — WSC1 p.73
+- Basilisk Glare — WSC1 p.74
+- Basket Trick — WSC1 p.75
+- Battering Ram — WSC1 p.76
+- Battlecurse — WSC1 p.76
+- Beguiling (Enchantment/Charm) — GA p.9
+- Belaborment — WSC2 p.499
+- Belsham’s Mace — WSC1 p.76
+- Beltyn’s Burning Blood — WSC1 p.76
+- Bendal’s Swoop — WSC1 p.77
+- Beneficence (Evocation) — OA p.57
+- Bestow Enchantment — WSC1 p.77
+- between colors continually and uncontrollably. It — WSC1 p.140
+- Bewilder — WSC1 p.79
+- Bigby’s Battering Gauntlet — WSC1 p.79
+- Bigby’s Battering Gauntlet (Evocation) — GA p.52
+- Bigby’s Besieging Bolt — WSC1 p.80
+- Bigby’s Besieging Bolt (Evocation) — GA p.53
+- Bigby’s Bookworm Bane — WSC1 p.80
+- Bigby’s Bookworm Bane (Evocation) — GA p.51
+- Bigby’s Clenched Fist — WSC1 p.80
+- Bigby’s Construction Crew — WSC1 p.81
+- Bigby’s Construction Crew (Evocation) — GA p.52
+- Bigby’s Crushing Hand — WSC1 p.81
+- Bigby’s Dextrous Digits — WSC1 p.81
+- Bigby’s Dextrous Digits (Evocation) — GA p.51
+- Bigby’s Fantastic Fencers — WSC1 p.82
+- Bigby’s Fantastic Fencers (Evocation) — GA p.52
+- Bigby’s Feeling Fingers — WSC1 p.82
+- Bigby’s Force Sculpture — WSC1 p.82
+- Bigby’s Force Sculpture (Evocation) — GA p.52
+- Bigby’s Forceful Hand — WSC1 p.83
+- Bigby’s Grasping Hand — WSC1 p.83
+- Bigby’s Interposing Hand — WSC1 p.83
+- Bigby’s Most Excellent Force Sculpture (Evocation) — GA p.53
+- Bigby’s Pugnacious Pugilist — WSC1 p.84
+- Bigby’s Pugnacious Pugilist (Evocation) — GA p.52
+- Bigby’s Silencing Hand — WSC1 p.84
+- Bigby’s Silencing Hand (Evocation-Enchantment) — GA p.52
+- Bigby’s Strangling Grip — WSC1 p.84
+- Bigby’s Strangling Grip (Evocation) — GA p.53
+- Bigby’s Superior Force Sculpture — WSC1 p.85
+- Bigby’s Superior Force Sculpture (Evocation) — GA p.53
+- Bind — WSC1 p.85
+- Bind (Alteration/Enchantment) — OA p.78
+- Bind Undead — WSC1 p.85
+- Binding — WSC1 p.86
+- Bird Charm I — Pluma — WSC1 p.87
+- Bird Charm II — Pluma — WSC1 p.87
+- Black Blade of Disaster — Drow — WSC1 p.88
+- Blacklight — WSC1 p.88
+- Blackmantle — WSC1 p.89
+- Blacksphere — WSC1 p.89
+- Blacksteel — WSC1 p.90
+- Blackthorns — WSC1 p.91
+- Blade in the Soul — WSC1 p.91
+- Blade of Doom — WSC1 p.92
+- Bladeleap — WSC1 p.93
+- Bladethirst — WSC1 p.93
+- Blandness — WSC1 p.93
+- Blast Jewel — Dragon — WSC1 p.93
+- Blastbones — WSC1 p.94
+- Blastcloak — Phaerimm — WSC1 p.95
+- Blending — WSC1 p.95
+- Bless (Conjuration/Summoning) Reversible — OA p.57
+- Blindness — WSC1 p.96
+- Blink — WSC1 p.96
+- Block Advancement — WSC1 p.97
+- Blood Drain — WSC1 p.97
+- Blood Lightning — WSC1 p.98
+- Bloodbridge — WSC1 p.99
+- Bloodglass — WSC1 p.99
+- Bloodline Corruption — WSC1 p.100
+- Bloodstars — WSC1 p.100
+- Bloodstone’s Frightful Joining — WSC1 p.100
+- Bloodstone’s Spectral Steed — WSC1 p.101
+- Bloom — WSC1 p.101
+- Blossom — Pluma — WSC1 p.102
+- blown from the caster’s hand. — WSC1 p.286
+- Blunt Weapons — WSC3 p.704; WSC3 p.706
+- Blur — WSC1 p.102
+- Body Outside Body — WSC1 p.102
+- Body Outside Body (Conjuration) — OA p.92
+- Bombard — Old Empire — WSC1 p.103
+- Bone Blade — WSC1 p.103
+- Bone Form — WSC1 p.105
+- Bone Javelin — WSC1 p.106
+- Bone Knit — WSC1 p.106
+- Boneiron — WSC1 p.106
+- Bones of the Earth — WSC1 p.107
+- Bowgentle’s Fleeting Journey — WSC1 p.107
+- Brain Spider — WSC1 p.108
+- Brainblaze — WSC1 p.108
+- Brainkill — WSC1 p.109
+- Brannart’s Acidic Grip — WSC1 p.109
+- Breach Defenses — WSC1 p.110
+- Breath of Bewilderment — WSC1 p.110
+- Breathblock — Dragon — WSC1 p.110
+- Breathe — Old Empire — WSC1 p.110
+- Bug — WSC1 p.112
+- Bugman’s Mug — WSC1 p.112
+- Burn Path — WSC1 p.113
+- Burning Hands — WSC1 p.113
+- Burning Sands — WSC1 p.113
+- Caddelyn’s Catastrophe — WSC1 p.116
+- Caim (Enchantment/Charm) — OA p.57
+- Calder’s Starry Sky — WSC1 p.116
+- Caligarde’s Claw — WSC1 p.117
+- Call — WSC1 p.117
+- Call (Conjuration/Summoning) — OA p.94
+- Call of Despair — Elf — WSC1 p.118
+- Call Society — WSC1 p.118
+- Call Spirit — WSC1 p.119
+- Call Undead — WSC1 p.119
+- Call —- Old Empire — WSC1 p.118
+- Callistram’s Gondola — WSC1 p.120
+- Calm — WSC1 p.120
+- Calm Wind — WSC1 p.121
+- Calm — Dragon — WSC1 p.120
+- Camouflage — EIf — WSC1 p.121
+- Capacitor — WSC1 p.123
+- Castigate (Abjuration) — OA p.62
+- Catapult — WSC1 p.124
+- Cathala’s Compulsion — WSC1 p.125
+- Cat’s Grace — WSC1 p.124
+- Cause Blindness or Deafness — WSC1 p.125
+- Cause Critical Wounds — WSC1 p.126
+- Cause Disease — WSC1 p.126
+- Cause Serious Wounds — WSC1 p.127
+- Celestial Army — Elf — WSC1 p.127
+- Cervate’s Summoning — WSC1 p.127
+- Chain Contingency — WSC1 p.128
+- Chain Lightning — WSC1 p.128
+- Chameleon — WSC1 p.129
+- Chameleon (Iilusion/Phantasm) — OA p.75
+- Change Form — WSC1 p.130
+- Change Self — WSC1 p.131
+- Chant (Conjuration/Summoning) — OA p.59
+- Chant of the Red Wizards — WSC1 p.131
+- Chaos — WSC1 p.131
+- Chaos Shield* — WSC1 p.132
+- Charge — WSC1 p.132
+- Charm Animals — WSC1 p.133
+- Charm Man II — WSC1 p.134
+- Charm Man III — WSC1 p.134
+- Charm Mant — WSC1 p.133
+- Charm Monster — WSC1 p.135
+- Charm Undead — WSC1 p.137
+- Charm) — GA p.65
+- Chill Fire — WSC1 p.138
+- Choke — WSC1 p.139
+- Cillusion/Phantasm) — WSC1 p.250
+- Circle of Blindness — WSC1 p.143
+- Circle of Flame — WSC1 p.144
+- Clairaudience — WSC1 p.144
+- Clairvoyance — WSC1 p.144
+- Claws of the Umber Hulk — WSC1 p.146
+- Cling — Drow — WSC1 p.147
+- Cloak From Undead — WSC1 p.148
+- Cloak of Adeamozs — WSC1 p.148
+- Cloak of Insanity —-— Drow — WSC1 p.148
+- Cloak of Warding — WSC1 p.149
+- Cloak Undead — WSC1 p.149
+- Clone — WSC1 p.149
+- Clone Animal — WSC1 p.150
+- Close Path — WSC1 p.150
+- Cloud Ladder (Alteration) — OA p.75
+- Cloud Trapeze — WSC1 p.151
+- Cloud Trapeze (Alteration) — OA p.94
+- Cloudburst — WSC1 p.152
+- Cloudburst (Alteration) — OA p.82
+- Cloudkill — WSC1 p.152
+- Cold Curtain — Dragon — WSC1 p.152
+- Collapse Portal — WSC1 p.153
+- Color — WSC1 p.154
+- Color Blindness — WSC1 p.154
+- Combine — WSC1 p.155
+- Combust —Red Wizard — WSC1 p.155
+- Comfort — WSC1 p.156
+- Command Dragon — WSC1 p.156
+- Command Earth (Alteration) — GA p.19
+- Command Element — WSC1 p.156
+- Command Elementals — Old Empire — WSC1 p.157
+- Command Undead — WSC1 p.157
+- Commune With Greater Spirit — WSC1 p.158
+- Commune With Greater Spirit (Divination) — OA p.67; OA p.92
+- Commune with Lesser Spirit — WSC1 p.158
+- Commune with Lesser Spirit (Divination) — OA p.59; OA p.82
+- Compass — WSC1 p.160
+- Compel (Abjuration) — OA p.71
+- Components: V, S, M — WSC2 p.355
+- Compose Mind — WSC1 p.160
+- Comprehend Languages (Alteration) Reversible — OA p.75
+- Conceal Temporal Anomaly — WSC1 p.161
+- Conduit — Elf — WSC1 p.162
+- Cone of Cold — WSC1 p.162
+- Cone of Cold (Evocation) — OA p.88
+- Conflagration — WSC1 p.163
+- Confusion — WSC1 p.164
+- Confusion (Enchantment/Charm) — OA p.85
+- Conjure Animals — WSC1 p.164
+- Conjure Cabinet — Bard — WSC1 p.165
+- Conjure Dream Object — WSC1 p.166
+- Conjure Elemental — WSC1 p.166
+- Conjure Elemental (Conjuration/Summoning) — OA p.88
+- Conjure Nightmare — WSC1 p.168
+- Conquer Self — WSC1 p.170
+- Construct Undead — Ghul — WSC1 p.171
+- Construction — Elf — WSC1 p.172
+- Contact Archetype — Dragon — WSC1 p.173
+- Contact Other Plane — WSC1 p.173
+- Contagion — WSC1 p.174
+- Contingency — WSC1 p.175
+- Continual Light — WSC1 p.175
+- Control Lycanthrope — WSC1 p.177
+- Control Undead — WSC1 p.178
+- Control Undead — Witch — WSC1 p.178
+- Control Weather — WSC1 p.179
+- Control Weather (Alteration) — OA p.90
+- Cook — WSC1 p.181
+- copper wire. — WSC2 p.299
+- Copy — WSC1 p.182
+- Corpse Host — WSC1 p.183
+- Corpse Link — WSC1 p.185
+- Corpselight — WSC1 p.187
+- Corruption — WSC1 p.187
+- Counterspell Immunity — WSC1 p.187
+- Create Atmosphere — WSC1 p.188
+- Create Chosen One — Red Wizard — WSC1 p.188
+- Create Darkenbeast — WSC1 p.189
+- Create Darkness — Drow — WSC1 p.189
+- Create Death Tyrant — Beholder — WSC1 p.189
+- Create Major Helm — WSC1 p.190
+- Create Minor Helm — WSC1 p.191
+- Create Shade — MCA4 p.68; WSC1 p.192
+- Create Slipgate — WSC1 p.193
+- Create Spectral Wizard — WSC1 p.194
+- Create Spring (Alteration) Reversible — OA p.60
+- Create Talisman of Pluma — WSC1 p.196
+- Create Watchghost — WSC1 p.197
+- Create Water — WSC1 p.198
+- Creeping Darkness — WSC1 p.198
+- Creeping Darkness (Evocation) — OA p.88
+- Crimson Scourge — WSC1 p.198
+- Crushing Sphere — Phaerimm — WSC1 p.199
+- Crystalbrittle — WSC1 p.200
+- Crystalbrittle (Alteration) — OA p.96
+- Cubehopper — WSC1 p.200
+- Cure Blindness (Abjuration) Reversible — OA p.62
+- Cure Critical Wounds (Necromantic) Reversible — OA p.68
+- Cure Light Wounds (Necromantic) Reversible — OA p.57
+- Cure Serious Wounds (Necromantic) Reversible — OA p.64
+- Curse of Lycanthropy — WSC1 p.201
+- Curse Tablet — WSC1 p.202
+- Cursed Image — Hishna — WSC1 p.202
+- Cx — WSC2 p.337
+- Cyclone Chariot — WSC1 p.203
+- Daltim’s Fiery Protector — WSC1 p.205
+- Daltim’s Flaming Fist — WSC1 p.205
+- Damage Mirror — Old Empire — WSC1 p.206
+- Dancing Blade — WSC1 p.207
+- Dancing Blade (Evocation) — OA p.85
+- Dancing Fire — Phaerimm — WSC1 p.207
+- Dancing Lights — WSC1 p.207
+- Dancing Shadows — WSC1 p.208
+- Dancing Weapon — Alhoon — WSC1 p.208
+- Dark Mirror — WSC1 p.209
+- Dark Wings — Drow — WSC1 p.209
+- Darkbolt — Alhoon — WSC1 p.209
+- Darsson’s Cooling Breeze — WSC1 p.211
+- Darsson’s Eye in the Sky — WSC1 p.211
+- Darsson’s Fiery Cube — WSC1 p.211
+- Darsson’s Music Box — WSC1 p.212
+- Darsson’s Potion — WSC1 p.212
+- Dauntra’s Cloak — WSC1 p.213
+- Dazzle — Red Wizard — WSC1 p.213
+- Dead Man’s Eyes — WSC1 p.213
+- Deafness — WSC1 p.214
+- Death Armor — WSC1 p.214
+- Death Bump — Ghul — WSC1 p.215
+- Death Fog — WSC1 p.215
+- Death Link — WSC1 p.216
+- Death Recall — WSC1 p.216
+- Death Sight — WSC1 p.216
+- Death Spell — WSC1 p.218
+- Death Spider — Drow — WSC1 p.219
+- Death Talisman — WSC1 p.219
+- Death Ward — WSC1 p.220
+- Deathbolt —- Old Empire — WSC1 p.221
+- Deathguard — Old Empire — WSC1 p.221
+- Deathmaster’s Vial — WSC1 p.221
+- Deathshroud — WSC1 p.222
+- Death’s Door — WSC1 p.220
+- Death’s Door (Necromantic) — OA p.62
+- Decastave — WSC1 p.222
+- Deep Delve — WSC1 p.223
+- deep, unbreakable slumber (unlike the common — WSC3 p.829
+- Deepen Shadows — Ninja — WSC1 p.224
+- Deeppockets — WSC1 p.224
+- Deflection (Evocation) Reversible — OA p.57
+- Deflection — Alhoon — WSC1 p.225
+- Defoliate — WSC1 p.226
+- DeGras’s Pilfering Fingers — WSC1 p.226
+- Delay Death — WSC1 p.226
+- Delayed Blast Fireball — WSC1 p.227
+- Delayed Light —- Alhoon — WSC1 p.227
+- Delayed Magic Missile — WSC1 p.227
+- Delude — WSC1 p.228
+- Demand — WSC1 p.228
+- Demishadow Magic — WSC1 p.228
+- Demishadow Monsters — WSC1 p.229
+- Deny Cold/Deny Fire — WSC1 p.229
+- Deplete Cinnabry! — WSC1 p.229
+- Descent into Madness — WSC1 p.230
+- Desert Fist — WSC1 p.232
+- Despair — WSC1 p.233
+- Destroy Undead — WSC1 p.234
+- Detect Charm (Divination) Reversible — OA p.60
+- Detect Curse (Divination) — OA p.62
+- Detect Disease — WSC1 p.234
+- Detect Disease (Divination) — OA p.58
+- Detect Evil (Divination) Reversible — OA p.58; OA p.78
+- Detect Harmony (Divination) — OA p.58
+- Detect Invisibility — WSC1 p.235
+- Detect Invisibility (Divination) — OA p.78
+- Detect Lie (Divination) Reversible — OA p.65
+- Detect Life — WSC1 p.235
+- Detect Life (Divination) — OA p.60
+- Detect Life — Alhoon — WSC1 p.236
+- Detect Lycanthrope — WSC1 p.237
+- Detect Lycanthrope — Gypsy — WSC1 p.237
+- Detect Magic — WSC1 p.237
+- Detect Magic (Divination) — OA p.58; OA p.75
+- Detect Metals and Minerals — WSC1 p.237
+- Detect Phase — WSC1 p.238
+- Detect Poison (Divination) — OA p.58
+- Detect Poison — Red Wizards — WSC1 p.238
+- Detect Psionics — WSC1 p.238
+- Detect Scrying — WSC1 p.239
+- Detect Secret Passages and Portals — WSC1 p.239
+- Detect Shapechanger — WSC1 p.239
+- Detect Shapechanger (Divination) — OA p.65; OA p.82
+- Detect Temporal Anomaly — WSC1 p.240
+- Detect the Living —— Ninja — WSC1 p.240
+- Detect Thought — Phaerimm — WSC1 p.241
+- Detect Undead — WSC1 p.241
+- Detho’s Delirium — WSC1 p.243
+- Devastate — Old Empire — WSC1 p.243
+- Dex 14 — DS-TYR p.69
+- Diary — WSC1 p.243
+- Dictation — WSC1 p.244
+- Dig — WSC1 p.244
+- Dilation I — WSC1 p.245
+- Dilation II — WSC1 p.245
+- Dimension Door — WSC1 p.245
+- Dimension Door (Alteration) — OA p.85
+- Dimensional Blade — WSC1 p.245
+- Dire Charm — WSC1 p.246
+- Disable Helm — WSC1 p.247
+- disappear when the spell duration runs out. — WSC1 p.61
+- Disarm — WSC1 p.247
+- Disc of Concordant Opposition (Evocation) — GA p.6
+- Discern — WSC1 p.248
+- Discord — Elf — WSC1 p.248
+- Disfigure —- Red Wizards — WSC1 p.248
+- Disguise — WSC1 p.249
+- Disguise (Illusion/Phantasm) — OA p.82
+- Disguise Bloodline — WSC1 p.250
+- Disguise Undead — WSC1 p.251
+- Disguise —— Hishna — WSC1 p.249
+- Disintegrate — WSC1 p.251
+- Disintegrate (Alteration) — OA p.90
+- Disintegrate Flesh — Witch — WSC1 p.251
+- Dismissal — WSC1 p.253
+- Dispel Enchantment — WSC1 p.253
+- Dispel Evil (Abjuration) Reversible — OA p.68
+- Dispel Exhaustion — WSC1 p.254
+- Dispel Fog — WSC1 p.254
+- Dispel Iliusion (Abjuration) — OA p.85
+- Dispel Illusion — WSC1 p.254
+- Dispel Magic — WSC1 p.255
+- Dispel Magic (Abjuration) — OA p.62; OA p.82
+- Dispel Silence — WSC1 p.256
+- Displace Self — WSC1 p.256
+- Disrupt Dominion — WSC1 p.256
+- Disrupt Undead — WSC1 p.257
+- Disruption — WSC1 p.257
+- Dissipate Vapor — WSC1 p.257
+- Distance Distortion — WSC1 p.258
+- Distant Diary — WSC1 p.258
+- Distort — WSC1 p.258
+- Distort Life I — WSC1 p.259
+- Distort Life Il — WSC1 p.259
+- Distort Life Ill — WSC1 p.260
+- Distraction — WSC1 p.262
+- Divination (Divination) — OA p.62
+- Divination Enhancement — WSC1 p.262
+- Divine Wind (Conjuration/Summoning) — OA p.71
+- Divining Rod — WSC1 p.262
+- Divining Rod (Divination) — OA p.58
+- dl — WSC3 p.764
+- Dolent’s Helm — WSC1 p.263
+- Dolor — WSC1 p.263
+- Domination — WSC1 p.264
+- Doom Legion — WSC1 p.264
+- Door of Death — Dragon — WSC1 p.265
+- Double Dweomer — WSC1 p.265
+- Double Steel — WSC1 p.266
+- Double Undead — WSC1 p.266
+- Dragon Breath — WSC1 p.267
+- Dragon Fall — Dragon Knight — WSC1 p.268
+- Dragon Message — Dragon Knight — WSC1 p.268
+- Dragon Scales — WSC1 p.268
+- Dragon Tongues — Dragon Knight — WSC1 p.270
+- Dragonrage — Elf — WSC1 p.270
+- Dragonshape — WSC1 p.270
+- Draincone — Phaerimm — WSC1 p.271
+- Draindoom — Phaerimm — WSC1 p.271
+- Drawmij’s Adventurer’s Luck — WSC1 p.272
+- Drawmij’s Adventurer’s Luck (Alteration) — GA p.54
+- Drawmij’s Beast of Burden — WSC1 p.272
+- Drawmij’s Beast of Burden (Alteration) — GA p.54
+- Drawmij’s Beneficent Polymorph — WSC1 p.273
+- Drawmij’s Beneficent Polymorph (Alteration) — GA p.56
+- Drawmij’s Breath of Life — WSC1 p.273
+- Drawmij’s Breath of Life (Alteration) — GA p.54
+- Drawmij’s Flying Feat — WSC1 p.274
+- Drawmij’s Flying Feat (Alteration/Enchantment) — GA p.56
+- Drawmij’s Handy Timepiece — WSC1 p.274
+- Drawmij’s Handy Timepiece (Conjuration/Summoning) — GA p.55
+- Drawmij’s Instant Exit — WSC1 p.274
+- Drawmij’s Instant Exit (Alteration-Conjuration) — GA p.55
+- Drawmij’s Instant Summons — WSC1 p.274
+- Drawmij’s Iron Sack — WSC1 p.275
+- Drawmij’s Iron Sack (Alteration) — GA p.55
+- Drawmij’s Light Step — WSC1 p.275
+- Drawmij’s Light Step (Alteration) — GA p.54
+- Drawmij’s Marvelous Shield — WSC1 p.276
+- Drawmij’s Marvelous Shield (Evocation) — GA p.54
+- Drawmij’s Merciful Metamorphosis — WSC1 p.276
+- Drawmij’s Merciful Metamorphosis (Alteration) — GA p.56
+- Drawmij’s Scent Mask — WSC1 p.277
+- Drawmij’s Scent Mask (Illusion/Phantasm) — GA p.54
+- Drawmij’s Swift Mount — WSC1 p.277
+- Drawmij’s Swift Mount (Alteration) — GA p.54
+- Drawmij’s Tool Box — WSC1 p.277
+- Drawmij’s Tool Box (Conjuration/Summoning) — GA p.55
+- Dread Whisper — WSC1 p.278
+- Dream Globe — WSC1 p.278
+- Dream Sight (Alteration) — OA p.60
+- Dream Vision (Invocation) Reversible — OA p.63
+- Dream Vision (invocation) Reversible — OA p.85
+- Drenal’s Amok Needles — WSC1 p.280
+- Drenal’s Annoying Poke — WSC1 p.280
+- Drenal’s Distraction — WSC1 p.280
+- Drenal’s Dry Ink — WSC1 p.281
+- Drenal’s Eyesore — WSC1 p.281
+- Drenal’s Sound Barrier — WSC1 p.281
+- Drenal’s Stone Flame — WSC1 p.281
+- Drought — Hishna — WSC1 p.282
+- Drowsy Insects — WSC1 p.282
+- Drowsy Insects (Conjuration/Summoning) — OA p.75
+- Due North — WSC1 p.282
+- Duhlark’s Long Reach — WSC1 p.284
+- Dune — Old Empire — WSC1 p.284
+- Duo-Dimension — WSC1 p.285
+- Duo-Dimension (Alteration) — OA p.92
+- Duplicate — WSC1 p.285
+- Duration: 3 turns/level — WSC1 p.104
+- Duration: | turn/level — WSC1 p.111
+- Dust Curtain — WSC1 p.285
+- Dwarf — WSC3 p.741
+- Dweomer Vortex — Phaerimm — WSC1 p.287
+- Dweomerdeny — WSC1 p.287
+- ea — WSC3 p.817
+- Eagle Form — Pluma — WSC2 p.297
+- Eagle Vision — WSC2 p.297
+- Ebony Tendrils (Conjuration/Summoning) — GA p.16
+- Echoes — WSC2 p.297
+- Edged Weapons — WSC3 p.704; WSC3 p.706
+- Electric Bow — WSC2 p.298
+- Electrical Wards — WSC2 p.298
+- Elemental Burst (Conjuration) — OA p.75
+- Elemental Control — WSC2 p.300
+- Elemental Form — WSC2 p.300
+- Elemental Guide — WSC2 p.301
+- Elemental Transmogrification — WSC2 p.301
+- Elemental Turning — WSC2 p.302
+- Elemental Turning (Abjuration) — OA p.85
+- Elevate II — Pluma — WSC2 p.302
+- elie — WSC2 p.431
+- Elminster’s Effulgent Epuration — WSC2 p.303
+- Elminster’s Evasion — WSC2 p.304
+- Elminster’s Multiple Mouths — WSC2 p.304
+- Embalm — WSC2 p.306
+- Emotion — WSC2 p.306
+- Emotion (Enchantment/Charm) — OA p.85
+- Empathic Control — WSC2 p.307
+- Empathic Link — WSC2 p.307
+- Empathic Wound Transfer — WSC2 p.308
+- Enchant an Item — WSC2 p.309
+- Enchant an Item (Conjuration/Summoning) — OA p.90
+- Enchanted Blade — WSC2 p.311
+- Enchanted Blade (Evocation) — OA p.78
+- Enchanted Mirrors — Paramander — WSC2 p.312
+- Enchanted Weapon — WSC2 p.313
+- Enchantment/Charm) — WSC2 p.301
+- Encrypt — WSC2 p.313
+- Endless Slumber — WSC2 p.314
+- Endurance (Alteration) Reversible — OA p.65
+- Energy Drain — WSC2 p.314
+- Energy Transformation — WSC2 p.315
+- Enervation — WSC2 p.315
+- Enfeeble — Old Empire — WSC2 p.315
+- Enhance — WSC2 p.316
+- Enhance Blood Ability — WSC2 p.316
+- Enhance Plant — WSC2 p.317
+- Enhanced Empathy — WSC2 p.318
+- Enhanced Olfaction — WSC2 p.318
+- Enmeshment (Conjuration/Summoning) — GA p.14
+- Ensnarement — WSC2 p.321
+- Enter Dream — WSC2 p.322
+- Enthrall (Enchantment/Charm) — OA p.60
+- Entomb — WSC2 p.322
+- eo — WSC3 p.819
+- Erdlu Egg — WSC2 p.323
+- Erdlu Hide — WSC2 p.324
+- Erik’s Quills — WSC2 p.324
+- ESP — WSC2 p.324
+- ESP (Divination) — OA p.78
+- ESP — Witch’s — WSC2 p.325
+- Estate Transference — WSC2 p.325
+- Ethereal Banishment—Old Empire — WSC2 p.325
+- Etherealness — WSC2 p.326
+- Evaporate Fluid — Witch — WSC2 p.326
+- Evard’s Black Tentacles — WSC2 p.327
+- Everlasting Fire — WSC2 p.328
+- Everpresent Record — WSC2 p.328
+- Everwatching Skull — WSC2 p.329
+- Evocation) — WSC2 p.521
+- Exaction (Evocation/Alteration) — OA p.71
+- Exalted Eye — WSC2 p.331
+- Exchange Wounds — WSC2 p.331
+- Exorcise (Abjuration) — OA p.65
+- Explosive Runes — WSC2 p.332
+- extends 60 feet farther. All creatures within the — WSC1 p.210
+- Extension I — WSC2 p.332
+- Extension III — WSC2 p.332
+- Extension Il — WSC2 p.332
+- ey — WSC3 p.762
+- Eye of Mystra — WSC2 p.333
+- Eye of Power — WSC2 p.334
+- Eye-Shield — Dragon Knight — WSC2 p.334
+- Eyebite — WSC2 p.335
+- Eyefire — WSC2 p.335
+- Eyes of the Undead — WSC2 p.336
+- Fabricate (Enchantment/Alteration) — OA p.82
+- Facet — WSC2 p.338
+- Faerie Sword — Elf — WSC2 p.338
+- Falling Wall — WSC2 p.339
+- Fallion’s Fabulous Fireball — WSC2 p.339
+- False Face — WSC2 p.339
+- False Vision — WSC2 p.340
+- Far Reaching I — WSC2 p.344
+- Far Reaching III — WSC2 p.344
+- Far Reaching Il — WSC2 p.344
+- Farscry — WSC2 p.344
+- Farspeaker — WSC2 p.345
+- Fascinate — WSC2 p.345
+- Fate (Divination) — OA p.65
+- Fatigue — Elf — WSC2 p.346
+- Fear — WSC2 p.346
+- Fear Aura — WSC2 p.346
+- Fear Ward — WSC2 p.346
+- Fearfire — WSC2 p.347
+- Feeblemind — WSC2 p.348
+- Feign Death — WSC2 p.349
+- Feign Death (Necromantic) — OA p.82
+- Feign Destruction — WSC2 p.349
+- Fellblade — WSC2 p.350
+- Fiendform — WSC2 p.351
+- Fiery Eyes (Alteration) — OA p.75
+- Filter — WSC2 p.352
+- Find Familiar — Dragon — WSC2 p.353
+- Find the Path (Divination) Reversibie — OA p.68
+- Find Traps — Red Wizard — WSC2 p.356
+- Find Treasure — WSC2 p.357
+- Find Water — WSC2 p.357
+- Finding the Center — WSC2 p.358
+- Finding the Center (Aiteration/invocation) — OA p.94
+- Finger of Death — WSC2 p.358
+- Fire Arrows — WSC2 p.358
+- Fire Aura — WSC2 p.359
+- Fire Breath — WSC2 p.359
+- Fire Breath (Evocation) — OA p.88
+- Fire Charm — WSC2 p.360
+- Fire Enchantment — WSC2 p.360
+- Fire Enchantment (Enchantment/Charm) — OA p.85
+- Fire Eyes — WSC2 p.360
+- Fire Gate — Red Wizard — WSC2 p.361
+- Fire Lance — Red Wizard — WSC2 p.361
+- Fire Phantom — WSC2 p.361
+- Fire Quill — WSC2 p.362
+- Fire Rain — WSC2 p.362
+- Fire Rain (Evocation) — OA p.83
+- Fire Shield — WSC2 p.363
+- Fire Shuriken — WSC2 p.363
+- Fire Shuriken (Evocation) — OA p.79
+- Fire Track — WSC2 p.365
+- Fire Trap — WSC2 p.365
+- Fire Wake — WSC2 p.366
+- Fire Wings (Alteration) — OA p.83
+- Fire — Hishna — WSC2 p.358
+- Fireball — WSC2 p.367
+- Fireflow* — WSC2 p.369
+- Fireproof — WSC2 p.369
+- Firestaff — WSC2 p.369
+- Firetrail — Dragon — WSC2 p.370
+- Firewater — WSC2 p.370
+- Fisher’s Luck — Pluma — WSC2 p.371
+- Fist of the Adder — WSC2 p.371
+- Fistandantilus’s Firequench — WSC2 p.372
+- Flame Arrow — WSC2 p.372
+- Flame Chase — WSC2 p.373
+- Flame Dagger — Red Wizard — WSC2 p.373
+- Flame of Justice — WSC2 p.374
+- Flame Ray — WSC2 p.374
+- Flame Walk (Alteration) — OA p.63
+- Flameproof — WSC2 p.375
+- Flamsterd’s Flamestrike — WSC2 p.376
+- Flash — WSC2 p.377
+- Flashpuff — Geisya — WSC2 p.379
+- Flensing — Red Wizard — WSC2 p.379
+- Flesh Mirage — WSC2 p.380
+- Fleshshiver — WSC2 p.381
+- Float — WSC2 p.381
+- Fly — WSC2 p.382
+- Flying Fist — WSC2 p.383
+- Flying Jambiya — WSC2 p.384
+- Fog Cloud — WSC2 p.385
+- Fog Cloud (Alteration) — OA p.79
+- Fools’ Gold — WSC2 p.386
+- Fool’s Speech* — WSC2 p.386
+- Foothold — Old Empire — WSC2 p.387
+- Footsore (Enchantment/Charm) — GA p.11
+- Force Sculpture — WSC1 p.84
+- Force Shapechange — WSC2 p.387
+- Force Shapechange (Abjuration) — OA p.69
+- Forcecage — WSC2 p.387
+- Forcelash — Phaerimm — WSC2 p.388
+- Forcewave — WSC2 p.388
+- Forest’s Fiery Constrictor — WSC2 p.389
+- Forget — WSC2 p.389
+- FOURTH LEVEL SPELLS — OA p.64
+- Frost Fingers — WSC2 p.390
+- Frost Shroud — WSC2 p.390
+- Frostfire — WSC2 p.391
+- Fumble — WSC2 p.391
+- Galathar’s Gnostic Chain — WSC2 p.393
+- Galkyn’s Bolt — WSC2 p.393
+- Gamalon’s Fiery Backlash — WSC2 p.394
+- Gambler’s Luck (Invocation; Enchantment/Charm) — OA p.90
+- Gaseous Form — WSC2 p.394
+- gaseous form at air speed. While gaseous, the — WSC2 p.394
+- Gate — WSC2 p.395
+- Gate (Conjuration/Summoning) — OA p.71; OA p.96
+- Gateway — WSC2 p.396
+- Gauntlet of Teeth — WSC2 p.397
+- Geas — WSC2 p.398
+- Geas (Enchantment/Charm) — OA p.90
+- Geirdorn’s Grappling Grasp — WSC2 p.398
+- Gemidan’s Icicle — WSC2 p.399
+- Gemidan’s Paralytic Missile — WSC2 p.399
+- Gemjump — WSC2 p.400
+- Genie Contract — WSC2 p.400
+- Ghast Creation — WSC2 p.400
+- Ghastly Hands — WSC2 p.401
+- Ghelkyn’s Wounding — WSC2 p.401
+- Ghost Armor — WSC2 p.401
+- Ghost Blade — WSC2 p.402
+- Ghost Light (Conjuration) — OA p.75
+- Ghost Pipes — WSC2 p.402
+- Ghostgrail — WSC2 p.403
+- Ghostharp — WSC2 p.405
+- Ghoul Gauntlet — WSC2 p.405
+- Ghoul Lattice — WSC2 p.405
+- Ghoul Touch — WSC2 p.406
+- Giant Fur — WSC2 p.406
+- Giant Size (Alteration) Reversibie — OA p.95
+- Giassee (Alteration) — OA p.91
+- Gift of Life — Elf — WSC2 p.407
+- Glassee — WSC2 p.408
+- Glassteel — WSC2 p.408
+- Glitterdust — WSC2 p.408
+- Globe of Invulnerability — WSC2 p.409
+- Gloom — WSC2 p.409
+- Glorious Transmutation — WSC2 p.409
+- gods later took such power away from mortals. — WSC1 p.192
+- Graft — WSC2 p.410
+- Graft Flesh — WSC2 p.411
+- Graft Item — WSC2 p.412
+- Graft Limb — WSC2 p.412
+- Grease Slick — WSC2 p.413
+- Great Shout — WSC2 p.413
+- Greater Detect Undead — WSC2 p.414
+- Greater Distraction — Ninja — WSC2 p.414
+- Greater Malison — WSC2 p.414
+- Greater Sign of Sealing — WSC2 p.415
+- Greater Spelldream — WSC2 p.415
+- Grimwald’s Graymantle — WSC2 p.416
+- Ground Fog — WSC2 p.417
+- Guardian Mantle — WSC2 p.417
+- Guardian — Pluma — WSC2 p.417
+- Guards and Wards — WSC2 p.418
+- Guise of the Yak-Man 4 — WSC2 p.418
+- Gullship — Elf — WSC2 p.419
+- Gunther’s Kaleidoscopic Strike — WSC2 p.419
+- Hail of Stone (Conjuration/Summoning) — OA p.76
+- Hailcone — WSC2 p.421
+- Hair — WSC2 p.421
+- Halaster’s Grappling Hand — WSC2 p.422
+- Hallucinatory Terrain — WSC2 p.422
+- Hand of Darkness — Drow — WSC2 p.424
+- Hand — Dragon — WSC2 p.423
+- Haste — WSC2 p.425
+- Haste (Alteration) — OA p.83
+- Hatch the Stone from the Egg — WSC2 p.425
+- Heal (Necromantic) Reversible — OA p.69
+- Heal Self — Phaerimm — WSC2 p.426
+- Healing Touch — WSC2 p.427
+- Heart of Stone — WSC2 p.427
+- Heartcall — WSC2 p.428
+- Heartsense — Hishna — WSC2 p.428
+- Hedge Enchantment — WSC2 p.429
+- hee” — WSC2 p.352
+- Heroism — Elf — WSC2 p.429
+- Hide Heart — WSC2 p.430
+- Hiding Place — WSC2 p.430
+- Hlusionary Script (illusion/Phantasm) — OA p.83
+- Hoardguard — Dragon — WSC2 p.431
+- Hold Giant — WSC2 p.432
+- Hold Golem — WSC2 p.432
+- Hold Monster — WSC2 p.432
+- Hold Person — WSC2 p.433
+- Hold Person (Enchantment/Charm) — OA p.60; OA p.83
+- Hold Portal (Alteration) — OA p.76
+- Hold Undead — WSC2 p.434
+- Hold Vapor — WSC2 p.434
+- Holy (Unholy) Word (Conjuration/Summoning) — OA p.71
+- Holy Symbol! (Conjuration/Summoning) — OA p.60
+- Homunculus Shield — WSC2 p.435
+- Hornung’s Baneful Deflector* — WSC2 p.435
+- Hornung’s Random Dispatcher* — WSC2 p.437
+- Hornung’s Surge Selector* — WSC2 p.437
+- Hovering Skull — WSC2 p.438
+- However, Grahlista always enjoys a new — DMGR8 p.96
+- Howl of Pandemonium — WSC2 p.439
+- Howling Chain — WSC2 p.440
+- Howling Horrortt — WSC2 p.440
+- Hypnosis — Hishna — WSC2 p.441
+- Hypnotic Pattern (Illusion/Phantasm) — OA p.79
+- Hypnotism (Enchantment/Charm) — OA p.76
+- Ice Blight (Evocation/Summoning) Reversible — OA p.93
+- Ice Knife — WSC2 p.444
+- ice Knife (Evocation) — OA p.79
+- Ice Storm — WSC2 p.444
+- Icelance — WSC2 p.444
+- Identify Race — Neogi — WSC2 p.446
+- Identify Species — WSC2 p.446
+- Identify Tighmaevril — WSC2 p.446
+- ie — WSC2 p.318
+- ie” — WSC3 p.810
+- Illusionary Script — WSC2 p.447
+- Illusionary Wall — WSC2 p.447
+- Ilyykur’s Mantle — WSC2 p.448
+- Imbue Undead with Spell Ability — WSC2 p.448
+- Immunity to Poison and Disease — WSC2 p.449
+- Immunity to Spider Venom — Drow — WSC2 p.449
+- Immunity to Undeath — WSC2 p.450
+- Immunity to Weapons (Alteration) Reversible — OA p.69
+- Immurk’s Distraction — WSC2 p.450
+- Impersonation — WSC2 p.451
+- imprisonment (Abjuration) Reversible — OA p.96
+- Improved Armor — WSC2 p.451
+- Improved Blink — WSC2 p.452
+- Improved Featherfoot — Ninja — WSC2 p.453
+- Improved Invisibility — WSC2 p.454
+- Improved invisibility (Illusion/Phantasm) — OA p.85
+- Improved Magic Missile — WSC2 p.454
+- Improved Magic Mouth — Bard — WSC2 p.454
+- Improved Mind Mantle — Alhoon — WSC2 p.455
+- Improved Mirror Image — Ninja — WSC2 p.455
+- Improved Phantasmal Force — WSC2 p.455
+- Improved Phantasmal Force (illusion/Phantasm) — OA p.83
+- Improved Skull Watch — WSC2 p.456
+- Improved Spider Climb — Drow — WSC2 p.456
+- Improved Strength — WSC2 p.457
+- Improved Vampiric Touch — WSC2 p.457
+- inanimate Servant (Conjuration) — OA p.69
+- Incendiary Cloud — WSC2 p.459
+- Incendiary Cloud (Alteration/Evocation) — OA p.95
+- Incendiary Entrapment — WSC2 p.459
+- Infratorch — WSC2 p.460
+- Infravision — WSC2 p.460
+- Insatiable Thirst — WSC2 p.460
+- Insects and Arachnids — WSC3 p.598
+- Instant Audience — Bard — WSC2 p.461
+- Instant Regeneration — WSC2 p.462
+- instant Regeneration (Necromantic) — OA p.96
+- instruct (Enchantment/Charm) — OA p.69
+- Insulation — WSC2 p.462
+- Intensify Nature — WSC2 p.462
+- Intensify Summoning — WSC2 p.463
+- Internal Fire — WSC2 p.463
+- internal Fire (Evocation) — OA p.97
+- Interruptable Light — WSC2 p.463
+- Invisibility — WSC2 p.464
+- Invisibility (illusion/Phantasm) — OA p.80
+- Invisibility to Enemies (illusion/Phantasm) — OA p.70
+- invisibility to Spirits (illusion/Phantasm) — OA p.63
+- Invisibility, 10’ Radius — WSC2 p.464
+- Invisible Mail — WSC2 p.465
+- Invisible Stalker — WSC2 p.465
+- Invocation/Evocation) — WSC3 p.737
+- Invulnerability to Magical Weapons — WSC2 p.465
+- Invulnerability to Normal Weapons — WSC2 p.466
+- Iron Body — WSC2 p.466
+- Iron Kimono — WSC2 p.467
+- Iron Maiden — WSC2 p.467
+- Iron Mind — WSC2 p.468
+- Ironguard — WSC2 p.468
+- Ironwood — WSC2 p.468
+- Ironwood (Alteration) — OA p.88
+- Irritation — WSC2 p.469
+- is cast. — WSC3 p.725
+- is more than a magical item: it is a work of art, — WSC1 p.195
+- Isolde’s Answer — WSC2 p.470
+- ist-level spell. The cost doubles for each spell — WSC3 p.714
+- Item — WSC2 p.470
+- item large enough to be worn (such as a suit of — WSC1 p.206
+- Item Supercharger — WSC2 p.470
+- Itembane — WSC2 p.471
+- Jackal Ward — WSC2 p.473
+- Jaggar’s Strengthened Bastion — WSC2 p.473
+- Jaguar Form — Hishna — WSC2 p.473
+- Jalartan’s Miraculum — WSC2 p.474
+- Janga’s Jewel — WSC2 p.474
+- Javelin — Old Empire — WSC2 p.474
+- Jest — WSC2 p.475
+- Jester’s Jest — WSC2 p.475
+- Jhanifer’s Deliquescence — WSC2 p.475
+- Jonstal’s Double Wizardry — WSC2 p.476
+- Jonstal’s Improved Double Wizardry — WSC2 p.476
+- JOtto’s Irresistible Dance — WSC3 p.646
+- Juggernaut — WSC2 p.477
+- Juggle — WSC2 p.477
+- Kank Shell — WSC2 p.479
+- Khazid’s Procurement — WSC2 p.479
+- Khelben’s Blackstafft+ — WSC2 p.480
+- Khelben’s Dweomerdoom — WSC2 p.481
+- Khelben’s Suspended Silence — WSC2 p.481
+- Khelben’s Warding Whip — WSC2 p.483
+- Kiss of Night’s Guardiantt — WSC2 p.484
+- Knock (Alteration) — OA p.80
+- Know Alignment (Divination) Reversible — OA p.63
+- Know Bloodline Strength — WSC2 p.486
+- Know History (Divination) — OA p.58; OA p.76
+- Know Intent — Savant — WSC2 p.487
+- Know Motivation (Divination) Reversible — OA p.61
+- Know Path of Magic — WSC2 p.487
+- Know Value — WSC2 p.488
+- Know Weight — WSC2 p.488
+- Laeral’s Aqueous Column — WSC2 p.491
+- Laeral’s Crowning Touch}} — WSC2 p.492
+- Laeral’s Cutting Hand — WSC2 p.492
+- Laeral’s Dancing Dweomer — WSC2 p.493
+- Laeral’s Disrobement — WSC2 p.494
+- Laeral’s Gesture — WSC2 p.495
+- Laeral’s Invisible Blade — WSC2 p.495
+- Laeral’s Raging Griffon — WSC2 p.496
+- Lance of Disruption — WSC2 p.496
+- Lapis Bonds — WSC2 p.497
+- Lapse — WSC2 p.497
+- leather. Both items are consumed in the casting. — OA p.93
+- Legend Lore — WSC2 p.498
+- Leomund’s Hidden Lodge — WSC2 p.499
+- Leomund’s Secret Chest — WSC2 p.500
+- Leomund’s Secure Shelter — WSC2 p.501
+- Leomund’s Tiny Hut — WSC2 p.501
+- Leomund’s Trap — WSC2 p.502
+- Lessen Gravity — WSC2 p.502
+- Lesser Geas — WSC2 p.503
+- Lesser Sign of Sealing — WSC2 p.505
+- Lesser Spelldream — WSC2 p.505
+- Lethal Hatchling — Neogi — WSC2 p.505
+- Level — WSC1 p.142
+- Leviathan — Elf — WSC2 p.506
+- Levitate — WSC2 p.506
+- Levitate (Alteration) — OA p.63
+- Libram. — WSC2 p.389
+- Lich Armor — WSC2 p.506
+- Lich Touch — WSC2 p.507
+- Life Bolt — WSC2 p.507
+- Life Force Transfer — Necromancer — WSC2 p.510
+- Life Sounding — WSC2 p.511
+- Life Steal — Savant — WSC2 p.511
+- Life Tether — WSC2 p.511
+- Life Water — WSC2 p.512
+- Lifeblend — WSC2 p.512
+- Lifedrain — Phaerimm — WSC2 p.513
+- Lifesurge — Ghul — WSC2 p.514
+- Lightning Bolt — WSC2 p.516
+- Lightning Bug — WSC2 p.516
+- Lightning Curtain — WSC2 p.517
+- Lightning Lash — WSC2 p.517
+- Lightning Reflection — WSC2 p.518
+- Lightning Ring — WSC2 p.518
+- Lightning Rod — WSC2 p.519
+- Lightning Shield — WSC2 p.519
+- Lightning Storm — WSC2 p.520
+- Lightning Strike — WSC2 p.520
+- Lightningcloak — WSC2 p.520
+- like a normal blade. A chromatic blade is not — WSC1 p.140
+- Limited Wish (Conjuration/Summoning) — OA p.93
+- Liquid Earth — WSC2 p.521
+- Liquid Orb — WSC2 p.522
+- living characters. — WSC2 p.350
+- Locate Creature — WSC2 p.523
+- Locate Object (Divination) Reversible — OA p.80
+- Locate Portal — WSC2 p.524
+- Longevity (Alteration) — OA p.70
+- Lorloveim’s Creeping Shadow — WSC2 p.524
+- Love Charm — WSC2 p.526
+- Love — Witch — WSC2 p.526
+- Lower Resistance — WSC2 p.526
+- Lower Water (Alteration) Reversible — OA p.91
+- Lycanthropes — WSC3 p.592
+- Maelstrom — WSC2 p.527
+- Magazine.) — WSC1 p.106
+- Mage Tunneltt — WSC2 p.527
+- mages; otherwise rare. — WSC2 p.305
+- magic (the Maztica setting); common. — WSC1 p.182; WSC2 p.428
+- Magic Drain — WSC2 p.529
+- Magic Ear — WSC2 p.529
+- Magic Jar — WSC2 p.530
+- Magic Manager — WSC2 p.531
+- Magic Mirror — WSC2 p.532
+- Magic Missife (Evocation) — OA p.76
+- Magic Missile Reflection — WSC2 p.533
+- Magic Mouth — WSC2 p.533
+- Magic Staff — WSC2 p.534
+- Magical Spells — GA p.57
+- Magical Susceptibility — WSC2 p.535
+- Magical Vestment (Conjuration/Alteration) — OA p.63
+- Magnetism — WSC2 p.535
+- Magnetism (Alteration) Reversible — OA p.83
+- Mailed Might — WSC2 p.536
+- Maintain — WSC2 p.536
+- Major Cloak — WSC2 p.537
+- Major Creation — WSC2 p.537
+- Major Creation (Alteration) — OA p.88
+- Major Domination — WSC2 p.537
+- Major Paradox — WSC2 p.538
+- Malec-Keth’s Flame Fist — WSC2 p.539
+- Malraz’s Dramatic Death — WSC2 p.539
+- Manor’s Mind Vision — WSC2 p.540
+- Manor’s Mindsight — WSC2 p.541
+- Manshoon’s Xorn Talons — WSC2 p.541
+- March — WSC2 p.542
+- Mask of Death — WSC2 p.543
+- Masque Mask — Drow — WSC2 p.543
+- Mass — WSC2 p.544
+- Mass (Alteration) — OA p.88
+- Mass Blindness — WSC2 p.544
+- Mass Charm — WSC2 p.544
+- Mass Contagion — WSC2 p.546
+- Mass Domination — WSC2 p.546
+- Mass Invisibility — WSC2 p.547
+- Mass Jump — WSC2 p.547
+- Mass Polymorph — WSC2 p.548
+- Mass Suggestion — WSC2 p.549
+- Mass Suggestion (Enchantment/Charm) — OA p.91
+- Mass Teleport — WSC2 p.549
+- Mass Teleport Without Error — WSC2 p.549
+- Massmorph — WSC2 p.550
+- Master Undead — WSC2 p.550
+- Melt (Alteration) — OA p.76
+- Melt Metal (Evocation) — OA p.86
+- Memory (Enchantment/Charm) Reversible — OA p.83
+- Mental Strength (Alteration) Reversible — OA p.68
+- mentor or a read Southern magic spell. — WSC3 p.746
+- Message (Alteration) — OA p.76
+- Messenger (Enchantment/Charm) — OA p.61
+- Metal Skin (Alteration) — OA p.88
+- Metal to Rust (Alteration) Reversible — OA p.91
+- Meteors (Evocation) — GA p.7
+- Mind Blank (Abjuration) — OA p.95
+- Minor Creation (Alteration) — OA p.86
+- Misdirection (Illusion/Phantasm) — OA p.80
+- Monster Summoning I — WSC3 p.585
+- Monster Summoning II — WSC3 p.585
+- Monster Summoning III — WSC3 p.586
+- Monster Summoning IV — WSC3 p.587
+- Monster Summoning V — WSC3 p.587
+- Monster Summoning VI — WSC3 p.588
+- Monster Summoning VII — WSC3 p.588
+- Moon Rune — WSC3 p.590
+- Mooncloak — WSC3 p.590
+- Moonglow — WSC3 p.591
+- Moonglow Symbol — WSC3 p.592
+- Mordenkainen’s Celerity — WSC3 p.592
+- Mordenkainen’s Defense Against Lycanthropes — GA p.56
+- Mordenkainen’s Disjunction — WSC3 p.593
+- Mordenkainen’s Electric Arc — WSC3 p.593
+- Mordenkainen’s Electric Arc (Evocation) — GA p.57
+- Mordenkainen’s Encompassing Vision — WSC3 p.593
+- Mordenkainen’s Encompassing Vision (Alteration) — GA p.56
+- Mordenkainen’s Faithful Hound — WSC3 p.594
+- Mordenkainen’s Faithful Phantom Shield-Maidens — GA p.57
+- Mordenkainen’s Force Missiles — WSC3 p.595
+- Mordenkainen’s Involuntary Wizardry — WSC3 p.596
+- Mordenkainen’s Lucubration — WSC3 p.596
+- Mordenkainen’s Magnificent Mansion — WSC3 p.596
+- Mordenkainen’s Penultimate Cogitation (Alteration) — GA p.58
+- Mordenkainen’s Private Sanctum — WSC3 p.598
+- Mordenkainen’s Protection From Avians (Abjuration) — GA p.56
+- Mordenkainen’s Protection From Slime (Abjuration) — GA p.57
+- Mordenkainen’s Sword — WSC3 p.599
+- Morgannaver’s Sting — WSC3 p.599
+- Morphail’s Unholy Blessing — WSC3 p.599
+- Motion — WSC3 p.600
+- Mount — WSC3 p.600
+- Mouse — WSC3 p.601
+- Move Dune — WSC3 p.601
+- Move Earth — WSC3 p.601
+- Move Earth (Alteration) — OA p.91
+- Move Object — Old Empire — WSC3 p.602
+- Muirara’s Map — WSC3 p.603
+- Mummy Creation — Old Empire — WSC3 p.604
+- Mummy Touch — WSC3 p.604
+- Murdock’s Feathery Flyer — WSC3 p.604
+- Murlynd’s Ogre — WSC3 p.605
+- Murlynd’s Void — WSC3 p.605
+- Murmuring Masses — WSC3 p.605
+- Mycontil’s Last Resort — WSC3 p.606
+- Mylsibis’s Arcane Contention — WSC3 p.606
+- Mystic Rope — Witch — WSC3 p.608
+- Mystic Shield — Phaerimm — WSC3 p.608
+- Mystic Sphere — Phaerimm — WSC3 p.609
+- Mystic Writing — WSC3 p.609
+- Nahal’s Reckless Dweomer* — WSC3 p.610
+- Nature Call — Witch — WSC3 p.610
+- Nautical Ball Lightning — WSC3 p.611
+- Nautical Ironwood — WSC3 p.611
+- Nchaser’s Glowing Globe — WSC3 p.612
+- Necromancy) — WSC1 p.33; WSC1 p.58
+- Negative Plane Protection — WSC3 p.613
+- Nemicron’s Transference — WSC3 p.614
+- Nerve Dance — WSC3 p.614
+- Net — WSC3 p.615
+- Net of Stars — WSC3 p.616
+- Net — Hishna — WSC3 p.615
+- Neutralize Components — WSC3 p.616
+- Neutralize Gas — WSC3 p.617
+- Neutralize Poison (Alteration) Reversible — OA p.66
+- Neverending Nightmares — WSC3 p.617
+- next is begun, and all must be within the area of — WSC1 p.61
+- Nightscar — WSC3 p.618
+- Night’s Jambiya — WSC3 p.617
+- Nimodes’ Major Delousing — WSC3 p.618
+- Nimodes’ Unseen Butler — WSC3 p.618
+- Nondetection — WSC3 p.620
+- Nonmagical Gas — WSC1 p.276
+- Nonmagical Reptiles and Amphibians — WSC3 p.593
+- Nonsensical Nullifier* — WSC3 p.610
+- Normal Aura — WSC3 p.620
+- Notes: Common or uncommon spell (PHB). — WSC3 p.644
+- Notes: Common spell (PHB). — WSC2 p.469; WSC3 p.673; WSC3 p.807
+- Notes: Restricted to dragons; uncommon. — WSC2 p.355
+- Notes: Uncommon spell. — WSC2 p.370
+- Nulathoe’s Ninemen — WSC3 p.621
+- Numbness — WSC3 p.621
+- Nybor’s Joyful Voyage — Red Wizard — WSC3 p.622
+- Nybor’s Stern Reproof — Red Wizard — WSC3 p.622
+- Nymph’s Aura — Elf — WSC3 p.624
+- Nystul’s Blacklight Burst — WSC3 p.624
+- Nystul’s Blacklight Burst (Evocation) — GA p.60
+- Nystul’s Blackmote — WSC3 p.624
+- Nystul’s Blackmote (Evocation) — GA p.59
+- Nystul’s Blazing Beam — WSC3 p.624
+- Nystul’s Blazing Beam (Evocation) — GA p.59
+- Nystul’s Crystal Dagger — WSC3 p.625
+- Nystul’s Crystal Dagger (Evocation-Conjuration) — GA p.59
+- Nystul’s Crystal Dirk — WSC3 p.625
+- Nystul’s Crystal Dirk (Evocation-Conjuration) — GA p.59
+- Nystul’s Dancing Werelight — WSC3 p.625
+- Nystul’s Dancing Werelight (Alteration) — GA p.58
+- Nystul’s Enveloping Darkness — WSC3 p.625
+- Nystul’s Expeditious Fire Extinguisher — WSC3 p.626
+- Nystul’s Expeditious Fire Extinguisher (Evocation) — GA p.59
+- Nystul’s Flash (Evocation) — GA p.59
+- Nystul’s Golden Revelation — WSC3 p.626
+- Nystul’s Golden Revelation (Alteration) — GA p.60
+- Nystul’s Grue Conjuration — WSC3 p.627
+- Nystul’s Grue Conjuration (Conjuration/Summoning) — GA p.60
+- Nystul’s Lightburst — WSC3 p.627
+- Nystul’s Lightburst (Evocation) — GA p.61
+- Nystul’s Radiant Arch — WSC3 p.628
+- Nystul’s Radiant Arch (Alteration) — GA p.61
+- Nystul’s Radiant Baton — WSC3 p.628
+- Nystul’s Radiant Baton (Evocation) — GA p.60
+- Oath (Abjuration) Reversible — OA p.63
+- Oathbinding — WSC3 p.630
+- Obedience — WSC3 p.630
+- Obedience (Enchantment/Evocation) — OA p.93
+- Obold’s Brightness — WSC3 p.630
+- Obscurement (Alteration) — OA p.61
+- Odeen’s Impenetrable Lock — WSC3 p.631
+- Odeen’s Magic Cloud — WSC3 p.632
+- Odeen’s Magic Tailor — WSC3 p.632
+- Odeen’s Secret Word — WSC3 p.633
+- Odeen’s Sounding Stick — WSC3 p.633
+- oe — WSC2 p.421
+- Oilskin — WSC3 p.634
+- Old Empire — WSC3 p.711
+- Omen — WSC3 p.634
+- Omen (Divination) — OA p.58; OA p.80
+- One-Way Lock — WSC3 p.635
+- Ongeldyn’s Fist — WSC3 p.635
+- Open the Living — WSC3 p.636
+- or — WSC2 p.414; WSC3 p.831
+- Organic Disruption — Reggelid — WSC3 p.636
+- otherwise very rare. — WSC2 p.547
+- Othnal’s Spectral Dagger — WSC3 p.636
+- Otiluke’s Acid Cloud — WSC3 p.637
+- Otiluke’s Acid Cloud (Evocation) — GA p.62
+- Otiluke’s Boiling Oil Bath — WSC3 p.637
+- Otiluke’s Boiling Oil Bath (Evocation-Conjuration) — GA p.62
+- Otiluke’s Bubbling Buoyancy — WSC3 p.637
+- Otiluke’s Bubbling Buoyancy (Alteration) — GA p.61
+- Otiluke’s Death Screen — WSC3 p.637
+- Otiluke’s Death Screen (Evocation-Alteration) — GA p.64
+- Otiluke’s Diamond Screen — WSC3 p.638
+- Otiluke’s Diamond Screen (Evocation) — GA p.63
+- Otiluke’s Dispelling Screen — WSC3 p.638
+- Otiluke’s Dispelling Screen (Evocation-Abjuration) — GA p.62
+- Otiluke’s Electrical Screen — WSC3 p.638
+- Otiluke’s Electrical Screen (Evocation) — GA p.62
+- Otiluke’s Excruciating Screen — WSC3 p.639
+- Otiluke’s Excruciating Screen (Evocation) — GA p.63
+- Otiluke’s Fire and Ice — WSC3 p.639
+- Otiluke’s Fire and Ice (Evocation) — GA p.64
+- Otiluke’s Force Umbrella — WSC3 p.640
+- Otiluke’s Force Umbrella (Evocation) — GA p.62
+- Otiluke’s Freezing Sphere — WSC3 p.640
+- Otiluke’s Orb of Containment — WSC3 p.641
+- Otiluke’s Orb of Containment (Evocation) — GA p.64
+- Otiluke’s Polar Screen — WSC3 p.641
+- Otiluke’s Polar Screen (Evocation) — GA p.63
+- Otiluke’s Radiant Screen — WSC3 p.642
+- Otiluke’s Radiant Screen (Evocation) — GA p.63
+- Otiluke’s Resilient Sphere — WSC3 p.642
+- Otiluke’s Siege Sphere — WSC3 p.642
+- Otiluke’s Siege Sphere (Evocation) — GA p.64
+- Otiluke’s Smoky Sphere (Evocation) — GA p.61
+- Otiluke’s Steaming Sphere — WSC3 p.643
+- Otiluke’s Steaming Sphere (Evocation) — GA p.62
+- Otiluke’s Telekinetic Sphere — WSC3 p.644
+- Otto’s Chime of Release — WSC3 p.645
+- Otto’s Chime of Release (Alteration) — GA p.65
+- Otto’s Crystal Rhythms — WSC3 p.645
+- Otto’s Crystal Rhythms (Enchantment/Charm) — GA p.65
+- Otto’s Gong of Isolation — WSC3 p.646
+- Otto’s Gong of Isolation (Enchantment/Alteration) — GA p.66
+- Otto’s Silver Tongue — WSC3 p.646
+- Otto’s Silver Tongue (Enchantment/Charm) — GA p.66
+- Otto’s Soothing Vibrations — WSC3 p.647
+- Otto’s Soothing Vibrations (Enchantment/Charm) — GA p.65
+- Otto’s Sure-Footed Shuffle — WSC3 p.647
+- Otto’s Tin Soldiers — WSC3 p.648
+- Otto’s Tin Soldiers (Alteration) — GA p.66
+- Otto’s Tonal Attack — WSC3 p.648
+- Otto’s Tonal Attack (Enchantment/Charm) — GA p.66
+- Otto’s Tones of Forgetfulness — WSC3 p.648
+- Otto’s Tones of Forgetfulness (Enchantment/Charm) — GA p.65
+- Otto’s Warding Tones — WSC3 p.649
+- Otto’s Warding Tones (Enchantment/Charm) — GA p.66
+- Ozone Cloud — WSC3 p.649
+- Pacify (Alteration) — OA p.66
+- Pacify — Witch — WSC3 p.651
+- Pain — WSC3 p.651
+- Pain (Irivocation) — OA p.91
+- Pain Touch — WSC3 p.651
+- Paradox — WSC3 p.652
+- Paralyzation — WSC3 p.652
+- Paralyzing Field — Witch — WSC3 p.652
+- Paralyzing Pit — Witch — WSC3 p.653
+- Paralyzing Touch — WSC3 p.653
+- Paramander — WSC3 p.736
+- Part Sand — WSC3 p.653
+- Part Water — WSC3 p.654
+- Part Water (Alteration) — OA p.91
+- Passwall — WSC3 p.654
+- Passwall (Alteration) — OA p.89
+- Passweb — Drow — WSC3 p.654
+- Past Life — WSC3 p.655
+- pe — WSC3 p.763
+- Penetrate Disguise (Divination) — OA p.66
+- Penultimate Cogitation — WSC3 p.597
+- Permanency — WSC3 p.656
+- Permanent Illusion — WSC3 p.657
+- Permanent Illusion (Illusion/Phantasm) — OA p.91
+- Persistence — WSC3 p.657
+- Persona of Death — WSC3 p.658
+- Pestilence — Hishna — WSC3 p.658
+- Petrify Wood — WSC3 p.659
+- Petrifying Gaze — WSC3 p.659
+- Phantasmagoria — WSC3 p.659
+- Phantasmal Force — WSC3 p.660
+- Phantasmal Force (Illusion/Phantasm) — OA p.80
+- Phantasmal Killer — WSC3 p.660
+- Phantom Armor — WSC3 p.661
+- Phantom Blade — WSC3 p.661
+- Phantom Defenders — WSC3 p.594
+- Phantom Guardian — WSC3 p.595
+- Phantom Light — Witch — WSC3 p.662
+- Phantom Shield-Maidens — WSC3 p.595
+- Phantom Steed — WSC3 p.662
+- Phantom Wind — WSC3 p.663
+- Phase Door — WSC3 p.663
+- Phase Shift — Savant — WSC3 p.664
+- Phase Trap — WSC3 p.664
+- Physical Invisibility — WSC3 p.665
+- Pierce Any Shield — WSC3 p.666
+- Pierce Magic Resistance — WSC3 p.666
+- Pilfer Dweomer — WSC3 p.667
+- Pillar of Sand — WSC3 p.667
+- Pit — Witch — WSC3 p.668
+- Plague — WSC3 p.668
+- Plague (Alteration) — GA p.12
+- Planar Call — WSC3 p.669
+- Planar Call (Conjuration/Summoning) — OA p.97
+- Planar Door — WSC3 p.669
+- Plane Shift (Alteration) — OA p.70
+- Plant Death — WSC3 p.670
+- Plant Entrapment — WSC3 p.670
+- Plant Growth — WSC3 p.671
+- Plant Growth (Alteration) — OA p.86
+- Poison — WSC3 p.671
+- Poisonstar — Alhoon — WSC3 p.672
+- Polymorph Any Object — WSC3 p.672
+- Polymorph Any Object (Alteration) — OA p.95
+- Polymorph Other (Alteration) — OA p.86
+- Polymorph Self — WSC3 p.674
+- Polymorph Self (Alteration) — OA p.66; OA p.86
+- Portrait — WSC3 p.675
+- Possess (Enchantment/Charm) — OA p.68
+- Possess Animal (Enchantment/Charm) — OA p.64
+- Power Word, Banishment — WSC3 p.675
+- Power Word, Blind — WSC3 p.676
+- Power Word, Blind (Conjuration/Summoning) — OA p.95
+- Power Word, Kill — WSC3 p.676
+- Power Word, Kill (Conjuration/Summoning) — OA p.97
+- Power Word, Liquefy — WSC3 p.677
+- Power Word, Silence — WSC3 p.677
+- Power Word, Sleep — Red Wizard — WSC3 p.678
+- Power Word, Stun — WSC3 p.678
+- Power Word, Stun (Conjuration/Summoning) — OA p.94
+- Prayer (Conjuration/Summoning) — OA p.64
+- Precipitation — WSC3 p.678
+- Preservation — WSC3 p.680
+- Preserve — WSC3 p.680
+- Preserve Dead — WSC3 p.681
+- Preserve Wood — WSC3 p.682
+- Presper’s Double Wizardry — WSC3 p.682
+- Presper’s Moonbow — WSC3 p.683
+- Prestidigitation (Conjuration) Reversible — OA p.76
+- Prismal’s Handy Mirror — WSC3 p.684
+- Prismal’s Pictograph — WSC3 p.685
+- Prismal’s Revenge — WSC3 p.685
+- Prismal’s Reversal — WSC3 p.686
+- Prismal’s Reversal (Alteration) — MAGENC1 p.13
+- Prismal’s Wormhole — WSC3 p.686
+- Prismatic Eye — WSC3 p.687
+- Prismatic Sphere — WSC3 p.688
+- Prismatic Spray — WSC3 p.689
+- Prismatic Wall — WSC3 p.689
+- Produce Flame — Witch — WSC3 p.690
+- Programmed Amnesia — WSC3 p.690
+- Programmed Glamer — WSC3 p.692
+- Programmed Illusion — WSC3 p.692
+- Programmed Illusion (\llusion/Phantasm) — OA p.91
+- Project Image — WSC3 p.693
+- Projected Magnification — WSC3 p.693
+- Proof From Teleportation — WSC3 p.694
+- Proofing Versus Combustion — WSC3 p.694
+- Prophecy — WSC3 p.695
+- Protection From Acid — WSC3 p.696
+- Protection From Amorphs — WSC3 p.696
+- Protection From Birds — WSC3 p.697
+- Protection From Cantrips — WSC3 p.697
+- Protection From Charm — WSC3 p.697
+- Protection from Charm (Abjuration) — OA p.80
+- Protection From Cold — WSC3 p.697
+- Protection From Cold, 15' Radius — WSC3 p.698
+- Protection From Electricity — WSC3 p.698
+- Protection From Fiends, 10' Radius — WSC3 p.701
+- Protection From Fire — WSC3 p.701
+- Protection From Fire, 15' Radius — WSC3 p.702
+- Protection From Gas 5' Radius — WSC3 p.702
+- Protection From Hunger and Thirst — WSC3 p.703
+- Protection From Illusions — WSC3 p.703
+- Protection From Illusions, 10' Radius — WSC3 p.703
+- Protection From Magical Missiles — WSC3 p.705
+- Protection From Magical Traps — WSC3 p.705
+- Protection From Mechanical Traps — WSC3 p.705
+- Protection From Normal Missiles — WSC3 p.706
+- Protection from Normal Missiles (Abjuration) — OA p.84
+- Protection From Notice — WSC3 p.708
+- Protection From Paralysis — WSC3 p.708
+- Protection From Plants — WSC3 p.709
+- Protection From Plants 10' Radius — WSC3 p.709
+- Protection From Poison — WSC3 p.709
+- Protection From Slime — WSC3 p.598
+- Protection From Spirits (Abjuration) — OA p.61
+- Protection From Time — WSC3 p.712
+- Protection From Traps, 5' Radius — WSC3 p.712
+- Protection From Undead 5' Radius — WSC3 p.713
+- Protection From Vermin — WSC3 p.713
+- Protection — Hishna — WSC3 p.695
+- Protective Amulet — WSC3 p.714
+- Prying Eyes — WSC3 p.714
+- Pseudodragon — Dragon — WSC3 p.715
+- Psionic Dampener — WSC3 p.716
+- Psionic Tracer — WSC3 p.716
+- Psychic Drain — WSC3 p.717
+- Psychic Protection — WSC3 p.718
+- Psychic Reversal — WSC3 p.718
+- Purify Food and Drink (Alteration) Reversible — OA p.59
+- Putrefaction — WSC3 p.719
+- Pyrotechnics — WSC3 p.719
+- Pyrotechnics (Alteration) — OA p.80
+- Q . — WSC1 p.45
+- Q ; — WSC1 p.169
+- Q j — WSC3 p.802
+- Q ‘ — WSC1 p.194
+- Queil (Enchantment/Charm) — OA p.86
+- Quell — WSC3 p.720
+- Quest (Enchantment/Charm) — OA p.72
+- Question Ball — Paramander — WSC3 p.720
+- Quickgrowth (Alteration) Reversible — OA p.70
+- Quimby’s Enchanting Gourmet — WSC3 p.721
+- Rain of Blood — WSC3 p.723
+- Rain of Terror — WSC3 p.723
+- Rainbow Pattern — WSC3 p.723
+- Rainbow Shield — WSC3 p.724
+- Rainfire — WSC3 p.724
+- Raise Dead (Necromantic) Reversible — OA p.68
+- Ramael’s Cyclical Light — WSC3 p.725
+- Random’s Commodious Pocket — WSC3 p.725
+- Rapid Reflexive Response — WSC3 p.726
+- rare. (Updated from Dricon Magazine.) — WSC1 p.111
+- Rary’s Aptitude Appropriator — WSC3 p.727
+- Rary’s Empathic Perception — WSC3 p.727
+- Rary’s Empathic Perception (Divination) — GA p.67
+- Rary’s Memory Alteration — WSC3 p.727
+- Rary’s Memory Alteration (Enchantment/Charm) — GA p.67
+- Rary’s Mind Scan — WSC3 p.728
+- Rary’s Mind Scan (Divination) — GA p.67
+- Rary’s Mind Shield — WSC3 p.728
+- Rary’s Mind Shield (Alteration) — GA p.67
+- Rary’s Mnemonic Enhancer — WSC3 p.728
+- Rary’s Plane Truth — WSC3 p.728
+- Rary’s Plane Truth (Divination) — GA p.68
+- Rary’s Protection from Scrying — WSC3 p.729
+- Rary’s Replay — WSC3 p.729
+- Rary’s Replay of the Past (Divination) — GA p.67
+- Rary’s Spell Enhancer — WSC3 p.729
+- Rary’s Spell Enhancer (Alteration) — GA p.67
+- Rary’s Superior Spell Enhancer — WSC3 p.730
+- Rary’s Superior Spell Enhancer (Alteration) — GA p.68
+- Rary’s Telepathic Bond — WSC3 p.730
+- Rary’s Urgent Utterance — WSC3 p.730
+- Rary’s Urgent Utterance (Alteration) — GA p.68
+- Rastor’s Mystical Spy — WSC3 p.731
+- Ray of Enfeeblement — WSC3 p.731
+- Ray of Fatigue — WSC3 p.731
+- Ray of Oblivion — WSC3 p.732
+- Ray of Ondovir — WSC3 p.733
+- Ray of Paralysis — WSC3 p.733
+- Raze — WSC3 p.733
+- Razorfangs — Dragon — WSC3 p.734
+- Read Arcane Runes — WSC3 p.734
+- Read Illusionist Magic — WSC3 p.734
+- Read Magic (Divination) Reversible — OA p.76
+- Read Object — WSC3 p.735
+- Read Southern Magic — Old Empire — WSC3 p.736
+- REALMS setting; virtually unknown elsewhere. — WSC3 p.603
+- Reanimation — WSC3 p.736
+- Reanimation (Necromantic) — OA p.66; OA p.94
+- Recharge — WSC3 p.737
+- Reconnect — WSC3 p.738
+- Reconstruction — WSC3 p.738
+- Red Wizard — WSC3 p.622; WSC3 p.623; WSC3 p.710
+- Red Wizards — WSC3 p.613
+- Reflected Image — Witch — WSC3 p.739
+- Reflection — WSC3 p.739
+- Reflection — Witch — WSC3 p.740
+- Reflectorum Arcana — WSC3 p.740
+- Reincarnate (Necromantic) — OA p.72
+- Reincarnation — WSC3 p.741
+- Rejuvenate — WSC3 p.741
+- Remember (Divination) Reversible — OA p.68
+- Remorse (Abjuration) — OA p.66
+- Remove Curse (Abjuration) Reversible — OA p.64; OA p.86
+- Remove Disease — WSC3 p.742
+- Remove Life Level — Witch — WSC3 p.744
+- Remove Paralysis (Abjuration} Reversible — OA p.64
+- Remove Smell — WSC3 p.744
+- Repel Undead — WSC3 p.744
+- Repulse Metal — WSC3 p.745
+- Repulsion — WSC3 p.745
+- Repulsion (Abjuration) — OA p.91
+- Request (Abjuration) — OA p.61
+- Resist (Alteration) — OA p.59
+- Resist Injury — Old Empire — WSC3 p.745
+- Resist Turning — WSC3 p.746
+- Restore Spirit (Necromantic) — OA p.72
+- Resurrection (Necromantic) Reversible — OA p.72
+- Return to Sand — WSC3 p.747
+- Reveal Invisible — WSC3 p.747
+- Reveal Magic — WSC3 p.748
+- Revelation — WSC3 p.748
+- Revelation of Auras — WSC3 p.748
+- Revenance — WSC3 p.749
+- Reverse Flow (Alteration) Reversible — OA p.86
+- Reverse Fossilization — WSC3 p.749
+- Reverse Gravity — WSC3 p.750
+- Reverse Missile — Old Empire — WSC3 p.750
+- Reverse Teleport — WSC3 p.751
+- Reversed form, see bone growth. — WSC1 p.104
+- reversible — GA p.65
+- Reversible — WSC1 p.105; WSC1 p.121; WSC1 p.146; WSC1 p.167; WSC1 p.168; WSC1 p.188 (+56 more)
+- Reward (Conjuration) — OA p.66
+- Ride the Wind — WSC3 p.751
+- Ring of Disintegration — WSC3 p.752
+- Ring of Swords — WSC3 p.752
+- Ringweave — WSC3 p.753
+- Rip — WSC3 p.753
+- Rising Colossus — WSC3 p.754
+- Ritual Strength — Shai’ ir 4 — WSC3 p.755
+- River of Sand — WSC3 p.755
+- Rodbane — WSC3 p.756
+- Rope Trick — WSC3 p.756
+- Rope Trick (Alteration) — OA p.80
+- rt — WSC1 p.107
+- Ruby Ray of Reversal — WSC3 p.757
+- Run — Old Empire — WSC3 p.757
+- Rusting Grasp — WSC3 p.758
+- Rusting Touch — Witch — WSC3 p.759
+- Sacremon’s Acid Wit — WSC3 p.760
+- Safe Fall — WSC3 p.760
+- Safeguarding — WSC3 p.760
+- Sanctum — GA p.58
+- Sand Form — WSC3 p.761
+- Sand Gems — WSC3 p.762
+- Sand Healing — WSC3 p.762
+- Sand Shadow — WSC3 p.763
+- Sand Tools — WSC3 p.764
+- Sand Worm — WSC3 p.766
+- Sandcone — WSC3 p.766
+- Sandspray — WSC3 p.768
+- Sandstorm — Old Empire — WSC3 p.768
+- Sandswallow — WSC3 p.768
+- Sargasso — WSC3 p.769
+- Sathrah’s Ingenious Recollection — WSC3 p.769
+- Satire — Bard — WSC3 p.770
+- Saving Throw: None — WSC1 p.111
+- Saving Throw: None | (Alchemy) — WSC2 p.409
+- Scalding Spout — WSC3 p.770
+- Scalesnare — Hishna — WSC3 p.771
+- Scapegoat — WSC3 p.771
+- Scare — WSC3 p.772
+- Scarf — Geisya — WSC3 p.772
+- Scery (Divination) — OA p.84
+- Scintillating Sphere — WSC3 p.773
+- Screen — WSC3 p.773
+- Scrollsee — Hishna — WSC3 p.774
+- Scrying — GA p.68
+- Sculpt Features — WSC3 p.774
+- Sea, Wind) — WSC3 p.712
+- Seal Mouth — WSC3 p.775
+- Searing Serpent — WSC3 p.776
+- Secret Page — WSC3 p.777
+- Secret Signs (Alteration) — OA p.76
+- Secure — WSC3 p.777
+- Seduction I — Witch — WSC3 p.778
+- Seduction II — Witch — WSC3 p.779
+- Seduction III — Witch — WSC3 p.779
+- Seduction IV — Witch — WSC3 p.779
+- Seduction V — Witch — WSC3 p.780
+- Seduction VI — Witch — WSC3 p.780
+- Seduction VII — Witch — WSC3 p.781
+- Seduction VIII — Witch — WSC3 p.781
+- See Hidden Doors — Savant — WSC3 p.782
+- See Hidden Doors — Savant | (Divination) — WSC3 p.782
+- See Ilyykur's mantle. — WSC2 p.542
+- See Ottar’s mask. — WSC2 p.543
+- See Through Other Eyes — WSC3 p.782
+- Seek Teleporter — WSC3 p.783
+- Seek — Witch — WSC3 p.782
+- Seeking — Elf — WSC3 p.783
+- Seeming — WSC3 p.784
+- Seizure — WSC3 p.784
+- Semipermanency — WSC3 p.785
+- Sending — WSC3 p.786
+- Sending — Hishna — WSC3 p.786
+- Sense Shifting — WSC3 p.786
+- Sense Treason — WSC3 p.787
+- Sepia Snake Sigil — WSC3 p.787
+- Sequester — WSC3 p.788
+- Serrel’s Confining Sphere — WSC3 p.788
+- Serrel’s Guardian — WSC3 p.789
+- Serrel’s Major Enchantment — WSC3 p.789
+- Serrel’s Minor Enchantment — WSC3 p.790
+- Serten’s Spell Immunity — WSC3 p.790
+- Servant Horde — WSC3 p.790
+- Servant Horde (Conjuration/Summoning) — OA p.89
+- Sery — WSC3 p.774
+- Seven-Eyes — WSC3 p.791
+- Sever Lifeline — WSC3 p.791
+- sg — WSC2 p.378
+- Shades — WSC3 p.792
+- Shadow Blink — WSC3 p.792
+- Shadow Bolt — WSC3 p.792
+- Shadow Burst — WSC3 p.794
+- Shadow Cloak — WSC3 p.794
+- Shadow Dance — WSC3 p.794
+- Shadow Door — WSC3 p.795
+- Shadow Door (I!lusion/Phantasm) — OA p.89
+- Shadow Dragon — Dragon — WSC3 p.795
+- Shadow Form — WSC3 p.796
+- Shadow Gauntlet — WSC3 p.797
+- Shadow Hand — WSC3 p.798
+- Shadow Head — WSC3 p.798
+- Shadow Magic — WSC3 p.799
+- Shadow Monsters — WSC3 p.799
+- Shadow Play — WSC3 p.800
+- Shadow Skeleton — WSC3 p.801
+- Shadow Speak — WSC3 p.802
+- Shadow Summoning — WSC3 p.802
+- Shadow Walk — WSC3 p.802
+- Shadow-Form — Ninja — WSC3 p.796
+- Shadowcat — WSC3 p.803
+- Shadowshield — WSC3 p.803
+- Shadowsteal — WSC3 p.804
+- Shaefpaete’s Shadowy Distinction — WSC3 p.804
+- Shandaril’s Tracer — WSC3 p.805
+- Shape Change — WSC3 p.806
+- Shape Change (Alteration) — OA p.97
+- Shark Bolt — WSC3 p.806
+- Sharptooth — Dragon — WSC3 p.807
+- Shatter — WSC3 p.807
+- Shayn’s Infallible Identification — WSC3 p.808
+- Shield (Evocation) — OA p.77
+- Shield of Winds — WSC3 p.808
+- Ship Invisibility — WSC3 p.809
+- Ship of Fools — WSC3 p.810
+- Shock Shield — WSC3 p.811
+- Shock — Witch — WSC3 p.811
+- Shocking Grasp — WSC3 p.811
+- Shoondal’s Seeking — WSC3 p.811
+- Shooting Stars — WSC3 p.812
+- Shout — WSC3 p.812
+- Shout (Evocation) — OA p.86
+- Shroud of Flame — WSC3 p.813
+- Sighing Chain — WSC3 p.814
+- Signature Sigil — WSC3 p.815
+- Silence 15' Radius — Bard — WSC3 p.815
+- Silent Alarm — WSC3 p.816
+- Simbul’s Skeletal Deliquescence — WSC3 p.816
+- Simbul’s Spell Supremacy — WSC3 p.817
+- Simbul’s Spell Trigger}+ — WSC3 p.818
+- Simbul’s Synostodweomer — WSC3 p.818
+- Simulacrum — WSC3 p.819
+- Sinister Cantrip — WSC3 p.819
+- Sinister Surroundings — WSC3 p.820
+- Sink — WSC3 p.820
+- Sinuous Horrors — WSC3 p.821
+- Skeletal Bride — WSC3 p.821
+- Skeletal Hands — WSC3 p.822
+- Skull Watch — WSC3 p.823
+- Skulltrap — WSC3 p.823
+- Skycastle — WSC3 p.824
+- Skyhook — WSC3 p.824
+- Skywrite — WSC3 p.825
+- Sleep of Horror — WSC3 p.826
+- Sleepless Curse — WSC3 p.826
+- Sleepwalking — WSC3 p.826
+- Slow — WSC3 p.827
+- Slow Mutation — WSC3 p.828
+- Slow Poison (Necromantic) — OA p.61
+- Slowspell — WSC3 p.829
+- Slumber — WSC3 p.829
+- Slumber — Old Empire — WSC3 p.830
+- Slumberward — WSC3 p.830
+- Smite (Evocation) — OA p.70
+- Smoke Screen — WSC3 p.831
+- Smoke Shape — WSC3 p.831
+- Smoke Shape (Alteration) — OA p.80
+- Smoky Form (Alteration) — OA p.80
+- Snake Barrier (Evocation) — OA p.67
+- Snake Charm (Enchantment/Charm) — OA p.59
+- Snake Summoning (Enchantment/Charm) — OA p.61
+- Snapping Teeth — WSC3 p.832
+- Snilloc’s Major Missile — WSC3 p.833
+- Snilloc’s Snowball Swarm — WSC3 p.833
+- Solid Fog — WSC3 p.834
+- Solidify Air — Witch — WSC3 p.834
+- Solvent of Corrosion — WSC3 p.834
+- Song of Battle — Elf — WSC3 p.835
+- Soul Anchor — WSC3 p.836
+- Soul Freedom — Elf — WSC3 p.837
+- Soul Shift — Old Empire — WSC3 p.837
+- Sound Bubble — Bard — WSC3 p.837
+- Spark Burst — WSC3 p.837
+- Spark Shower — WSC3 p.838
+- Spawn Heritage — DS-MC2 sheet: breeding beds.
+- Spawn Song — DS-MC2 sheet: breeding beds.
+- Speak in Tongues — Witch — WSC3 p.839
+- Speak with Animals (Alteration) — OA p.61
+- Speak with Dead — WSC3 p.839
+- Speak with Dead (Necromantic) — OA p.64
+- Speak With Dead (Necromantic) — OA p.91
+- Speak with Monsters (Alteration) — OA p.70
+- Speak with Plants (Alteration) — OA p.67
+- Spearflight — Pluma — WSC3 p.840
+- Special Effects — WSC3 p.840
+- Spectral Ears — WSC3 p.840
+- Spectral Eyes — WSC3 p.840
+- Spectral Force — WSC3 p.841
+- Spectral Force (Illusion/Phantasm) — OA p.86
+- Spectral Guard — WSC3 p.841
+- Spectral Hand — WSC3 p.841
+- Spectral Wings — WSC3 p.842
+- Speed — WSC3 p.843
+- Speedmount — Elf — WSC3 p.843
+- Spell Drain — Savant — WSC3 p.843
+- Spell Engine — WSC3 p.844
+- Spell Fangs — Phaerimm — WSC3 p.845
+- Spell Immunity — WSC3 p.845
+- Spell Immunity (Abjuration) — OA p.67
+- Spell Invulnerability — WSC3 p.846
+- Spell Reflection — WSC3 p.847
+- Spell Sense — WSC3 p.847
+- Spell Shape* — WSC3 p.848
+- Spell Shield — WSC3 p.848
+- Spell Turning — WSC3 p.848
+- spell, and vice versa. — WSC1 p.210
+- Spell-Lash — Red Wizard — WSC3 p.846
+- Spellcaster — WSC3 p.850
+- Spelldoor — WSC3 p.850
+- spelljamming culture; otherwise very rare. — WSC1 p.191
+- Spellstorm — WSC3 p.850
+- Spellstrike — WSC3 p.851
+- Spelltouch — WSC3 p.851
+- Spelltrap — WSC3 p.852
+- Spelltrap — Paramander — WSC3 p.853
+- Spendelarde’s Chaser — WSC3 p.853
+- Sphere of Eyes — WSC3 p.854
+- Sphere of Ultimate Destruction — WSC3 p.854
+- Sphere of Wonder — WSC3 p.855
+- Sphere: Guardian (evil) — MCA4 p.69
+- Spider Climb (Aiteration) — OA p.77
+- Spider Gout — Neogi — WSC3 p.855
+- Spider Leap — Drow — WSC3 p.856
+- Spider Shape — Drow — WSC3 p.856
+- Spidercloak Armor — Drow — WSC3 p.858
+- Spirit Armor — WSC3 p.858
+- Spirit Form — Witch — WSC3 p.859
+- Spirit Self — WSC3 p.859
+- Spirit Self (Alteration) — OA p.89
+- Spirit Servant — WSC3 p.860
+- Spiritwrack — WSC3 p.860
+- Spiritwrack (Evocation/Abjuration) — OA p.91
+- Spittle (Alteration) — GA p.15
+- Sprites — WSC3 p.861
+- Stalk (Alteration/Abjuration) — GA p.10
+- Statue (Alteration) — OA p.84
+- Steam Breath (Evocation) — OA p.84
+- STEEL setting. — WSC1 p.230
+- Still Water (Alteration) Reversible — OA p.77
+- Stinking Cloud (Evocation) — OA p.81
+- Stone Shape (Alteration) — OA p.89
+- Stone to Flesh (Alteration) Reversible — OA p.92
+- stones, and a pinch of diamond dust. — GA p.57
+- Strength (Alteration) — OA p.68; OA p.81
+- Substitution (Alteration) — OA p.64
+- Suggestion (Enchantment/Charm) — OA p.84
+- Summon Spirit (Conjuration/Summoning; Necromantic) — OA p.97
+- Summoning Wind — OA p.95
+- Sunburst (Evocation) — GA p.17
+- Surelife (Alteration) — OA p.96
+- Sustain (Alteration) — OA p.67
+- Swim (Alteration) Reversible — OA p.77
+- Sword of Darkness (Evocation/Necromantic) — OA p.92
+- Sword of Deception (Evocation) — OA p.89
+- Symbol (Conjuration/Summoning) — OA p.96
+- system shock as when originally merged — WSC1 p.283
+- Telekinesis (Alteration) — OA p.89
+- Tenser’s Brawl (Alteration) — GA p.69
+- Tenser’s Deadly Strike (Alteration) — GA p.69
+- Tenser’s Eye of the Eagle (Alteration) — GA p.69
+- Tenser’s Eye of the Tiger (Alteration) — GA p.69
+- Tenser’s Flaming Blade (Alteration) — GA p.70
+- Tenser’s Fortunes of War (Abjuration) — GA p.71
+- Tenser’s Giant Strength (Alteration) — GA p.70
+- Tenser’s Hunting Hawk (Alteration) — GA p.69
+- Tenser’s Master of Arms (Alteration) — GA p.70
+- Tenser’s Primal Fury (Enchantment/Alteration) — GA p.71
+- Tenser’s Running Warrior (Alteration) — GA p.70
+- Tenser’s Staff of Smiting (Alteration) — GA p.70
+- Tenser’s Steady Aim (Alteration) — GA p.69
+- tentacle and the victim; if the victim’s result is — WSC1 p.210
+- the creation of complex areas such as vaulted — WSC1 p.172
+- the ghost was not under the casters control. — WSC2 p.403
+- The material component of the fly spell is a — WSC2 p.382
+- The material components are a bit of tallow, a — WSC2 p.376
+- the spell can be used in underground places, the - — WSC1 p.180
+- the spell is cast. — GA p.55
+- their save at —2. — GA p.61
+- those trained by them; common. — WSC2 p.453
+- Time Stop (Alteration) — OA p.97
+- Tongues (Alteration) Reversible — OA p.67; OA p.84
+- Tool (Conjuration/Summoning) — OA p.94
+- Trance (Divination) — OA p.59
+- Transfix (Enchantment/Charm) — OA p.87
+- Transformation — WSC2 p.525
+- triggers the damage mirror spell. This spell isnot — WSC1 p.206
+- True Seeing (Divination) Reversible — OA p.68
+- True Sight (Divination) — OA p.92
+- Tsunami (Evocation) — OA p.97
+- Vanish (Alteration) — OA p.94
+- Veil (illusion/Phantasm) — OA p.92
+- Vengeance (Invocation) — OA p.87
+- Ventriloquism (lllusion/Phantasm) — OA p.77
+- Vessel (Conjuration) — OA p.92
+- Vicissitude (Conjuration/Summoning) — GA p.18
+- Vocalize (Alteration) — OA p.81
+- wa — WSC1 p.163; WSC1 p.186
+- Wall of Bones (Conjuration/Necromantic) — OA p.87
+- Wall of Fire (Evocation) — OA p.87
+- Wall of Fog (Alteration) — OA p.77
+- Wall of Force (Evocation) — OA p.89
+- Wall of Iron (Evocation) — OA p.89
+- Wall of Stone (Evocation) — OA p.90
+- Warning (Divination) — OA p.62
+- Warp Stone (Alteration) — OA p.92
+- Warp Wood (Alteration) — OA p.77
+- Water Protection (Alteration) — OA p.77
+- Water to Poison (Alteration) Reversible — OA p.90
+- we — WSC2 p.459
+- Weapon Bless (Conjuration/Summoning) — OA p.59
+- whe — WSC2 p.456
+- Whip (Evocation) — OA p.81
+- Whirlwind (Conjuration/Summoning) — OA p.96
+- Whispering Wind (Alteration/Phantasm) — OA p.81
+- who disturb them. — WSC3 p.839
+- Wind Breath (Evocation) — OA p.81
+- Wind Walk (Alteration) — OA p.72
+- Wish (Conjuration/Summoning) — OA p.97
+- Withdraw (Alteration) — OA p.62
+- Withering Paim (Evocation) — OA p.94
+- Wizard Lock (Alteration) — OA p.81
+- Wizard Mark (Alteration) — OA p.78
+- Wood Rot (Evocation) Reversible — OA p.90
+- Wood Shape (Alteration) — OA p.84
+- — Red Wizard — WSC1 p.190
+- ‘a — WSC2 p.485
+- “agi” — WSC1 p.218
+- “eagles — WSC1 p.192
+- “Sais — WSC1 p.42
+
+## Psionic powers
+
+_390 entries._
+
+- 10 years — DS-WW p.67
+- 1d4 points of damage. — DS-WW p.72
+- 20 for purposes of keeping hold of items. — DS-WW p.78
+- 20: No effect. — DS-WW p.72
+- 20: The power falls to activate. — DS-WW p.91
+- 30 yards — DS-WW p.72
+- 4th level — DS-WW p.91
+- 7 (base) — PO-SP §Table 83: Wild Talents /12; PO-SP §Table 83: Wild Talents /14; PO-SP §Table 83: Wild Talents /2; PO-SP §Table 83: Wild Talents /3; PO-SP §Table 83: Wild Talents /7
+- 8 (base) — PO-SP §Table 83: Wild Talents /13; PO-SP §Table 83: Wild Talents /2; PO-SP §Table 83: Wild Talents /8
+- 9 (base) — PO-SP §Table 83: Wild Talents /13
+- = Tower of Iron Will — PHBR5 §Defense Modes (3)
+- A psionicist uses this power to gain control over — DS-DK p.149
+- a random direction. — DS-WW p.66
+- Absorb Disease — PHBR5 §Psychometabolic Devotions (2)
+- Acceptance — DS-DK p.148
+- Adrenaline Control — PHBR5 §Psychometabolic Devotions (2); PO-SP §Table 83: Wild Talents /10
+- Affected -3 — PHBR5 §Metapsionic Devotions /1
+- Affected creatures have difficulty communicating — DS-DK p.146
+- Aging — PHBR5 §Psychometabolic Devotions (2)
+- All-Round Vision — PHBR5 §Clairsentient Devotions (2)
+- Alter Features — DS-WW p.77
+- amount of water collected. — DS-DK p.141
+- Animal Affinity — PHBR5 §Psychometabolic Sciences (2); PO-SP §Table 83: Wild Talents /9
+- Animate Object — PHBR5 §Psychokinetic Devotions (2)
+- Animate Shadow — PHBR5 §Psychokinetic Devotions (2)
+- any attack rolls he makes. — DS-WW p.85
+- Appraise — PHBR5 §Metapsionic Sciences
+- are slain. — DS-DK p.148
+- Astral Projection — PHBR5 §Psychoportive Devotions (2); PO-SP §Table 83: Wild Talents /14
+- attacks against the user receive a +4 bonus. — PO-SP §Table 83: Wild Talents /4
+- Attraction — PHBR5 §Telepathic Devotions (2)
+- Aura Alteration — PHBR5 §Metapsionic Sciences
+- Aura Sight — PHBR5 §Clairsentient Sciences (2)
+- Aversion — PHBR5 §Telepathic Devotions (2)
+- Awe — PHBR5 §Telepathic Devotions (2); PO-SP §Table 83: Wild Talents /17
+- Ballistic Attack — PHBR5 §Psychokinetic Devotions (2)
+- Banishment — PHBR5 §Psychoportive Sciences (2); PO-SP §Table 83: Wild Talents /12
+- benefit from it. — DS-WW p.77
+- Biofeedback — PHBR5 §Psychometabolic Devotions (2)
+- Blink — DS-WW p.81; PO-SP §Table 83: Wild Talents /14
+- Body Control — PHBR5 §Psychometabolic Devotions (2) /1; PO-SP §Table 83: Wild Talents /11
+- Body Equilibrium — PHBR5 §Psychometabolic Devotions (2) /1; PO-SP §Table 83: Wild Talents /11
+- Body Weaponry — PHBR5 §Psychometabolic Devotions (2) /1; PO-SP §Table 83: Wild Talents /11
+- bonus he was trying to achieve. — DS-WW p.92
+- but he is not really being harmed physically. — DS-WW p.86
+- Cannibalize — PHBR5 §Metapsionic Devotions; PO-SP §Table 83: Wild Talents /11
+- cannot pass for a member of another species. — DS-WW p.77
+- cannot scry against the psionicist for 1d4 hours. — DS-WW p.69
+- Carapace — DS-DK p.143
+- Catfall — PHBR5 §Psychometabolic Devotions (2) /1
+- Cause Decay — PHBR5 §Psychometabolic Devotions (2) /2
+- Cause Sleep — DS-WW p.77
+- Cell Adjustment — PHBR5 §Psychometabolic Devotions (2) /2; PO-SP §Table 83: Wild Talents /11
+- Cha –2 — PHBR5 §Telepathic Devotions (2)
+- Chameleon Power — PHBR5 §Psychometabolic Devotions (2) /2
+- Chemical Simulation — PHBR5 §Psychometabolic Devotions (2) /3
+- Clairaudience — PHBR5 §Clairsentient Sciences (2)
+- Clairvoyance — PHBR5 §Clairsentient Sciences (2) /1
+- Cognitive Trance — DS-WW p.90
+- collapses. — DS-WW p.71
+- Compact — DS-DK p.141
+- Complete Healing — PHBR5 §Psychometabolic Sciences (2)
+- Con — DS-DK p.141; DS-DK p.142; DS-DK p.146; DS-DK p.147; PHBR5 §Metapsionic Devotions; PHBR5 §Psychometabolic Devotions (2) /5 (+1 more)
+- Con +1 — DS-WW p.83
+- con -1 — DS-WW p.77
+- Con -1 — DS-WW p.81; PHBR5 §Psychometabolic Devotions (2) /2; PHBR5 §Psychometabolic Devotions (2) /6; PHBR5 §Psychoportive Devotions (2)
+- Con -2 — DS-WW p.76; PHBR5 §Psychokinetic Devotions (2); PHBR5 §Psychokinetic Devotions (2) /1; PHBR5 §Psychokinetic Sciences (2) /1; PHBR5 §Psychometabolic Devotions (2); PHBR5 §Psychometabolic Devotions (2) /2 (+4 more)
+- Con -3 — DS-WW p.75; PHBR5 §Metapsionic Devotions /5; PHBR5 §Psychokinetic Devotions (2) /3; PHBR5 §Psychokinetic Sciences (2); PHBR5 §Psychometabolic Devotions (2); PHBR5 §Psychometabolic Devotions (2) /1 (+5 more)
+- Con -4 — DS-WW p.89; PHBR5 §Metapsionic Devotions /2; PHBR5 §Psychokinetic Devotions (2) /2; PHBR5 §Psychometabolic Devotions (2) /1; PHBR5 §Psychometabolic Devotions (2) /3; PHBR5 §Psychometabolic Devotions (2) /4 (+3 more)
+- Con -5 — PHBR5 §Psychometabolic Devotions (2) /5
+- Con -6 — PHBR5 §Psychometabolic Sciences (2) /2
+- Con -7 — PHBR5 §Psychometabolic Devotions (2)
+- Con -8 — PHBR5 §Psychometabolic Sciences (2) /1
+- Con –2 — PHBR5 §Telepathic Devotions (2) /10
+- Con –3 — PHBR5 §Telepathic Devotions (2) /10
+- Con –4 — PHBR5 §Telepathic Devotions (2) /4
+- Con –5 — PHBR5 §Telepathic Sciences (2)
+- Conceal Thoughts — PHBR5 §Telepathic Devotions (2); PO-SP §Table 83: Wild Talents /17
+- Concentrate Water — DS-DK p.141
+- Contact — PHBR5 §Telepathic Devotions (2) /1
+- contact. send thoughts — DS-WW p.88
+- Control Body — PHBR5 §Psychokinetic Devotions (2) /1
+- Control Flames — PHBR5 §Psychokinetic Devotions (2) /1
+- Control Light — PHBR5 §Psychokinetic Devotions (2) /1; PO-SP §Table 83: Wild Talents /7
+- Control Sound — PHBR5 §Psychokinetic Devotions (2) /2; PO-SP §Table 83: Wild Talents /7
+- Control Wind — PHBR5 §Psychokinetic Devotions (2) /2; PO-SP §Table 83: Wild Talents /7
+- Convergence — PHBR5 §Metapsionic Devotions
+- Create Object — PHBR5 §Psychokinetic Sciences (2); PO-SP §Table 83: Wild Talents /5
+- Create Sound — PHBR5 §Psychokinetic Devotions (2) /2
+- creatures. — DS-WW p.77
+- Cryokinesis — DS-WW p.72
+- damage on the psionicist. — DS-WW p.81
+- danger sense — DS-WW p.68
+- Danger Sense — PHBR5 §Clairsentient Devotions (2); PO-SP §Table 83: Wild Talents /4
+- darkness falls. — DS-WW p.77
+- Daydream — PHBR5 §Telepathic Devotions (2) /2
+- Death Field — PHBR5 §Psychometabolic Sciences (2) /1
+- Detection — DS-WW p.66
+- Detonate — PHBR5 §Psychokinetic Sciences (2); PO-SP §Table 83: Wild Talents /6
+- Dex -2 — PHBR5 §Psychometabolic Devotions (2) /1
+- Dex-1 — DS-WW p.77
+- Dimension Blade — DS-WW p.81
+- Dimension Walk — PHBR5 §Psychoportive Devotions (2) /1; PO-SP §Table 83: Wild Talents /15
+- dimensional door — DS-WW p.81
+- Dimensional Door — PHBR5 §Psychoportive Devotions (2)
+- Disintegrate — PHBR5 §Psychokinetic Sciences (2)
+- Displacement — PHBR5 §Psychometabolic Devotions (2) /3
+- Domination — PHBR5 §Telepathic Sciences (2); PO-SP §Table 83: Wild Talents /16
+- Double Pain — PHBR5 §Psychometabolic Devotions (2) /3
+- drained of all enchantments. — DS-WW p.89
+- Dream Travel — PHBR5 §Psychoportive Devotions (2) /1
+- Duo-Dimension — DS-WW p.82
+- Ectoplasmic Form — PHBR5 §Psychometabolic Devotions (2) /3
+- Ego Whip — PHBR5 §Telepathic Devotions (2) /2
+- Ejection — PHBR5 §Telepathic Sciences (2)
+- Empathy — PHBR5 §Telepathic Devotions (2) /3
+- Empower — PHBR5 §Metapsionic Sciences
+- Empower (devotion) — DS-PAA p.108
+- enchantments resume uninterrupted. — DS-WW p.89
+- Energy Containment — PHBR5 §Psychometabolic Sciences (2) /1
+- Enhanced Strength — PHBR5 §Psychometabolic Devotions (2) /4
+- Enhancement — PHBR5 §Metapsionic Devotions
+- Environment — DS-DK p.139
+- equal to the psionicistÆs level. — DS-WW p.89
+- ESP — PHBR5 §Telepathic Devotions (2) /3; PO-SP §Table 83: Wild Talents /18
+- Ethereal Traveler — DS-DK p.147
+- Expansion — PHBR5 §Psychometabolic Devotions (2) /4
+- fall unconscious for 2d6 turns. — DS-WW p.92
+- False Sensory Input — PHBR5 §Telepathic Devotions (2) /3
+- Fate Link — PHBR5 §Telepathic Sciences (2)
+- Feel Light — PHBR5 §Clairsentient Devotions (2) /1
+- Feel Moisture — DS-DK p.139
+- Feel Sound — PHBR5 §Clairsentient Devotions (2) /1; PO-SP §Table 83: Wild Talents /4
+- Fighting Trance — DS-WW p.91
+- Flesh Armor — PHBR5 §Psychometabolic Devotions (2) /4
+- Focus Forgiveness — DS-DK p.150
+- for levitation in her own creeping time frame. — DS-WW p.85
+- for what he really is. — DS-DK p.144
+- Forced Symmetry — DS-DK p.144
+- format. — DS-WW p.65
+- from any successful attack. — DS-WW p.82
+- Gargantuan | 8 — DS-DK p.153
+- Ghost Writing — DS-DK p.142
+- Gird — PHBR5 §Metapsionic Devotions
+- going. — DS-WW p.80
+- Graft Weapon — PHBR5 §Psychometabolic Devotions (2) /5
+- H i v e m i n d — DS-DK p.153
+- Hallucination — DS-WW p.86
+- Hear Light — PHBR5 §Clairsentient Devotions (2) /1
+- Heightened Senses — PHBR5 §Psychometabolic Devotions (2) /5; PO-SP §Table 83: Wild Talents /12
+- hours. — DS-WW p.68
+- how long the power is maintained. — DS-WW p.72
+- however. — DS-WW p.71
+- I n t - 1 — DS-DK p.152
+- I n t - 2 — DS-DK p.139; DS-DK p.140; DS-DK p.144; DS-DK p.151
+- I n t - 3 — DS-DK p.142
+- Id Insinuation — PHBR5 §Telepathic Devotions (2) /4
+- Identity Penetration — PHBR5 §Telepathic Devotions (2) /4
+- Immovability — PHBR5 §Psychometabolic Devotions (2) /5
+- Impossible Task — DS-DK p.151
+- Incarnation Awareness — PHBR5 §Telepathic Devotions (2) /4
+- Inertial Barrier — PHBR5 §Psychokinetic Devotions (2) /3; PO-SP §Table 83: Wild Talents /8
+- Inflict Pain — PHBR5 §Telepathic Devotions (2) /4; PO-SP §Table 83: Wild Talents /18
+- Information Gained — DS-WW p.67
+- information that he believes is accurate. — DS-DK p.140
+- Initial Cost: | 4 — DS-WW p.68
+- Initial Cost: | 5 — DS-DK p.139
+- Insect Mind — DS-DK p.151
+- Int — DS-DK p.143; DS-DK p.144; DS-TYR p.63; DS-WW p.72; DS-WW p.85; PHBR5 §Clairsentient Devotions (2) /1 (+8 more)
+- Int +1 — DS-WW p.81; PHBR5 §Psychoportive Devotions (2) /2
+- Int - (2 x # spliced) — PHBR5 §Metapsionic Devotions /5
+- Int -1 — PHBR5 §Psychoportive Sciences (2)
+- Int -2 — DS-WW p.74; PHBR5 §Psychoportive Sciences (2) /2
+- Int -3 — DS-WW p.74; PHBR5 §Clairsentient Devotions (2) /2; PHBR5 §Metapsionic Devotions; PHBR5 §Psychokinetic Devotions (2); PHBR5 §Psychokinetic Devotions (2) /4
+- Int -4 — DS-WW p.83; DS-WW p.88; PHBR5 §Clairsentient Devotions (2); PHBR5 §Metapsionic Sciences; PHBR5 §Psychokinetic Sciences (2)
+- Int -5 — PHBR5 §Psychokinetic Devotions (2) /2; PHBR5 §Psychokinetic Sciences (2) /1
+- Int –1 — PHBR5 §Telepathic Devotions (2) /9
+- Int –2 — PHBR5 §Telepathic Devotions (2) /6; PHBR5 §Telepathic Devotions (2) /7
+- Int –3 — PHBR5 §Telepathic Devotions (2) /3; PHBR5 §Telepathic Devotions (2) /8
+- Int –4 — PHBR5 §Psychoportive Sciences (2) /1; PHBR5 §Telepathic Devotions (2) /10
+- Int –5 — PHBR5 §Telepathic Devotions (2) /6; PHBR5 §Telepathic Sciences (2) /2
+- Int –6 — PHBR5 §Telepathic Sciences (2) /1
+- Intellect Fortress — PHBR5 §Telepathic Devotions (2) /5
+- Intensify — PHBR5 §Metapsionic Devotions /1
+- Interplanetary — DS-WW p.80
+- Invincible Foes — PHBR5 §Telepathic Devotions (2) /5
+- Invisibility — PHBR5 §Telepathic Devotions (2) /5; PO-SP §Table 83: Wild Talents /18
+- Iron Will — DS-WW p.91
+- Iron Will | 20: The power falls to activate. — DS-WW p.91
+- is probably stuck for quite some time. — DS-WW p.73
+- Kinetic Control — DS-WW p.69
+- know before he can learn this power. — DS-WW p.65
+- Know Course — DS-WW p.68
+- Know Direction — PHBR5 §Clairsentient Devotions (2) /1
+- Know Location — PHBR5 §Clairsentient Devotions (2) /2; PO-SP §Table 83: Wild Talents /4
+- Lend Health — PHBR5 §Psychometabolic Devotions (2) /6
+- Levitation — PHBR5 §Psychokinetic Devotions (2) /4
+- Life Detection — PHBR5 §Telepathic Devotions (2) /6; PO-SP §Table 83: Wild Talents /19
+- Life Draining — PHBR5 §Psychometabolic Sciences (2) /1
+- MAC: 7 — PO-SP §Table 83: Wild Talents /10
+- Magnify — PHBR5 §Metapsionic Devotions /1
+- maintained. — DS-WW p.91
+- Maintenance Cost: | 0 — DS-DK p.141
+- Maintenance Cost: | 3/ roun d — DS-DK p.146
+- Maintenance Cost: | 4/round | the Ethereal Plane. — DS-WW p.82
+- Maintenance Cost: | 4/round/creature — DS-WW p.88
+- Martial Trance — PHBR5 §Metapsionic Devotions /2; PO-SP §Table 83: Wild Talents /5
+- Mass Domination — PHBR5 §Telepathic Sciences (2) /1
+- Mass Manipulation — DS-WW p.73
+- Megakinesis (High Science) — DS-WW p.71
+- Mental Barrier — PHBR5 §Telepathic Devotions (2) /6
+- metal items he has on him. — DS-WW p.74
+- Metamorphosis — PHBR5 §Psychometabolic Sciences (2) /2; PO-SP §Table 83: Wild Talents /10
+- metamorphosisé body weaponry — DS-WW p.74
+- Mind Bar — PHBR5 §Telepathic Devotions (2) /6
+- Mind Blank — PHBR5 §Telepathic Devotions (2) /7
+- Mind Over Body — PHBR5 §Psychometabolic Devotions (2) /6
+- Mind Thrust — PHBR5 §Telepathic Devotions (2) /7
+- Mindflame — DS-WW p.87
+- Mindlink — PHBR5 §Telepathic Sciences (2) /1; PO-SP §Table 83: Wild Talents /16
+- mindlink. contact — DS-WW p.87
+- mindlinké contacté false sensory input — DS-WW p.86
+- Mindwipe — PHBR5 §Telepathic Sciences (2) /1
+- Molecular Agitation — PHBR5 §Psychokinetic Devotions (2) /4; PO-SP §Table 83: Wild Talents /8
+- Molecular Manipulation — PHBR5 §Psychokinetic Devotions (2) /4; PO-SP §Table 83: Wild Talents /9
+- Molecular Rearrangement — PHBR5 §Psychokinetic Sciences (2) /1
+- Momentum Theft — DS-WW p.74
+- moving stay where they were. — DS-WW p.82
+- must spend a full hour alone with the subject (or — DS-DK p.139
+- Mysterious Traveler — DS-DK p.151
+- Nerve Manipulation — DS-WW p.75
+- none — DS-WW p.66; DS-WW p.68; DS-WW p.69; DS-WW p.76; DS-WW p.77; DS-WW p.88
+- normal. — DS-WW p.83
+- not apply), bone dagger +2, bone dagger, — DS-MON-PB sheet-32
+- Object Reading — PHBR5 §Clairsentient Sciences (2) /1; PO-SP §Table 83: Wild Talents /3
+- occurs. — DS-WW p.72
+- of the round. — DS-WW p.81
+- one object — DS-WW p.82
+- only been to Tyr before. — DS-WW p.68
+- Opposite Reaction — DS-DK p.142
+- Outer Plane. — DS-WW p.89
+- own shadow to shadow walk. — DS-WW p.83
+- P h a s e — DS-WW p.82
+- Passive Contact — DS-WW p.88
+- permanently burns out his megakinesis power. — DS-WW p.71
+- Phase — PO-SP §Table 83: Wild Talents /15
+- Pheromone Discharge — DS-DK p.144
+- Phobia Amplification — PHBR5 §Telepathic Devotions (2) /7
+- Planar Transportation (High Science) — DS-WW p.78
+- Plant Mind — DS-WW p.88
+- Pocket Dimension — DS-WW p.83
+- Poison Sense — PHBR5 §Clairsentient Devotions (2) /2; PO-SP §Table 83: Wild Talents /5
+- Poison Simulation — DS-WW p.76
+- Post-Hypnotic Suggestion — PHBR5 §Telepathic Devotions (2) /8
+- Power Score - Infravision is also gained. — PHBR5 §Clairsentient Devotions (2)
+- Power Score: | Con | -1 | Prerequisite: | teleport — DS-DK p.142
+- Power Score: | Con | -2 — DS-DK p.146
+- Power Score: | Con | -2 | Preparation Time: | 0 — DS-DK p.147
+- Power Score: | Wis | -4 — DS-DK p.147
+- power. — DS-WW p.77
+- Precognition — PHBR5 §Clairsentient Sciences (2) /2
+- Preparation Time: | 0 — DS-DK p.140; DS-DK p.142; DS-DK p.149; DS-DK p.151; DS-DK p.152; DS-WW p.68 (+2 more)
+- Preparation Time: | 0 | own shadow to shadow walk. — DS-WW p.83
+- Preparation | Time: | 0 | Prerequisite: | none — DS-DK p.139
+- Probability Travel — PHBR5 §Psychoportive Sciences (2)
+- Probe — PHBR5 §Telepathic Sciences (2) /2; PO-SP §Table 83: Wild Talents /16
+- Project Force — PHBR5 §Psychokinetic Sciences (2) /1; PO-SP §Table 83: Wild Talents /6
+- Prolong — PHBR5 §Metapsionic Devotions /2
+- Psionic Blast — PHBR5 §Telepathic Sciences (2) /2
+- Psionic Inflation — PHBR5 §Metapsionic Devotions /2
+- Psionic Powers” for more details. — PO-SP §Table 83: Wild Talents /1
+- Psionic Residue — DS-DK p.153
+- Psionic Sense — PHBR5 §Metapsionic Devotions /2; PO-SP §Table 83: Wild Talents /5
+- Psionic Vampirism — DS-WW p.92
+- psionicist maintains the power. — DS-WW p.88
+- psionicist takes 4d4 points of damage. — DS-DK p.147
+- psionicist. — DS-WW p.86
+- psychic blade. — DS-WW p.92
+- Psychic Clone — PHBR5 §Metapsionic Sciences /1
+- Psychic Crush — PHBR5 §Telepathic Devotions (2) /8
+- Psychic Drain — PHBR5 §Metapsionic Devotions /3
+- Psychic Impersonation — PHBR5 §Telepathic Devotions (2) /8
+- Psychic Messenger — PHBR5 §Telepathic Devotions (2) /9
+- Psychic Surgery — PHBR5 §Metapsionic Sciences /1; PO-SP §Table 83: Wild Talents /17
+- Radial Navigation — PHBR5 §Clairsentient Devotions (2) /2
+- Range: | 0 — DS-DK p.147; DS-DK p.151; DS-WW p.77
+- Range: | 10 yards — DS-WW p.73
+- Range: | 60 yards — DS-DK p.153
+- Receptacle — PHBR5 §Metapsionic Devotions /3
+- Regenerate — DS-WW p.76
+- repelled by magnetism. — DS-WW p.73
+- Reptile Mind — DS-DK p.152
+- Repugnance — PHBR5 §Telepathic Devotions (2) /9
+- Retrospection — PHBR5 §Metapsionic Devotions /4
+- Return Flight — DS-DK p.146
+- Rigidity — DS-DK p.146
+- road back. — DS-WW p.80
+- Safe Path — DS-WW p.68
+- secret doors. — DS-WW p.67
+- See Sound — PHBR5 §Clairsentient Devotions (2) /3; PO-SP §Table 83: Wild Talents /5
+- Send Thoughts — PHBR5 §Telepathic Devotions (2) /9; PO-SP §Table 83: Wild Talents /19
+- Sensitivity to Observation — DS-WW p.69
+- Sensitivity to Psychic Impressions — PHBR5 §Clairsentient Sciences (2) /2
+- Seven. — DS-WW p.65; DS-WW p.87
+- Shadow Walk — DS-WW p.83
+- shadow walking. — DS-WW p.85
+- Shadow-form — PHBR5 §Psychometabolic Sciences (2) /2
+- Shadowform — PO-SP §Table 83: Wild Talents /10
+- Share Strength — PHBR5 §Psychometabolic Devotions (2) /7
+- should be counted downward from 19. — DS-WW p.65
+- Sight Link — PHBR5 §Telepathic Devotions (2) /10; PO-SP §Table 83: Wild Talents /19
+- Soften — PHBR5 §Psychokinetic Devotions (2) /5
+- Sound Link — PHBR5 §Telepathic Devotions (2) /10
+- spirit sense — DS-WW p.66
+- Spirit Sense — PHBR5 §Clairsentient Devotions (2) /3
+- Splice — PHBR5 §Metapsionic Devotions /4
+- Split Personality — PHBR5 §Metapsionic Sciences /2
+- Stasis Field — PHBR5 §Metapsionic Devotions /5
+- Static Discharge — DS-WW p.74
+- Strength of the Land — DS-DK p.147
+- subject to find out whatÆs going on. — DS-WW p.88
+- Subjective Reality — DS-WW p.89
+- Summon Planar Creature — PHBR5 §Psychoportive Sciences (2) /1; PO-SP §Table 83: Wild Talents /12
+- Superior Invisibility — PHBR5 §Telepathic Sciences (2) /2
+- Suspend Animation — PHBR5 §Psychometabolic Devotions (2) /7
+- Switch Personality — PHBR5 §Telepathic Sciences (2) /2
+- Synaptic Static — PHBR5 §Telepathic Devotions (2) /10
+- Taste Link — PHBR5 §Telepathic Devotions (2) /10
+- Telekinesis — PHBR5 §Psychokinetic Sciences (2) /2; PO-SP §Table 83: Wild Talents /6
+- Telekinetic Flight — DS-WW p.72
+- Telempathic Projection — PHBR5 §Telepathic Devotions (2) /11
+- Teleport — PHBR5 §Psychoportive Sciences (2) /1
+- Teleport Lock — DS-WW p.84
+- Teleport Object — DS-DK p.142
+- teleport object — DS-WW p.83
+- Teleport Other — PHBR5 §Psychoportive Sciences (2) /2
+- Teleport Trace (New Psychoportive Devotion) — DS-TYR p.63
+- Teleport Trigger — PHBR5 §Psychoportive Devotions (2) /2; PO-SP §Table 83: Wild Talents /15
+- that everything is illusionary for 3d6 turns. — DS-WW p.67
+- that indicated by the power check result. — DS-WW p.75
+- that something is coming. — DS-WW p.69
+- that the psionicist knows how to create. — DS-WW p.76
+- the duration of cognitive trance. — DS-WW p.90
+- the Ethereal Plane. — DS-WW p.82
+- the following round to initiate it. — DS-WW p.91
+- the plane whose energy she was trying to tap. — DS-WW p.79
+- The power correctly identifies the — DS-DK p.152
+- the trance. — DS-WW p.90
+- then ceasing to maintain, the power. — DS-WW p.83
+- this power as one of his psychokinetic sciences. — DS-WW p.71
+- Thought Shield — PHBR5 §Telepathic Devotions (2) /11
+- Time Dilation — DS-WW p.85
+- Time Shift — PHBR5 §Psychoportive Devotions (2) /2
+- Time/Space Anchor — PHBR5 §Psychoportive Devotions (2) /3
+- to drop boulders on the heads of oneÆs opponents. — DS-WW p.84
+- touch — DS-PAA p.108
+- Tower of Iron Will — PHBR5 §Telepathic Sciences (2) /3
+- Trail of Destruction — DS-DK p.140
+- transpose. — DS-WW p.78
+- True Sight — DS-WW p.67
+- True Sight | 8+ | Method of death — DS-WW p.67
+- True Worship — DS-DK p.152
+- Truthear — PHBR5 §Telepathic Devotions (2) /11
+- turns. — DS-WW p.73
+- TW = Tower of Iron Will — MM p.4
+- Ultrablast — PHBR5 §Metapsionic Sciences /2
+- unaffected. — DS-WW p.76
+- victim. — DS-WW p.92
+- W i s - 1 — DS-DK p.141; DS-DK p.149; DS-DK p.151; DS-DK p.152; DS-DK p.153
+- W i s - 2 — DS-DK p.142
+- W i s - 3 — DS-DK p.139; DS-DK p.149; DS-DK p.153
+- WatcherÆs Ward — DS-WW p.69
+- Weather Prediction — DS-DK p.140
+- Wild Talent: Dimensional Door — DS-MON-PB sheet-29
+- Wild Talent: Domination — DS-MON-PB sheet-31
+- Wild Talent: Ectoplasmic Form — DS-MON-PB sheet-30
+- Wild Talent: Empathy — DS-MON-PB sheet-32
+- Wis — DS-WW p.83; DS-WW p.91; PHBR5 §Clairsentient Devotions (2) /2; PHBR5 §Metapsionic Devotions; PHBR5 §Psychokinetic Devotions (2) /4; PHBR5 §Telepathic Devotions (2) (+5 more)
+- Wis   -4 — DS-DK p.147
+- Wis -1 — DS-WW p.82; DS-WW p.91; PHBR5 §Psychokinetic Devotions (2) /1
+- Wis -12 — PHBR5 §Metapsionic Sciences
+- Wis -2 — DS-DK p.140; PHBR5 §Telepathic Devotions (2) /11
+- Wis -3 — DS-DK p.150; PHBR5 §Clairsentient Devotions (2); PHBR5 §Clairsentient Devotions (2) /1; PHBR5 §Clairsentient Devotions (2) /3; PHBR5 §Clairsentient Sciences (2); PHBR5 §Metapsionic Devotions (+6 more)
+- Wis -4 — DS-WW p.67; DS-WW p.71; DS-WW p.72; PHBR5 §Clairsentient Sciences (2) /1; PHBR5 §Clairsentient Sciences (2) /2; PHBR5 §Metapsionic Devotions /4 (+5 more)
+- Wis -5 — DS-WW p.89; PHBR5 §Clairsentient Sciences (2); PHBR5 §Clairsentient Sciences (2) /1; PHBR5 §Clairsentient Sciences (2) /2; PHBR5 §Metapsionic Devotions /1; PHBR5 §Metapsionic Devotions /2 (+3 more)
+- Wis -6 — DS-WW p.87; PHBR5 §Metapsionic Devotions /3
+- Wis -8 — PHBR5 §Metapsionic Sciences /1
+- Wis –2 — PHBR5 §Telepathic Devotions (2) /6; PHBR5 §Telepathic Devotions (2) /7; PHBR5 §Telepathic Sciences (2) /3
+- Wis –3 — PHBR5 §Telepathic Devotions (2) /11; PHBR5 §Telepathic Devotions (2) /2; PHBR5 §Telepathic Devotions (2) /4; PHBR5 §Telepathic Devotions (2) /5
+- Wis –4 — PHBR5 §Telepathic Devotions (2); PHBR5 §Telepathic Devotions (2) /3; PHBR5 §Telepathic Devotions (2) /4; PHBR5 §Telepathic Devotions (2) /8; PHBR5 §Telepathic Sciences (2)
+- Wis –5 — PHBR5 §Telepathic Devotions (2) /9; PHBR5 §Telepathic Sciences (2) /1; PHBR5 §Telepathic Sciences (2) /2
+- Wis –6 — PHBR5 §Telepathic Sciences (2) /1
+- Wis –7 — PHBR5 §Telepathic Devotions (2) /7
+- with the bow or tumbling would not be. — DS-WW p.87
+- Wrench — PHBR5 §Metapsionic Devotions /6
