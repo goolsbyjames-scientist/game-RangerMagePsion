@@ -33,6 +33,8 @@ changes. Nothing here deletes play.
 6. **Fix references.** Grep the game's own files for `rules §` and point
    each at the right file (table rules §n, this game's rules, character
    rules §n). The sheet and `PLAYER/standing.md` usually carry a few.
+   From template 1.2, make `PLAYER/tactical.md` from the sheet (the
+   template's blank shows its shape).
 7. **Refresh the libraries if James wants** (each a choice, said in the
    change list): `bash tools/get-house-rules.sh`, `bash tools/get-supplement.sh`
    (now copies only the play set), `bash tools/get-supplement.sh maps`.

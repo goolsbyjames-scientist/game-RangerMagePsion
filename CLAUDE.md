@@ -26,14 +26,15 @@ errands, paperwork, rule debates or long talks.
 - Start: `bash tools/save.sh start` (READY means play). Then read
   `rules/rules.md`, `rules/table-rules.md`, `rules/house-rules.md` §1 (how
   a check is called), `GM-ONLY/state.md`, `GM-ONLY/board.md` and
-  `PLAYER/sheet.md`. Nothing else unless play needs it: Grep the rest by
-  heading or code.
+  `PLAYER/tactical.md`. Nothing else unless play needs it: Grep the rest by
+  heading or code (the full sheet, `PLAYER/sheet.md`, for gear, money, XP
+  or history).
 - Title the chat as `GAME.md` says (`set_session_title` in the cloud).
 - At the first file change put `IN PLAY: session <n>` as `state.md`'s first
   line. If a session starts and finds it, the last one never ended: tell
   James which scene was saved last, and ask before going on.
-- End: pay awards aloud (table rules §1); update the sheet,
-  `PLAYER/journal.md` (a few lines a scene) and `PLAYER/jobs.md`; overwrite
+- End: pay awards aloud (table rules §1); update the sheet and the
+  tactical sheet, `PLAYER/journal.md` (a few lines a scene) and `PLAYER/jobs.md`; overwrite
   `state.md` (the IN PLAY line goes); append one line to `GM-ONLY/log.md`
   ending `mix: explore / fight / talk` in tenths; save; say "Saved."
 - Every third session, show James the mix in one line. **About a third
@@ -148,6 +149,14 @@ several. Nothing else is built ahead.
 
 ## 5. Fights
 
+- **The tactical sheet** (`PLAYER/tactical.md`) is James's reference at
+  the table: what he needs in a fight and nothing else. The full sheet
+  keeps the record (history, XP, purchases, level-up notes); the tactical
+  sheet keeps only what's in play now. **Whenever a change to the sheet
+  touches anything on it** (an ability, hp, AC, a gear set, a weapon, a
+  power, a spell, a proficiency's number), change it in the same turn and
+  save them together. Where the two differ, the sheet wins: fix the
+  tactical sheet.
 - **Make them real.** Numbers, cover, ambush, ranged foes, casters,
   psionicists, foes who retreat, regroup and use the ground. A strong
   character means stronger opposition where he chooses to go, never dice
