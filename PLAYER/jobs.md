@@ -29,3 +29,11 @@ In the character's words, with the danger money where there is any.
   At the salvage stalls they say a scavenger was found speared out in the
   Burnt Yards, and his partner Darrik is selling something and won't go
   back.
+
+## Taken
+
+- **Red Furrow (House Khem), 3 Thaumast.** Took Omri's terms at our gate:
+  5 cp paid, 20 when the attacks are stopped (proof, not a carcass), 5 more
+  if someone taken comes home alive. Food, water, shade, loaned gear, and
+  Pok. Sili was taken yesterday afternoon from the lower bean row by the
+  new drain.

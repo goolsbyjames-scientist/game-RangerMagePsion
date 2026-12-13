@@ -17,7 +17,7 @@ play wins.
   client villages; one dependable well. Holding on, not rising.
 - **Lord Daro Varreth**: head of the house, Savia's father. Widower; his late
   human wife was Imra's mother.
-- **Saari Windwatcher**: Sky Singer elf (TR07), Savia's mother. Travels with
+- **Saari Windwatcher**: Sky Singer elf (TR07), Savia's mother; a ranger and the tribe's preserver (James, s1). The tribe knows; outsiders don't. Travels with
   the tribe; stays part of each year at the Varreth house.
 - **Imra Varreth**, 26: Savia's human half-sister; Chamber of Water templar,
   junior, posted to a city gate; a royal wife. Fond of Savia.
@@ -78,3 +78,7 @@ play wins.
 - **Saari** is with the tribe at Singers' Field for the bazaar. **Lord Daro** is at the city house.
 - **Omri** came to the Varreth gate at first light on 3 Thaumast (M04 Day 0) with the Khem guard **Pok**, asking for "Lord Daro's daughter, the tracker". Phalla woke Savia.
 - **Weather, 3 Thaumast**: a sandstorm off the open scrub from about midday for some six hours (Savia's weather sense reads it at dawn: brown haze low in the north-east).
+- Savia took Omri's contract as offered (5 cp advance paid at Red Furrow, 20 on a verified end, 5 for a taken worker home alive). Walked over with Omri and Pok; at the Khem compound (F1) about 07:15 Day 0.
+- **Pok** (Khem guard, 23; M04's Venn): warrior 1, hp 5, AC 7, THAC0 20, bone spear and hide shield, ML 9. Steady; green in the woods. Wants the hands back at work so the house stops blaming the guards. Won't go into a hole after the thing. Carries the loaned rope (50 ft), a spare water jar, cloth strips; Omri gave Savia a scratched sketch of the estate.
+- **Mera** was at the Khem compound gate when they arrived, waiting since dark; she says Sili carries a small clay flask with a reed stopper.
+- Omri's ledger, told on the walk: A1 Lira bitten, bean rows near the scrub, 12 days ago; A2 Tesh dragged off at the lower rice ditch crossing, 9 days; A3 Barek killed at the cotton cut bank, body recovered, 6 days; A4 Orren taken from the upper bean margin, lost at the hard channel, 3 days; A5 Sili, lower bean row by the new drain, yesterday mid-afternoon. All by day, each worker alone or at a gang's edge.

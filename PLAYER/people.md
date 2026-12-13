@@ -9,7 +9,8 @@ that reaches her. Written at the build, 13 Dec 2026.
   house with millet and barley land on the northern Verdant Belt, at the
   edge of the Crescent Forest. The house lives by its fields, its client
   villages and its one dependable well.
-- **Saari Windwatcher**, her mother: a Sky Singer elf. She comes and goes
+- **Saari Windwatcher**, her mother: a Sky Singer elf, a ranger and the
+  tribe's preserver. She comes and goes
   with the tribe, and stays at the Varreth house for part of each year.
 - **Imra Varreth**, 26, her human half-sister (her father's daughter by his
   late wife): a templar of the Chamber of Water, which runs the city's trade

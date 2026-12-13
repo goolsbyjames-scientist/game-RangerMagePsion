@@ -9,8 +9,8 @@ good or neutral). Built 13 Dec 2026; the rolls are in `generation.md`.
 
 The daughter of **Lord Daro Varreth**, whose small noble house holds millet
 and barley land on the northern Verdant Belt, at the edge of the Crescent
-Forest. Her mother, **Saari Windwatcher**, is a Sky Singer: an elf of the
-trading tribe that passes through the Belt each season and keeps a bazaar
+Forest. Her mother, **Saari Windwatcher**, is a Sky Singer, a ranger and the
+tribe's preserver: an elf of the trading tribe that passes through the Belt each season and keeps a bazaar
 at Singers' Field outside Nibenay. Savia grew up in both: in the stone house
 among the fields, and on the road with her mother's people. She keeps a room at
 **Chamkar Varreth**, the family's walled compound village out on the Belt,
@@ -262,7 +262,7 @@ of the PHB price; bone weapons 30% of the metal price (DS-RULES p.51).
 | Charcoal and scraped hides for maps | 5 bits | 1 lb |
 | Spellbook, a planting almanac | (her own) | 3 lb |
 
-**Money: 14 cp 9 bits.**
+**Money: 19 cp 9 bits** (5 cp advance from Omri, Red Furrow, 3 Thaumast).
 
 ## Gear sets
 

@@ -99,3 +99,9 @@ Move Silently and Hiding: −4 off familiar ground; the GM rolls them.
 | Casting | the road set, leather off | 6 | yes |
 
 All protected from heat. 2 waterskins on the road.
+
+## Companions
+
+| Who | Class, hp, AC | Attacks | Good at | Wants | Won't |
+|---|---|---|---|---|---|
+| **Pok**, Khem guard, 23 (on loan for the Red Furrow job) | warrior 1 · hp 5 · AC 7 | bone spear, THAC0 20; hide shield | steady, follows orders; carries the loaned rope, water jar, cloth | the hands back at work, so the house stops blaming the guards | crawl into a hole after the thing |
