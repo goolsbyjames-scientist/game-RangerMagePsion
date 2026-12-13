@@ -24,9 +24,17 @@ house rules, a table rule to the campaign template.
 | Date | Change |
 |---|---|
 | 13 Dec 2026 | Built from campaign template 1.1, house rules 1.4 (`2ndEd-HouseRules` 1ea210d) and supplements 88bcf73 (Nibenay play set; atlas renders with the Hill held). Character rules: a multi-class character starts at 2nd level in each class (`character.md`). |
+| 13 Dec 2026 | Animal Affinity: Dexterity adds to the animal's AC; the animal's hit points add to her own (James, at the build). |
 
 ---
 
 ## This game's rules
 
-None yet.
+- **Animal Affinity: armour class** (James, 13 Dec 2026). Taking the
+  animal's AC, she keeps her Dexterity bonus on top of it (PHBR5 p.50 says
+  only "the animal's armor class"). No armour or shield adds.
+- **Animal Affinity: hit points** (James, 13 Dec 2026). Taking the animal's
+  hit points adds them to her own instead of replacing them. They are rolled
+  once, at the build, and fixed. Damage comes off the added points first;
+  when the power ends, any left are gone, and damage already taken past
+  them stays.

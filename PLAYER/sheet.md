@@ -1,24 +1,264 @@
-# [Character's name]
+# Savia Varreth
 
-Made at the build (`rules/character.md`); every roll is in `generation.md`.
+A **half-elf woman of 20**: **ranger 2** (Explorer, PHBR11) / **preserver 2**
+(restorationist, DS-DP p.59) / **psionicist 2** (tribal psionicist, DS-WW
+p.28). Alignment: neutral good (rangers are good, PHB p.40; restorationists
+good or neutral). Built 13 Dec 2026; the rolls are in `generation.md`.
 
-## Who he is
+## Who she is
+
+The daughter of **Lord Daro Varreth**, whose small noble house holds millet
+and barley land on the northern Verdant Belt, at the edge of the Crescent
+Forest. Her mother, **Saari Windwatcher**, is a Sky Singer: an elf of the
+trading tribe that passes through the Belt each season and keeps a bazaar
+at Singers' Field outside Nibenay. Savia grew up in both: in the stone house
+among the fields, and on the road with her mother's people.
+
+Her half-sister **Imra Varreth**, 26, human, is a templar of the **Chamber of
+Water** (trade and the gates), and so one of the Shadow King's wives. They
+get along: Imra is the family's foothold in the city. Her half-brother
+**Kesh Windwatcher**, 34, an elf, is her mother's son by a Sky Singer. He
+hates her: he blames her for their mother staying in the Belt, season after
+season, in a noble's house.
 
 ## Abilities
 
+| | Score | What it gives |
+|---|---|---|
+| Str | 19 | +3 to hit, +7 damage; carries 485 lb; bend bars 50% |
+| Dex | 18 | AC −4; missiles +2; reaction +2 |
+| Con | 18 | +4 hp a die (warrior); system shock 99% |
+| Int | 19 | immune to 1st-level illusions; learns a spell 95%; 8 bonus proficiency slots, 16 as an Explorer |
+| Wis | 17 | +3 saves against mind-affecting magic and psionics (table rules §8) |
+| Cha | 17 | reaction +6; loyalty +3 |
+
++10% XP in all three classes (table rules §1). Half-elf (DS-RULES pp.3–4):
+infravision 60 ft; gains Survival free at 3rd level.
+
 ## Levels and combat
 
-## Psionics
+| Class | Level | XP | Next |
+|---|---|---|---|
+| Ranger (Explorer) | 2 | 2,500 | 4,500 |
+| Preserver (restorationist) | 2 | 2,500 | 5,000 |
+| Psionicist (tribal) | 2 | 2,500 | 4,400 |
+
+XP is split three ways (table rules §1).
+
+- **hp 14.** Rolled openly (multi-class, PHB p.61).
+- **THAC0 19** (ranger 2). Melee +3 to hit, +7 damage. Thrown weapons +5 to
+  hit (Str +3, Dex +2), +7 damage. Slings +2 to hit, +7 damage. Bows get Dex
+  +2 only, unless made for her Strength.
+- **AC 4** in leather (8, Dex −4); **AC 6** without armour.
+- **Saves** (the best of warrior 2, wizard 2 and psionicist 2): paralysis,
+  poison or death 13 · rod, staff or wand 11 · petrification or polymorph
+  10 · breath 15 · spell 12. +3 against mind-affecting magic and psionics
+  (Wis 17); +2 more against enchantment and charm (psionicist).
+- **MV 12.**
+
+## Psionics: 263 PSPs
+
+- **PSPs 263:** 43 as a psionicist (Wis 17: 24, +4 Int, +3 Con; +12 at 2nd
+  level; PHBR5 Table 5) and 220 from her tribal wild talent (DS-WW p.28).
+  +12 a level.
+- **Disciplines:** psychometabolism (primary), psychoportation. In no other
+  discipline may she know as many sciences or devotions as in her primary;
+  in each discipline, at least twice as many devotions as sciences (PHBR5).
+- A natural 20 on a power check fails, costs half, and brings the book's
+  ill effect for a 20 (house rules §5).
+
+**Her own powers** (psionicist 2: 1 science, 5 devotions, 1 defence)
+
+| Power | Kind | Score | Cost | Source |
+|---|---|---|---|---|
+| **Animal Affinity:** razorwing | science, psychometabolism | Con −4 = 14 | 15, then 4 a round; switching attribute costs 15 again | PHBR5 p.50; DS-WW p.45 |
+| **Cell Adjustment** | devotion, psychometabolism | Con −3 = 15 | 5, then up to 20 a round | PHBR5 p.57 |
+| **Biofeedback** | devotion, psychometabolism | Con −2 = 16 | 6, then 3 a round | PHBR5 p.55 |
+| **Adrenaline Control** | devotion, psychometabolism | Con −3 = 15 | 8, then 4 a round | PHBR5 p.54 |
+| **Time Shift** | devotion, psychoportation | Int 19 / 17 / 13 for 1 / 2 / 3 rounds | 16 | PHBR5 p.72 |
+| **Dimensional Door** | devotion, psychoportation | Con −1 = 17 (−1 to −12 past 50 yd) | 4, then 2 a round | PHBR5 p.69 |
+| **Mind Blank** | defence mode | Wis −7 = 10 | 0 | PHBR5 p.88 |
+
+**Her wild talent** (rolled; doesn't count against her slots)
+
+| Power | Kind | Score | Cost | Source |
+|---|---|---|---|---|
+| **Telempathic Projection** | science, telepathy | Wis −2 = 15 | contact, then 4 a round | PHBR5 p.92 |
+| *with it:* Mindlink | science, telepathy | Wis −5 = 12 | contact, then 8 a round | PHBR5 |
+| *with it:* Contact | devotion, telepathy | Wis 17 (by range, life order, resistance) | 3 / 8 / 13 / 18 by target level, then 1 a round | PHBR5 |
+| **Shadow Walk** | devotion, psychoportation | Con +1 = 19 | 9 (18 to an unseen shadow) | DS-WW p.83 |
+| **Planar Transposition** | science, psychoportation | Int −4 = 15 (−1 per extra cube) | 65 (inner, ethereal, astral) or 130 (outer), then 1 a turn | DS-WW p.78 |
+| *with it:* Summon Planar Energies | science, psychoportation | Int 19 to 15 by plane | 32 | DS-WW p.78 |
+| *with it:* Summon Planar Creature | science, psychoportation | Int −4 = 15 | 45 (astral, ethereal) or 90 (inner, outer) | PHBR5 p.66 |
+| *with it:* Teleport | science, psychoportation | Int +1 to −6 by distance | 10 and up by distance | PHBR5 p.67 |
+
+- **Animal Affinity (razorwing; d20 rolled 12):** while she keeps it up she
+  takes **one** of the razorwing's attributes at a time, and her body
+  changes to fit it:
+  - **flight:** fly 30 (B) or glide 24, on bone-edged wings;
+  - **attacks:** wing 2d4+7 / wing 2d4+7 / bite 1d4+7 at her own THAC0 with
+    Strength (16 in effect), in place of her weapon attacks (table rules
+    §8). Only one wing strikes a man-sized foe; both strike a large one.
+    Wing hits that come with surprise do double damage;
+  - **AC 3** while flying, 6 hovering or on the ground, with her Dexterity
+    on top: **AC −1** flying, **AC 2** otherwise (this game's rules);
+  - **hit points:** +8 on top of her own, taken off first (this game's
+    rules);
+  - **ambush:** foes take −2 on surprise rolls against her;
+  - (its THAC0 17 is worse than her own.)
+- **Cell Adjustment:** by touch, cures a nonmagical disease for 5 PSPs, or
+  heals up to 4 points a round at 5 PSPs a point.
+- **Biofeedback:** −2 damage from each physical blow and AC one better while
+  maintained.
+- **Adrenaline Control:** 1d6 points to divide among Str, Dex and Con, with
+  the normal bonuses, while maintained.
+- **Time Shift:** steps up to three rounds into the future, unseen and
+  untouched; she comes back where she likes nearby, with +4 on an attack.
+- **Dimensional Door:** two linked man-sized doors up to 50 yards apart;
+  whoever steps through one comes out the other, dazed for a round.
+- **Telempathic Projection:** shifts the mood of contacted minds within 10
+  yards, a step at a time.
+- **Shadow Walk:** steps into a shadow bigger than she is and out of any
+  other within 1,000 yards, with her gear.
+- **Teleport:** herself and what she carries to a place she knows well, at
+  any distance; dearer and harder the farther.
+- **Summon Planar Energies:** calls fire, a heat ray, lava, lightning,
+  dehydration, cold, or positive or negative energy from another plane on a
+  foe; save for half.
+- **Summon Planar Creature:** fetches a random creature from a chosen plane
+  to within 200 yards. She has no control over it.
+- **Planar Transposition:** swaps a 30-ft cube of this world for a piece of
+  another plane while maintained.
+
+## Spells: preserver 2
+
+- **Two 1st-level spells a day.** No spell in armour of any kind (PHB).
+- She draws life from plants to cast (DS-RULES). As a restorationist she
+  takes from any one place only once a day, and only when she casts; she
+  never says she is a wizard, only that she knows plants and growing.
+- **Spellbook** (DMG p.41, the GM's choice: read magic, detect magic and
+  four more), kept as a planting almanac:
+
+| Spell | What it does here | Source |
+|---|---|---|
+| **Read Magic** | reads magical writing | PHB |
+| **Detect Magic** | sees magic within 60 ft for 2 rounds a level | PHB |
+| **Shield** | stops magic missiles; AC 2 against hurled weapons, 3 against small missiles, 4 against the rest; +1 on saves against attacks from the front | PHB |
+| **Sleep** | 2d4 Hit Dice of creatures fall asleep, the weakest first (4+3 HD at most) | PHB |
+| **Magic Missile** | one missile, 1d4+1, never misses (two at 3rd level) | PHB |
+| **Gardener's Touch** | makes the growth on a patch of ground one step more fertile | DS-DP p.66 |
 
 ## Class abilities
 
+- **Ranger:** tracking (17); **Move Silently** and **Hiding** as proficiencies
+  (house rules §1), in studded leather or lighter: **18** and **19** in
+  leather, **20** and **20** with no armour (Dex 18; half-elf +1 Hiding;
+  armour /5). Full on familiar ground (her Survival terrains and home
+  ground), −4 elsewhere; Hiding needs something to hide in or behind. The
+  GM rolls both in secret. Two weapons at once in studded leather or
+  lighter, with no penalty. Species enemy **gith** (+4 to hit them; −4 on
+  reaction rolls with them). Priest spells from 8th level.
+- **Explorer:** Survival in four terrains, one more each ranger level
+  (house rules §2); *Find the Path* once a week (a day's guidance toward an
+  outdoor place she has a clue, map or research about); *Culture Sense*
+  once a week (touch a member of a tribe or village; they save vs. spells,
+  and on a failure she learns their laws and customs, and gets +1 on
+  reactions with them). Can learn twice the usual languages.
+- **Explorer's hindrances:** limited animal empathy (a wild animal saves at
+  +2; tame animals need a Wisdom check); at most two followers; she never
+  builds a fortress.
+- **Tribal psionicist:** her wild talent above. Defence modes after Mind
+  Blank are bought with devotion or science slots, under the usual limits.
+  Started with only what a tribe gives (below).
+- **Restorationist:** never uses anything made of wood (bone staves; a bone
+  garden hoe, 1d4, if she learns it). Bonus Planetology.
+
 ## Proficiencies
+
+- **Weapons (4; warrior, the best of her classes):** horn short bow, dagger,
+  dart, sling. All four are on the Explorer's and the tribal kit's lists;
+  the horn bow counts as a short bow (James, at the build).
+- **Nonweapon (20 slots):** 4 (the best of her classes) and 16 for Int 19
+  doubled by the Explorer kit (house rules §2). The doubled 8 sit on the
+  Explorer's list.
+
+| Proficiency | Slots | Check |
+|---|---|---|
+| Cartography (Explorer, required) | 1 | Int −2 = 17 |
+| Reading/Writing (Explorer, required) | 1 | Int +1 = 20 |
+| Herbalism (Explorer) | 2 | Int −2 = 17 |
+| Direction Sense (Explorer) | 1 | Wis +1 = 18 |
+| Hunting (Explorer) | 1 | Wis −1 = 16 |
+| Foraging (Explorer) | 1 | Int −2 = 17 |
+| Language: Elven (Explorer) | 1 | Int = 19 |
+| Healing | 2 | Wis −2 = 15 |
+| Endurance | 2 | Con = 18 |
+| Animal Lore | 1 | Int = 19 |
+| Spellcraft | 1 | Int −2 = 17 |
+| Water Find | 1 | Int = 19 |
+| Agriculture | 1 | Int = 19 |
+| Bowyer/Fletcher | 1 | Dex −1 = 17 |
+| Heat Protection | 1 | Int −2 = 17 |
+| Alertness | 1 | Wis +1 = 18 |
+| Etiquette | 1 | Cha = 17 |
+
+- **Free:** Tracking (ranger; Wis 17); Survival (Explorer; Int 19) in
+  **forest, scrub plains, rocky badlands and stony barrens**, and her home
+  ground, the Varreth land and the forest edge; Weather Sense (tribal; Wis
+  −1 = 16); Fire-building (tribal; Wis −1 = 16); Planetology
+  (restorationist; Wis = 17); Move Silently and Hiding (ranger, above); the
+  common tongue. The tribal kit's free Survival adds nothing (house rules
+  §2), nor will the half-elf's at 3rd level.
+- **Checks** are graded by the task and the situation, the number said
+  before the roll (house rules §1). A natural 20 rerolls when the number is
+  20 or more (Reading/Writing).
+- **Languages:** the common tongue and Elven, spoken and written. She may
+  learn up to 16 (Explorer: twice the 8 for Int 19), one slot each.
 
 ## Weapons
 
+Non-metal weapons (DS-RULES pp.51–52): bone −1 damage and −1 to hit in
+melee; damage never below 1 before Strength. On a hit for the weapon's top
+damage, a 1 on d20 breaks it. Against gith, +4 to hit.
+
+| Weapon | To hit | Damage | Thrown or shot |
+|---|---|---|---|
+| Bone dagger | melee +2 | 1d4−1 (min 1) +7 | 2 a round, 10/20/30 yd, +5 |
+| Sling, 20 sling stones | shot +2 | 1d4 +7 | 1 a round, 50/100/200 yd |
+| Razorwing (Animal Affinity) | melee +3 | wing 2d4+7, bite 1d4+7 | in place of weapons |
+
+She has no bow yet. A horn short bow costs 75 cp, a dozen bone arrows and a
+quiver 18 cp 8 bits; one made for her Strength costs more, to order.
+
 ## Gear and money
+
+The tribal psionicist starts with only 3d4 × 15 cp, spent on tribal gear
+(DS-WW p.28): **4, 1, 1** = **90 cp**. Dark Sun prices: slings and bows 1%
+of the PHB price; bone weapons 30% of the metal price (DS-RULES p.51).
+
+| Item | Cost | Weight |
+|---|---|---|
+| Leather armour | 5 cp | 15 lb |
+| Bone dagger | 60 cp | ½ lb |
+| Sling, 20 sling stones | 1 bit | 10 lb |
+| Tribal dress: robe, headcloth, sandals | 1 cp | 2 lb |
+| 2 waterskins, a gallon each (full) | 1 cp 6 bits | 16 lb |
+| Backpack, small belt pouch, blanket | 3 cp 2 bits | 6 lb |
+| Rations, 1 week | 3 cp | 14 lb |
+| Fire kit (flint, obsidian striker, tinder) | 5 bits | ½ lb |
+| Seed pouch | 2 bits | ¼ lb |
+| Charcoal and scraped hides for maps | 5 bits | 1 lb |
+| Spellbook, a planting almanac | (her own) | 3 lb |
+
+**Money: 14 cp 9 bits.**
 
 ## Gear sets
 
-Up to four (city, road, fight, camp): what's worn and carried, AC, movement,
-and whether it counts as protected from heat (table rules §4).
+| Set | Worn and carried | AC | Spells | Heat |
+|---|---|---|---|---|
+| **City or camp** | robe, headcloth, sandals; dagger under the robe; pouch (blanket at night) | 6 | yes | protected |
+| **Road** | leather under the robe, headcloth; dagger, sling and stones; backpack with waterskins, rations, blanket, fire kit, seed pouch, hides and charcoal, spellbook | 4 | no | protected |
+| **Fight** | the road set, backpack dropped | 4 | no | protected |
+| **Casting** | the road set with the leather off (it rides in the pack) | 6 | yes | protected |
+
+MV 12 in every set (about 70 lb on the road with full skins; she carries 485).

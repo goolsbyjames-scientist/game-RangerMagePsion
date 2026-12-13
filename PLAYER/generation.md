@@ -54,7 +54,11 @@ One `python3` run, seed **2603902506**.
     **2** → 1 (minimum); plus three thirds of +4 = 4. **7**.
   - **14 hp.**
 - **Starting money**, 5d4 × 30 cp (warrior, the best of the three classes:
-  PHB p.89, DS-RULES p.51): **4, 2, 2, 2, 2** = **360 cp**.
+  PHB p.89, DS-RULES p.51): **4, 2, 2, 2, 2** = **360 cp**. *Set aside:*
+  the tribal psionicist kit starts with only 3d4 × 15 cp, spent on tribal
+  gear (DS-WW p.28), and a multi-class character takes every kit's
+  hindrances (house rules §2). Rolled openly in its place, seed
+  **62273088**: **4, 1, 1** = **90 cp**.
 - **Starting age**, 15 + 2d4 (half-elf, DS-RULES p.18): **4, 1**, so **20**.
 
 ## Tribal wild talent: from 1,000,000 rolls on DS-WW Tables I–VII (pp.94–95)
@@ -106,3 +110,7 @@ Power score Con −4 = 14. Cost 15, then 4 a round; one attribute at a time,
 and switching pays the 15 again with a new check (PHBR5 p.50). An attack
 taken from it uses her own THAC0 and Strength bonuses and replaces her
 weapon attacks that round (table rules §8).
+
+**The razorwing's hit points**, for when she takes that attribute: 4d8,
+rolled once and fixed (this game's rules: they add to her own). One
+`python3` run, seed **4191038821**: **2, 2, 1, 3** = **8**.

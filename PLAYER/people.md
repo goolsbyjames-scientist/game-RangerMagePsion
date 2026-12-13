@@ -1,4 +1,36 @@
-# Who the character knows, and where work comes from
+# Who Savia knows, and where work comes from
 
-What the character knows from where he grew up: his people, the places and
-the work that reaches him. Written when the character is built.
+What Savia knows from where she grew up: her people, the places and the work
+that reaches her. Written at the build, 13 Dec 2026.
+
+## Her family
+
+- **Lord Daro Varreth**, her father: head of House Varreth, a small noble
+  house with millet and barley land on the northern Verdant Belt, at the
+  edge of the Crescent Forest. The house lives by its fields, its client
+  villages and its one dependable well.
+- **Saari Windwatcher**, her mother: a Sky Singer elf. She comes and goes
+  with the tribe, and stays at the Varreth house for part of each year.
+- **Imra Varreth**, 26, her human half-sister (her father's daughter by his
+  late wife): a templar of the Chamber of Water, which runs the city's trade
+  and gates, and so one of the Shadow King's wives. Fond of Savia; the
+  family's voice in the city.
+- **Kesh Windwatcher**, 34, her elf half-brother (her mother's son by a Sky
+  Singer): hates her, and blames her for keeping their mother in a noble's
+  house.
+
+## Her mother's people: the Sky Singers
+
+Elven traders and guides who travel the roads around Nibenay. In the city
+they keep a seasonal bazaar at **Singers' Field**, and some live on the
+**Hill** among the Hill Children. Savia speaks their tongue and knows their
+ways; not all of them count a half-blood noble's daughter as one of theirs.
+
+## Where work comes from
+
+- The Varreth land: the fields, the forest edge, the client villages, and
+  whatever troubles them.
+- Imra, at the gates: what the Chamber of Water hears about roads, caravans
+  and the country.
+- The Sky Singers' bazaar and road talk: who needs a guide, what's been seen
+  on the routes.
