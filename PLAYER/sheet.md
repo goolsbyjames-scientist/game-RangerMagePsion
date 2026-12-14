@@ -238,7 +238,7 @@ damage, a 1 on d20 breaks it. Against gith, +4 to hit.
 
 | Weapon | To hit | Damage | Thrown or shot |
 |---|---|---|---|
-| Bone dagger | melee +2 | 1d4−1 (min 1) +7 | 2 a round, 10/20/30 yd, +5 |
+| Bone dagger (she has two) | melee +2 | 1d4−1 (min 1) +7 | 2 a round, 10/20/30 yd, +5 |
 | Sling, 20 sling stones | shot +2 | 1d4 +7 | 1 a round, 50/100/200 yd |
 | Razorwing (Animal Affinity) | melee +3 | wing 2d4+7, bite 1d4+7 | in place of weapons |
 
@@ -255,6 +255,8 @@ of the PHB price; bone weapons 30% of the metal price (DS-RULES p.51).
 |---|---|---|
 | Leather armour | 5 cp | 15 lb |
 | Bone dagger | 60 cp | ½ lb |
+| Second bone dagger: Keshani's belt knife, taken by the custom of the field (4 Thaumast) | — | ½ lb |
+| To hand in to Fire: Keshani's seal; her agafari-wood sword with obsidian teeth (wood: never used, her kit) | — | 3 lb |
 | Sling, 19 sling stones (one lies on the den crest) | 1 bit | 10 lb |
 | Tribal dress: robe (torn across the back by her wings, 4 Thaumast), headcloth, sandals | 1 cp | 2 lb |
 | 2 waterskins, a gallon each (one left with Sili at Chamkar Varreth) | 1 cp 6 bits | 16 lb |
@@ -276,7 +278,7 @@ four killed, and 2 cp a day with water for 3 and 4 Thaumast.
 | Set | Worn and carried | AC | Spells | Heat |
 |---|---|---|---|---|
 | **City or camp** | robe, headcloth, sandals; dagger under the robe; pouch (blanket at night) | 6 | yes | protected |
-| **Road** | leather under the robe, headcloth; dagger, sling and stones; backpack with waterskins, rations, blanket, fire kit, seed pouch, hides and charcoal, spellbook | 4 | no | protected |
+| **Road** | leather under the robe, headcloth; two daggers, sling and stones; backpack with waterskins, rations, blanket, fire kit, seed pouch, hides and charcoal, spellbook | 4 | no | protected |
 | **Fight** | the road set, backpack dropped | 4 | no | protected |
 | **Casting** | the road set with the leather off (it rides in the pack) | 6 | yes | protected |
 
