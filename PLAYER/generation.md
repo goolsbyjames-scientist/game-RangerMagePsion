@@ -114,3 +114,13 @@ weapon attacks that round (table rules §8).
 **The razorwing's hit points**, for when she takes that attribute: 4d8,
 rolled once and fixed (this game's rules: they add to her own). One
 `python3` run, seed **4191038821**: **2, 2, 1, 3** = **8**.
+
+## Level 3 in all three classes (night of 4/5 Thaumast, Varreth city house)
+
+Hit points (PHB p.61, as at 2nd level: each class's die ÷3, rounded down,
+at least 1, plus a third of Con's +4 each), one open `python3` run:
+ranger d10 **7** → 2; preserver d4 **3** → 1; psionicist d6 **1** → 1;
++4. **+8: 22 hp.** THAC0 18 (ranger 3). PSPs +12: 275. Spells: two 1st, one
+2nd. Tracking +1 (PHB, every three ranger levels); Move Silently and Hiding
++1 (house rules §1, every two levels in the class). Saves unchanged (the
+best of warrior 3, wizard 3, psionicist 3).

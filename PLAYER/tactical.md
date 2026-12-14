@@ -6,10 +6,10 @@ as any change to the sheet that touches it (CLAUDE.md section 5).
 
 ## At a glance
 
-- Half-elf ranger 2 / preserver 2 / psionicist 2. Neutral good.
-- **hp 14** (+8 as a razorwing) · **AC 4** in leather, **6** without
-  armour · **THAC0 19** · **MV 12** · infravision 60 ft.
-- **263 PSPs** · **2 spells a day** (none in armour) · Mind Blank always up.
+- Half-elf ranger 3 / preserver 3 / psionicist 3. Neutral good.
+- **hp 22** (+8 as a razorwing) · **AC 4** in leather, **6** without
+  armour · **THAC0 18** · **MV 12** · infravision 60 ft.
+- **275 PSPs** · **spells a day: two 1st, one 2nd** (none in armour) · Mind Blank always up.
 
 ## Abilities
 
@@ -62,9 +62,9 @@ polymorph **10** · breath **15** · spell **12**.
 | **Planar Transposition** | 15 | 65 / 130, +1/turn | swap a 30-ft cube with another plane |
 | **Mind Blank** | 10 | 0 | her only psionic defence |
 
-## Spells (2 a day; none in armour; taps a place once a day)
+## Spells (two 1st and one 2nd a day; none in armour; taps a place once a day)
 
-- **Magic Missile:** 1d4+1, never misses.
+- **Magic Missile:** two missiles, 1d4+1 each, never miss.
 - **Sleep:** 2d4 HD asleep, weakest first, up to 4+3 HD.
 - **Shield:** stops magic missiles; AC 2 vs hurled, 3 vs small missiles, 4
   vs the rest; +1 saves vs frontal attacks.
@@ -74,8 +74,8 @@ polymorph **10** · breath **15** · spell **12**.
 
 | Check | | Check | |
 |---|---|---|---|
-| Tracking | 17 | Alertness | 18 |
-| Move Silently | 18 leather, 20 none | Hiding | 19 leather, 20 none |
+| Tracking | 18 | Alertness | 18 |
+| Move Silently | 19 leather, 21 none | Hiding | 20 leather, 21 none |
 | Survival (built places, forest, scrub plains, rocky badlands, home) | 19 | Direction Sense | 18 |
 | Somatic Concealment (GM rolls) | 17 | Herbalism | 17 |
 | Hunting | 16 | Ancient History: Green Age | 18 |

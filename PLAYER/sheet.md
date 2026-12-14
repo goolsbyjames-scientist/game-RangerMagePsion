@@ -1,7 +1,7 @@
 # Savia Varreth
 
-A **half-elf woman of 20**: **ranger 2** (Explorer, PHBR11) / **preserver 2**
-(restorationist, DS-DP p.59) / **psionicist 2** (tribal psionicist, DS-WW
+A **half-elf woman of 20**: **ranger 3** (Explorer, PHBR11) / **preserver 3**
+(restorationist, DS-DP p.59) / **psionicist 3** (tribal psionicist, DS-WW
 p.28). Alignment: neutral good (rangers are good, PHB p.40; restorationists
 good or neutral). Built 13 Dec 2026; the rolls are in `generation.md`.
 
@@ -41,17 +41,18 @@ infravision 60 ft; gains Survival free at 3rd level.
 
 | Class | Level | XP | Next |
 |---|---|---|---|
-| Ranger (Explorer) | 2 | 6,262 | 4,500 |
-| Preserver (restorationist) | 2 | 6,262 | 5,000 |
-| Psionicist (tribal) | 2 | 6,262 | 4,400 |
+| Ranger (Explorer) | 3 | 6,262 | 9,000 |
+| Preserver (restorationist) | 3 | 6,262 | 10,000 |
+| Psionicist (tribal) | 3 | 6,262 | 8,800 |
 
 XP is split three ways (table rules §1).
 
-**Level 3 in all three classes is due.** It lands the next time she sleeps a
-night somewhere safe (table rules §1); the level-up is done then.
+**Level 3 in all three classes** landed at the Varreth city house, the night
+of 4/5 Thaumast. Choices still open (James): one Survival terrain, one weapon
+slot, one nonweapon slot, one science and two devotions, one 2nd-level spell.
 
-- **hp 14.** Rolled openly (multi-class, PHB p.61).
-- **THAC0 19** (ranger 2). Melee +3 to hit, +7 damage. Thrown weapons +5 to
+- **hp 22.** Rolled openly (multi-class, PHB p.61; 3rd level +8, `generation.md`).
+- **THAC0 18** (ranger 3). Melee +3 to hit, +7 damage. Thrown weapons +5 to
   hit (Str +3, Dex +2), +7 damage. Slings +2 to hit, +7 damage. Bows get Dex
   +2 only, unless made for her Strength.
 - **AC 4** in leather (8, Dex −4); **AC 6** without armour.
@@ -61,11 +62,11 @@ night somewhere safe (table rules §1); the level-up is done then.
   (Wis 17); +2 more against enchantment and charm (psionicist).
 - **MV 12.**
 
-## Psionics: 263 PSPs
+## Psionics: 275 PSPs
 
-- **PSPs 263:** 43 as a psionicist (Wis 17: 24, +4 Int, +3 Con; +12 at 2nd
-  level; PHBR5 Table 5) and 220 from her tribal wild talent (DS-WW p.28).
-  +12 a level.
+- **PSPs 275:** 55 as a psionicist (Wis 17: 24, +4 Int, +3 Con; +12 at 2nd
+  level, +12 at 3rd; PHBR5 Table 5) and 220 from her tribal wild talent
+  (DS-WW p.28). +12 a level.
 - **Disciplines:** psychometabolism (primary), psychoportation. In no other
   discipline may she know as many sciences or devotions as in her primary;
   in each discipline, at least twice as many devotions as sciences (PHBR5).
@@ -143,9 +144,9 @@ night somewhere safe (table rules §1); the level-up is done then.
 - **Planar Transposition:** swaps a 30-ft cube of this world for a piece of
   another plane while maintained.
 
-## Spells: preserver 2
+## Spells: preserver 3
 
-- **Two 1st-level spells a day.** No spell in armour of any kind (PHB).
+- **Two 1st-level spells and one 2nd-level spell a day.** No spell in armour of any kind (PHB).
 - She draws life from plants to cast (DS-RULES). As a restorationist she
   takes from any one place only once a day, and only when she casts; she
   never says she is a wizard, only that she knows plants and growing.
@@ -158,15 +159,15 @@ night somewhere safe (table rules §1); the level-up is done then.
 | **Detect Magic** | sees magic within 60 ft for 2 rounds a level | PHB |
 | **Shield** | stops magic missiles; AC 2 against hurled weapons, 3 against small missiles, 4 against the rest; +1 on saves against attacks from the front | PHB |
 | **Sleep** | 2d4 Hit Dice of creatures fall asleep, the weakest first (4+3 HD at most) | PHB |
-| **Magic Missile** | one missile, 1d4+1, never misses (two at 3rd level) | PHB |
+| **Magic Missile** | two missiles, 1d4+1 each, never miss (three at 5th level) | PHB |
 | **Gardener's Touch** | makes the growth on a patch of ground one step more fertile | DS-DP p.66 |
 
 ## Class abilities
 
-- **Ranger:** tracking (17); **Move Silently** and **Hiding** as proficiencies
-  (house rules §1), in studded leather or lighter: **18** and **19** in
-  leather, **20** and **20** with no armour (Dex 18; half-elf +1 Hiding;
-  armour /5). Full on familiar ground (her Survival terrains and home
+- **Ranger:** tracking (18: +1 at 3rd level, PHB); **Move Silently** and
+  **Hiding** as proficiencies (house rules §1), in studded leather or
+  lighter: **19** and **20** in leather, **21** and **21** with no armour
+  (Dex 18; half-elf +1 Hiding; armour /5; +1 at ranger 3, house rules §1). Full on familiar ground (her Survival terrains and home
   ground), −4 elsewhere; Hiding needs something to hide in or behind. The
   GM rolls both in secret. Two weapons at once in studded leather or
   lighter, with no penalty. Species enemy **gith** (+4 to hit them; −4 on
@@ -216,7 +217,7 @@ night somewhere safe (table rules §1); the level-up is done then.
 | Alertness | 1 | Wis +1 = 18 |
 | Etiquette | 1 | Cha = 17 |
 
-- **Free:** Tracking (ranger; Wis 17); Survival (Explorer; Int 19) in
+- **Free:** Tracking (ranger; Wis 17, +1 at 3rd level = 18); Survival (Explorer; Int 19) in
   **built places, forest, scrub plains and rocky badlands**, and her home
   ground, the Varreth land and the forest edge; Weather Sense (tribal; Wis
   −1 = 16); Fire-building (tribal; Wis −1 = 16); Planetology
