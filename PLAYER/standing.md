@@ -10,6 +10,9 @@
 | Fire's forest depot | +1 known | the scout who killed the pack |
 | Fire's reconnaissance office (Vashara) | +1 known | brought in Keshani's seal and the true telling; one of Vashara's independent scouts |
 | Tesh's Rest (free hold, Elder Ostran) | +2 trusted | killed the id fiend that held the hold; healed its wounded; guest-right |
+| Khelvash (the ravine company's headman) | +1 known | her terms kept his people alive; she healed Duan and Joss in front of him |
+| The ravine company ("Hookleaf") | −1 wary | she killed their leader, their witch and a spearman, and walked through their walls |
+| Rath, Sopha and Duan | +2 trusted | brought out of the pen alive; Duan's leg saved |
 
 ## Changes
 
@@ -20,3 +23,6 @@
 | 4 Thaumast | Fire's forest depot | 0 → +1 | killed the pack Keshani hired her to find (+1 on reactions there, until Fire judges the hunt) |
 | 5 Thaumast | Fire's reconnaissance office (Vashara) | 0 → +1 | the hunt judged her way; Vashara's scout's token (+1 on reactions with Fire's scouts and patrols) |
 | 5 Thaumast | Tesh's Rest | 0 → +2 | killed the beast; every one of the sixteen still alive when she came lived (+2 on reactions there) |
+| 7 Thaumast | Khelvash | 0 → +1 | the deal kept: three handed over, her word given (+1 on reactions with him) |
+| 7 Thaumast | the ravine company | 0 → −1 | fear: two leaders killed in their beds (−1 on reactions with them) |
+| 7 Thaumast | Rath, Sopha and Duan | 0 → +2 | freed and healed (+2 on reactions with them) |
