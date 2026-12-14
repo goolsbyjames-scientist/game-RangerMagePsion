@@ -1,0 +1,237 @@
+{
+ "mapkit": 2,
+ "meta": {
+  "name": "seep", "view": "gm", "title": "Phirun's camp: the seep pool",
+  "subtitle": "As Savia and Rhiv know it at first light, 7 Thaumast. 10-ft grid.", "units": "ft",
+  "world_size": [220.0, 220.0], "ppu": 5.0, "image_px": [1100, 1100], "north_deg": 0.0, "grid": 10,
+  "seed": 1, "origin": "top-left; +x right, +y down",
+  "sheet": {"map_offset_px": [26, 26], "panel_px": 380},
+  "fog": {"soft": 2.64, "soft_px": 13.2, "color": "#3B3026"},
+  "files": {
+   "layout": "seep-layout.png", "gm": "seep-gm.png", "gm-preview": "seep-gm-preview.jpg",
+   "player-all": "seep-player-all.png", "player-all-preview": "seep-player-all-preview.jpg"
+  }
+ },
+ "layers": {
+  "ground": 0, "underlay": 5, "zone": 20, "floor": 20, "terrain": 20, "water": 20, "island": 20,
+  "vegetation": 20, "road_edge": 38, "road": 40, "plaza": 42, "bridge": 44, "block": 48,
+  "building": 50, "furniture": 54, "detail": 55, "grid": 58, "wall": 60, "gate": 61, "door": 62,
+  "tree": 66, "outline": 80, "anno": 85, "marker": 90, "label": 100
+ },
+ "groups": {},
+ "features": [
+  {
+   "id": "ground-1", "name": null, "kind": "ground", "layer": "ground", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[0.0, 0.0], [220.0, 0.0], [220.0, 220.0], [0.0, 220.0]],
+    "px": [[0.0, 0.0], [1100.0, 0.0], [1100.0, 1100.0], [0.0, 1100.0]]
+   },
+   "props": {"material": "grass"}
+  },
+  {
+   "id": "forest-1", "name": null, "kind": "forest", "layer": "vegetation", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[0.0, 0.0], [220.0, 0.0], [220.0, 220.0], [0.0, 220.0]],
+    "px": [[0.0, 0.0], [1100.0, 0.0], [1100.0, 1100.0], [0.0, 1100.0]]
+   }
+  },
+  {
+   "id": "zone-1", "name": "open ground under the three hardwoods", "kind": "zone", "layer": "zone",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[70.0, 70.0], [150.0, 66.0], [158.0, 140.0], [80.0, 150.0], [62.0, 120.0]],
+    "px": [[350.0, 350.0], [750.0, 330.0], [790.0, 700.0], [400.0, 750.0], [310.0, 600.0]]
+   },
+   "props": {"material": "dirt"}
+  },
+  {
+   "id": "water-1", "name": "seep pool, waist-deep", "kind": "water", "layer": "water",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [
+     [96.0, 92.0], [114.0, 89.0], [122.0, 100.0], [118.0, 110.0], [102.0, 112.0], [94.0, 102.0]
+    ],
+    "px": [
+     [480.0, 460.0], [570.0, 445.0], [610.0, 500.0], [590.0, 550.0], [510.0, 560.0], [470.0, 510.0]
+    ]
+   }
+  },
+  {
+   "id": "tree-1", "name": "big hardwood", "kind": "tree", "layer": "tree", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "point",
+    "world": [[84.0, 84.0]],
+    "px": [[420.0, 420.0]],
+    "r": 11.0, "r_px": 55.0
+   }
+  },
+  {
+   "id": "tree-2", "name": "big hardwood (E perch)", "kind": "tree", "layer": "tree", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "point",
+    "world": [[132.0, 82.0]],
+    "px": [[660.0, 410.0]],
+    "r": 12.0, "r_px": 60.0
+   }
+  },
+  {
+   "id": "tree-3", "name": "big hardwood", "kind": "tree", "layer": "tree", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "point",
+    "world": [[90.0, 128.0]],
+    "px": [[450.0, 640.0]],
+    "r": 10.0, "r_px": 50.0
+   }
+  },
+  {
+   "id": "tree-4", "name": "tree (W perch)", "kind": "tree", "layer": "tree", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "point",
+    "world": [[60.0, 96.0]],
+    "px": [[300.0, 480.0]],
+    "r": 8.0, "r_px": 40.0
+   }
+  },
+  {
+   "id": "road-1", "name": "hunters' path from the depot", "kind": "road", "layer": "road",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [[110.0, 220.0], [108.0, 170.0], [106.0, 125.0]],
+    "px": [[550.0, 1100.0], [540.0, 850.0], [530.0, 625.0]],
+    "width": 4.0, "width_px": 20.0
+   },
+   "props": {"material": "road"}
+  },
+  {
+   "id": "road-2", "name": "raiders' path N", "kind": "road", "layer": "road", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [[108.0, 88.0], [112.0, 50.0], [104.0, 0.0]],
+    "px": [[540.0, 440.0], [560.0, 250.0], [520.0, 0.0]],
+    "width": 3.0, "width_px": 15.0
+   },
+   "props": {"material": "road"}
+  },
+  {
+   "id": "bench-1", "name": null, "kind": "bench", "layer": "furniture", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[112.0, 122.75], [124.0, 122.75], [124.0, 125.25], [112.0, 125.25]],
+    "px": [[560.0, 613.8], [620.0, 613.8], [620.0, 626.2], [560.0, 626.2]]
+   },
+   "props": {"w": 12, "h": 2.5, "angle": 0.0}
+  },
+  {
+   "id": "point-1", "name": "fire ring", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[112.0, 120.0]], "px": [[560.0, 600.0]]},
+   "props": {"symbol": "ring"}
+  },
+  {
+   "id": "point-2", "name": "pulled-down meat rack", "kind": "point", "layer": "anno",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[124.0, 128.0]], "px": [[620.0, 640.0]]},
+   "props": {"symbol": "cross"}
+  },
+  {
+   "id": "zone-2", "name": "ash ring", "kind": "zone", "layer": "zone", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[108.0, 72.0], [116.0, 72.0], [116.0, 78.0], [108.0, 78.0]],
+    "px": [[540.0, 360.0], [580.0, 360.0], [580.0, 390.0], [540.0, 390.0]]
+   },
+   "props": {"material": "#9a9a92"}
+  },
+  {
+   "id": "zone-3", "name": "root plate", "kind": "zone", "layer": "zone", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[150.0, 168.0], [170.0, 162.0], [176.0, 176.0], [156.0, 182.0]],
+    "px": [[750.0, 840.0], [850.0, 810.0], [880.0, 880.0], [780.0, 910.0]]
+   },
+   "props": {"material": "#7a6a4a"}
+  },
+  {
+   "id": "marker-seep-pool-15-ft-across-waist-deep-clear",
+   "name": "Seep pool, ~15 ft across, waist-deep, clear", "kind": "marker", "layer": "marker",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[106.0, 101.0]], "px": [[530.0, 505.0]]},
+   "props": {"number": 1}
+  },
+  {
+   "id": "marker-ash-ring-a-yard-across-where-the-witch-s",
+   "name": "Ash ring, a yard across: where the witch stood", "kind": "marker", "layer": "marker",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[112.0, 75.0]], "px": [[560.0, 375.0]]},
+   "props": {"number": 2}
+  },
+  {
+   "id": "marker-e-perch-bark-scuffs-in-the-fork-15-20-ft",
+   "name": "E perch: bark scuffs in the fork 15-20 ft up", "kind": "marker", "layer": "marker",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[132.0, 82.0]], "px": [[660.0, 410.0]]},
+   "props": {"number": 3}
+  },
+  {
+   "id": "marker-w-perch-the-same-15-20-ft-up", "name": "W perch: the same, 15-20 ft up",
+   "kind": "marker", "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[60.0, 96.0]], "px": [[300.0, 480.0]]},
+   "props": {"number": 4}
+  },
+  {
+   "id": "marker-n-firing-spot-in-the-brush", "name": "N firing spot in the brush",
+   "kind": "marker", "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[112.0, 52.0]], "px": [[560.0, 260.0]]},
+   "props": {"number": 5}
+  },
+  {
+   "id": "marker-s-firing-spot-in-the-brush", "name": "S firing spot in the brush",
+   "kind": "marker", "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[106.0, 150.0]], "px": [[530.0, 750.0]]},
+   "props": {"number": 6}
+  },
+  {
+   "id": "marker-fire-ring-log-seat-torn-mat-smashed-pot",
+   "name": "Fire ring, log seat, torn mat, smashed pot", "kind": "marker", "layer": "marker",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[116.0, 122.0]], "px": [[580.0, 610.0]]},
+   "props": {"number": 7}
+  },
+  {
+   "id": "marker-raiders-path-north-to-the-ash-clearing-2",
+   "name": "Raiders' path north (to the ash clearing, 2 mi)", "kind": "marker", "layer": "marker",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[104.0, 40.0]], "px": [[520.0, 200.0]]},
+   "props": {"number": 8}
+  },
+  {
+   "id": "marker-hunters-path-south-to-the-depot-3-mi",
+   "name": "Hunters' path south (to the depot, 3 mi)", "kind": "marker", "layer": "marker",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[109.0, 200.0]], "px": [[545.0, 1000.0]]},
+   "props": {"number": 9}
+  },
+  {
+   "id": "marker-the-hide-fallen-hardwoods-root-plate-bra",
+   "name": "The hide: fallen hardwood's root plate, bracken screen; Savia and Rhiv",
+   "kind": "marker", "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[162.0, 172.0]], "px": [[810.0, 860.0]]},
+   "props": {"number": 10}
+  }
+ ]
+}
