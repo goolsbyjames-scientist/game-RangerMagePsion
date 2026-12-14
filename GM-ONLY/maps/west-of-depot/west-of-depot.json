@@ -2,7 +2,7 @@
  "mapkit": 2,
  "meta": {
   "name": "west-of-depot", "view": "gm", "title": "West of the depot",
-  "subtitle": "Home, the depot, Thornwell, and where Joss says the old exchange is, as Savia knows them on 10 Thaumast",
+  "subtitle": "Home, the depot, Thornwell, the old exchange and the kirre's round, as Savia knows them on 10 Thaumast",
   "units": "mi", "world_size": [12.0, 8.1], "ppu": 110.0, "image_px": [1320, 891], "north_deg": 0.0,
   "grid": null, "seed": 1, "origin": "top-left; +x right, +y down",
   "sheet": {"map_offset_px": [26, 26], "panel_px": 360},
@@ -62,8 +62,11 @@
    "layer": "vegetation", "group": null, "gm_only": false, "secret": false,
    "geometry": {
     "type": "polygon",
-    "world": [[0.0, 6.0], [2.3, 6.2], [3.7, 7.1], [4.2, 8.1], [0.0, 8.1]],
-    "px": [[0.0, 660.0], [253.0, 682.0], [407.0, 781.0], [462.0, 891.0], [0.0, 891.0]]
+    "world": [[0.0, 5.55], [2.0, 5.6], [4.1, 5.65], [4.4, 6.4], [3.7, 7.1], [4.2, 8.1], [0.0, 8.1]],
+    "px": [
+     [0.0, 610.5], [220.0, 616.0], [451.0, 621.5], [484.0, 704.0], [407.0, 781.0], [462.0, 891.0],
+     [0.0, 891.0]
+    ]
    }
   },
   {
@@ -136,31 +139,15 @@
    "props": {"material": "road"}
   },
   {
-   "id": "district-1", "name": "?", "kind": "district", "layer": "outline", "group": null,
+   "id": "road-4", "name": "old haul road", "kind": "road", "layer": "road", "group": null,
    "gm_only": false, "secret": false,
    "geometry": {
-    "type": "polygon",
-    "world": [
-     [5.2, 5.1], [5.19, 5.24], [5.14, 5.38], [5.07, 5.52], [4.97, 5.65], [4.85, 5.77], [4.7, 5.88],
-     [4.53, 5.97], [4.35, 6.05], [4.15, 6.12], [3.94, 6.16], [3.72, 6.19], [3.5, 6.2], [3.28, 6.19],
-     [3.06, 6.16], [2.85, 6.12], [2.65, 6.05], [2.47, 5.97], [2.3, 5.88], [2.15, 5.77],
-     [2.03, 5.65], [1.93, 5.52], [1.86, 5.38], [1.81, 5.24], [1.8, 5.1], [1.81, 4.96], [1.86, 4.82],
-     [1.93, 4.68], [2.03, 4.55], [2.15, 4.43], [2.3, 4.32], [2.47, 4.23], [2.65, 4.15],
-     [2.85, 4.08], [3.06, 4.04], [3.28, 4.01], [3.5, 4.0], [3.72, 4.01], [3.94, 4.04], [4.15, 4.08],
-     [4.35, 4.15], [4.53, 4.23], [4.7, 4.32], [4.85, 4.43], [4.97, 4.55], [5.07, 4.68],
-     [5.14, 4.82], [5.19, 4.96]
-    ],
-    "px": [
-     [572.0, 561.0], [570.4, 576.8], [565.6, 592.3], [557.8, 607.3], [546.9, 621.5], [533.4, 634.7],
-     [517.2, 646.6], [498.8, 657.0], [478.5, 665.8], [456.6, 672.8], [433.4, 677.9], [409.4, 681.0],
-     [385.0, 682.0], [360.6, 681.0], [336.6, 677.9], [313.4, 672.8], [291.5, 665.8], [271.2, 657.0],
-     [252.8, 646.6], [236.6, 634.7], [223.1, 621.5], [212.2, 607.3], [204.4, 592.3], [199.6, 576.8],
-     [198.0, 561.0], [199.6, 545.2], [204.4, 529.7], [212.2, 514.7], [223.1, 500.5], [236.6, 487.3],
-     [252.8, 475.4], [271.2, 465.0], [291.5, 456.2], [313.4, 449.2], [336.6, 444.1], [360.6, 441.0],
-     [385.0, 440.0], [409.4, 441.0], [433.4, 444.1], [456.6, 449.2], [478.5, 456.2], [498.8, 465.0],
-     [517.2, 475.4], [533.4, 487.3], [546.9, 500.5], [557.8, 514.7], [565.6, 529.7], [570.4, 545.2]
-    ]
-   }
+    "type": "polyline",
+    "world": [[0.0, 5.35], [3.5, 5.3], [5.9, 5.15]],
+    "px": [[0.0, 588.5], [385.0, 583.0], [649.0, 566.5]],
+    "width": 0.03, "width_px": 3.3
+   },
+   "props": {"material": "road"}
   },
   {
    "id": "marker-chamkar-varreth-home", "name": "Chamkar Varreth: home", "kind": "marker",
@@ -208,11 +195,39 @@
    "props": {"number": 7}
   },
   {
-   "id": "marker-the-old-exchange-somewhere-in-the-dashed",
-   "name": "The old exchange, somewhere in the dashed ring: Joss's word only (forest edge, about half a day W of the depot, toward the Gulg road). Not seen.",
+   "id": "marker-the-old-exchange-seen-10-thaumast-ring-o",
+   "name": "The old exchange (seen 10 Thaumast): ring of stumps, stockade, dry cistern, ramp with a chain-ring; empty",
    "kind": "marker", "layer": "marker", "group": null, "gm_only": false, "secret": false,
    "geometry": {"type": "point", "world": [[3.5, 5.1]], "px": [[385.0, 561.0]]},
    "props": {"number": 8}
+  },
+  {
+   "id": "marker-rocky-spur-with-a-seep-prey-prints-only",
+   "name": "Rocky spur with a seep (prey prints only)", "kind": "marker", "layer": "marker",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[3.7, 5.9]], "px": [[407.0, 649.0]]},
+   "props": {"number": 9}
+  },
+  {
+   "id": "marker-lookout-old-kirre-prints-trunks-clawed-h",
+   "name": "Lookout: old kirre prints, trunks clawed high", "kind": "marker", "layer": "marker",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[3.1, 6.05]], "px": [[341.0, 665.5]]},
+   "props": {"number": 10}
+  },
+  {
+   "id": "marker-gravel-bench-seep-path-old-hunters-fire",
+   "name": "Gravel bench: seep path, old hunters' fire ring", "kind": "marker", "layer": "marker",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[1.5, 6.6]], "px": [[165.0, 726.0]]},
+   "props": {"number": 11}
+  },
+  {
+   "id": "marker-the-kirres-drinking-pool-druids-ward-sig",
+   "name": "The kirre's drinking pool: druid's ward-sign", "kind": "marker", "layer": "marker",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[1.5, 5.85]], "px": [[165.0, 643.5]]},
+   "props": {"number": 12}
   },
   {
    "id": "label-1", "name": "CRESCENT FOREST", "kind": "label", "layer": "label", "group": null,
@@ -247,22 +262,28 @@
    }
   },
   {
-   "id": "label-6", "name": "to the West Gate, ~13 mi", "kind": "label", "layer": "label",
+   "id": "label-6", "name": "the kirre's trail runs on W from the pool", "kind": "label",
+   "layer": "label", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[1.3, 5.55]], "px": [[143.0, 610.5]]},
+   "props": {"text": "the kirre's trail runs on W from the pool", "angle": 0.0, "style": "normal"}
+  },
+  {
+   "id": "label-7", "name": "to the West Gate, ~13 mi", "kind": "label", "layer": "label",
    "group": null, "gm_only": false, "secret": false,
    "geometry": {"type": "point", "world": [[11.3, 2.1]], "px": [[1243.0, 231.0]]},
    "props": {"text": "to the West Gate, ~13 mi", "angle": 0.0, "style": "normal"}
   },
   {
-   "id": "label-7", "name": "home to the depot: ~2.5 mi", "kind": "label", "layer": "label",
+   "id": "label-8", "name": "home to the depot: ~2.5 mi", "kind": "label", "layer": "label",
    "group": null, "gm_only": false, "secret": false,
    "geometry": {"type": "point", "world": [[9.1, 5.35]], "px": [[1001.0, 588.5]]},
    "props": {"text": "home to the depot: ~2.5 mi", "angle": 0.0, "style": "normal"}
   },
   {
-   "id": "label-8", "name": "depot to the ring: ~4-5 mi", "kind": "label", "layer": "label",
+   "id": "label-9", "name": "depot to the exchange: ~4.5 mi", "kind": "label", "layer": "label",
    "group": null, "gm_only": false, "secret": false,
-   "geometry": {"type": "point", "world": [[5.5, 4.35]], "px": [[605.0, 478.5]]},
-   "props": {"text": "depot to the ring: ~4-5 mi", "angle": 0.0, "style": "normal"}
+   "geometry": {"type": "point", "world": [[5.2, 4.55]], "px": [[572.0, 500.5]]},
+   "props": {"text": "depot to the exchange: ~4.5 mi", "angle": 0.0, "style": "normal"}
   }
  ]
 }

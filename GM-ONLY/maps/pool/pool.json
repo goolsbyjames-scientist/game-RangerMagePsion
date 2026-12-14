@@ -1,0 +1,194 @@
+{
+ "mapkit": 2,
+ "meta": {
+  "name": "pool", "view": "gm", "title": "The kirre's drinking pool",
+  "subtitle": "As Savia sees it, frozen in the time shift, 10 Thaumast ~11:42. 10-ft grid.",
+  "units": "ft", "world_size": [150.0, 120.0], "ppu": 8.0, "image_px": [1200, 960],
+  "north_deg": 0.0, "grid": 10, "seed": 1, "origin": "top-left; +x right, +y down",
+  "sheet": {"map_offset_px": [26, 26], "panel_px": 380},
+  "fog": {"soft": 1.44, "soft_px": 11.5, "color": "#3B3026"},
+  "files": {
+   "layout": "pool-layout.png", "gm": "pool-gm.png", "gm-preview": "pool-gm-preview.jpg",
+   "player-all": "pool-player-all.png", "player-all-preview": "pool-player-all-preview.jpg"
+  }
+ },
+ "layers": {
+  "ground": 0, "underlay": 5, "zone": 20, "floor": 20, "terrain": 20, "water": 20, "island": 20,
+  "vegetation": 20, "road_edge": 38, "road": 40, "plaza": 42, "bridge": 44, "block": 48,
+  "building": 50, "furniture": 54, "detail": 55, "grid": 58, "wall": 60, "gate": 61, "door": 62,
+  "tree": 66, "outline": 80, "anno": 85, "marker": 90, "label": 100
+ },
+ "groups": {},
+ "features": [
+  {
+   "id": "ground-1", "name": null, "kind": "ground", "layer": "ground", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[0.0, 0.0], [150.0, 0.0], [150.0, 120.0], [0.0, 120.0]],
+    "px": [[0.0, 0.0], [1200.0, 0.0], [1200.0, 960.0], [0.0, 960.0]]
+   },
+   "props": {"material": "grass"}
+  },
+  {
+   "id": "forest-1", "name": null, "kind": "forest", "layer": "vegetation", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[0.0, 0.0], [45.0, 0.0], [45.0, 38.0], [0.0, 40.0]],
+    "px": [[0.0, 0.0], [360.0, 0.0], [360.0, 304.0], [0.0, 320.0]]
+   }
+  },
+  {
+   "id": "forest-2", "name": null, "kind": "forest", "layer": "vegetation", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[102.0, 0.0], [150.0, 0.0], [150.0, 40.0], [102.0, 38.0]],
+    "px": [[816.0, 0.0], [1200.0, 0.0], [1200.0, 320.0], [816.0, 304.0]]
+   }
+  },
+  {
+   "id": "forest-3", "name": null, "kind": "forest", "layer": "vegetation", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[0.0, 78.0], [48.0, 78.0], [48.0, 120.0], [0.0, 120.0]],
+    "px": [[0.0, 624.0], [384.0, 624.0], [384.0, 960.0], [0.0, 960.0]]
+   }
+  },
+  {
+   "id": "forest-4", "name": null, "kind": "forest", "layer": "vegetation", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[100.0, 78.0], [150.0, 78.0], [150.0, 120.0], [100.0, 120.0]],
+    "px": [[800.0, 624.0], [1200.0, 624.0], [1200.0, 960.0], [800.0, 960.0]]
+   }
+  },
+  {
+   "id": "zone-1", "name": "low ridge, 5 ft up, ferns", "kind": "zone", "layer": "zone",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[50.0, 4.0], [100.0, 4.0], [100.0, 20.0], [50.0, 20.0]],
+    "px": [[400.0, 32.0], [800.0, 32.0], [800.0, 160.0], [400.0, 160.0]]
+   },
+   "props": {"material": "#8a9a6a"}
+  },
+  {
+   "id": "zone-2", "name": "muddy rim", "kind": "zone", "layer": "zone", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[45.0, 40.0], [100.0, 40.0], [100.0, 75.0], [45.0, 75.0]],
+    "px": [[360.0, 320.0], [800.0, 320.0], [800.0, 600.0], [360.0, 600.0]]
+   },
+   "props": {"material": "#6b5a3e"}
+  },
+  {
+   "id": "water-1", "name": "pool, 1-4 ft deep", "kind": "water", "layer": "water", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [
+     [54.0, 45.0], [92.0, 45.0], [96.0, 52.0], [95.0, 66.0], [90.0, 70.0], [54.0, 70.0],
+     [50.0, 62.0], [50.0, 50.0]
+    ],
+    "px": [
+     [432.0, 360.0], [736.0, 360.0], [768.0, 416.0], [760.0, 528.0], [720.0, 560.0], [432.0, 560.0],
+     [400.0, 496.0], [400.0, 400.0]
+    ]
+   }
+  },
+  {
+   "id": "road-1", "name": "animal trail from the east", "kind": "road", "layer": "road",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [[150.0, 58.0], [128.0, 58.0], [100.0, 57.0]],
+    "px": [[1200.0, 464.0], [1024.0, 464.0], [800.0, 456.0]],
+    "width": 4.0, "width_px": 32.0
+   },
+   "props": {"material": "road"}
+  },
+  {
+   "id": "road-2", "name": "the kirre's trail west", "kind": "road", "layer": "road", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [[48.0, 55.0], [25.0, 56.0], [0.0, 57.0]],
+    "px": [[384.0, 440.0], [200.0, 448.0], [0.0, 456.0]],
+    "width": 4.0, "width_px": 32.0
+   },
+   "props": {"material": "road"}
+  },
+  {
+   "id": "road-3", "name": "foot trail south", "kind": "road", "layer": "road", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [[72.0, 75.0], [73.0, 100.0], [74.0, 120.0]],
+    "px": [[576.0, 600.0], [584.0, 800.0], [592.0, 960.0]],
+    "width": 3.0, "width_px": 24.0
+   },
+   "props": {"material": "road"}
+  },
+  {
+   "id": "marker-ward-sign-tree-grass-and-feather-ring-ov",
+   "name": "Ward-sign tree: grass-and-feather ring over three cuts", "kind": "marker",
+   "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[46.0, 52.0]], "px": [[368.0, 416.0]]},
+   "props": {"number": 1}
+  },
+  {
+   "id": "marker-the-kirres-prints-in-from-the-east-out-t",
+   "name": "The kirre's prints: in from the east, out to the west, under an hour old",
+   "kind": "marker", "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[90.0, 70.0]], "px": [[720.0, 560.0]]},
+   "props": {"number": 2}
+  },
+  {
+   "id": "marker-where-you-vanished-a-rasclinns-prints-th",
+   "name": "Where you vanished: a rasclinn's prints that stop", "kind": "marker", "layer": "marker",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[72.0, 73.0]], "px": [[576.0, 584.0]]},
+   "props": {"number": 3}
+  },
+  {
+   "id": "marker-the-druid-half-risen-from-the-ferns-staf",
+   "name": "The druid, half-risen from the ferns, staff across her knees", "kind": "marker",
+   "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[72.0, 12.0]], "px": [[576.0, 96.0]]},
+   "props": {"number": 4}
+  },
+  {
+   "id": "marker-you-time-shifted-unseen-untouchable",
+   "name": "You, time-shifted: unseen, untouchable", "kind": "marker", "layer": "marker",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[96.0, 12.0]], "px": [[768.0, 96.0]]},
+   "props": {"number": 5}
+  },
+  {
+   "id": "marker-east-the-animal-trail-where-it-came-in",
+   "name": "East: the animal trail (where it came in)", "kind": "marker", "layer": "marker",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[125.0, 58.0]], "px": [[1000.0, 464.0]]},
+   "props": {"number": 6}
+  },
+  {
+   "id": "marker-west-toward-a-fold-in-the-forest-where-i",
+   "name": "West: toward a fold in the forest (where it went)", "kind": "marker", "layer": "marker",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[10.0, 57.0]], "px": [[80.0, 456.0]]},
+   "props": {"number": 7}
+  },
+  {
+   "id": "marker-south-the-gravel-bench-and-its-seep-3-4",
+   "name": "South: the gravel bench and its seep, 3/4 mi", "kind": "marker", "layer": "marker",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[74.0, 112.0]], "px": [[592.0, 896.0]]},
+   "props": {"number": 8}
+  }
+ ]
+}
