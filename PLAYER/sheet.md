@@ -284,8 +284,8 @@ of the PHB price; bone weapons 30% of the metal price (DS-RULES p.51).
 | Second bone dagger: Keshani's belt knife, taken by the custom of the field (4 Thaumast) | — | ½ lb |
 | To hand in to Fire: Keshani's seal; her agafari-wood sword with obsidian teeth (wood: never used, her kit) | — | 3 lb |
 | Sling, 19 sling stones (one lies on the den crest) | 1 bit | 10 lb |
-| Tribal dress: robe (torn across the back by her wings, 4 Thaumast), headcloth, sandals | 1 cp | 2 lb |
-| At the Varreth city house: a good linen city robe with a sash, a plain spare road robe, two headcloths, city sandals | — | — |
+| Tribal dress: robe (split by her wings 4 Thaumast; recut with a laced shoulder placket for the wings, 5 Thaumast), headcloth, sandals | 1 cp | 2 lb |
+| At the Varreth city house: a good linen city robe with a sash, a plain spare road robe (both recut with laced shoulder plackets for the wings), two headcloths, city sandals | — | — |
 | 2 waterskins, a gallon each (one left with Sili at Chamkar Varreth) | 1 cp 6 bits | 16 lb |
 | Backpack, small belt pouch, blanket | 3 cp 2 bits | 6 lb |
 | Rations, 1 week | 3 cp | 14 lb |
