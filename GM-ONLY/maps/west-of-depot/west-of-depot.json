@@ -2,7 +2,7 @@
  "mapkit": 2,
  "meta": {
   "name": "west-of-depot", "view": "gm", "title": "West of the depot",
-  "subtitle": "Home, the depot and where Joss says the old exchange is, as Savia knows them on 8 Thaumast",
+  "subtitle": "Home, the depot, Thornwell, and where Joss says the old exchange is, as Savia knows them on 10 Thaumast",
   "units": "mi", "world_size": [12.0, 8.1], "ppu": 110.0, "image_px": [1320, 891], "north_deg": 0.0,
   "grid": null, "seed": 1, "origin": "top-left; +x right, +y down",
   "sheet": {"map_offset_px": [26, 26], "panel_px": 360},
@@ -58,14 +58,21 @@
    }
   },
   {
+   "id": "forest-2", "name": "Crescent Forest (south-west)", "kind": "forest",
+   "layer": "vegetation", "group": null, "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[0.0, 6.0], [2.3, 6.2], [3.7, 7.1], [4.2, 8.1], [0.0, 8.1]],
+    "px": [[0.0, 660.0], [253.0, 682.0], [407.0, 781.0], [462.0, 891.0], [0.0, 891.0]]
+   }
+  },
+  {
    "id": "zone-2", "name": "disputed strip", "kind": "zone", "layer": "zone", "group": null,
    "gm_only": false, "secret": false,
    "geometry": {
     "type": "polygon",
-    "world": [[0.0, 6.1], [4.5, 6.5], [6.3, 6.9], [9.2, 6.1], [10.9, 8.1], [0.0, 8.1]],
-    "px": [
-     [0.0, 671.0], [495.0, 715.0], [693.0, 759.0], [1012.0, 671.0], [1199.0, 891.0], [0.0, 891.0]
-    ]
+    "world": [[3.9, 7.3], [6.3, 6.9], [9.2, 6.1], [10.9, 8.1], [4.4, 8.1]],
+    "px": [[429.0, 803.0], [693.0, 759.0], [1012.0, 671.0], [1199.0, 891.0], [484.0, 891.0]]
    },
    "props": {"material": "#c9a27a"}
   },
@@ -187,11 +194,25 @@
    "props": {"number": 5}
   },
   {
+   "id": "marker-thornwell-phiruns-camp-dorans-a-free-cam",
+   "name": "Thornwell: Phirun's camp (Doran's), a free camp behind a thorn hedge", "kind": "marker",
+   "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[6.5, 4.35]], "px": [[715.0, 478.5]]},
+   "props": {"number": 6}
+  },
+  {
+   "id": "marker-where-tauk-lost-the-kirres-trail-on-rock",
+   "name": "Where Tauk lost the kirre's trail on rock, a mile W of the depot (Rhiv)",
+   "kind": "marker", "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[6.8, 4.85]], "px": [[748.0, 533.5]]},
+   "props": {"number": 7}
+  },
+  {
    "id": "marker-the-old-exchange-somewhere-in-the-dashed",
    "name": "The old exchange, somewhere in the dashed ring: Joss's word only (forest edge, about half a day W of the depot, toward the Gulg road). Not seen.",
    "kind": "marker", "layer": "marker", "group": null, "gm_only": false, "secret": false,
    "geometry": {"type": "point", "world": [[3.5, 5.1]], "px": [[385.0, 561.0]]},
-   "props": {"number": 6}
+   "props": {"number": 8}
   },
   {
    "id": "label-1", "name": "CRESCENT FOREST", "kind": "label", "layer": "label", "group": null,
@@ -208,29 +229,37 @@
   {
    "id": "label-3", "name": "disputed strip (Nibenay / Gulg)", "kind": "label", "layer": "label",
    "group": null, "gm_only": false, "secret": false,
-   "geometry": {"type": "point", "world": [[3.0, 7.4]], "px": [[330.0, 814.0]]},
+   "geometry": {"type": "point", "world": [[6.9, 7.6]], "px": [[759.0, 836.0]]},
    "props": {"text": "disputed strip (Nibenay / Gulg)", "angle": 0.0, "style": "normal"}
   },
   {
    "id": "label-4", "name": "Belt road to Gulg", "kind": "label", "layer": "label", "group": null,
    "gm_only": false, "secret": false,
-   "geometry": {"type": "point", "world": [[4.9, 6.7]], "px": [[539.0, 737.0]]},
+   "geometry": {"type": "point", "world": [[5.1, 6.2]], "px": [[561.0, 682.0]]},
    "props": {"text": "Belt road to Gulg", "angle": 0.0, "style": "normal"}
   },
   {
-   "id": "label-5", "name": "to the West Gate, ~13 mi", "kind": "label", "layer": "label",
+   "id": "label-5", "name": "the kirre went W: 'past the western ravines' (Rhiv)", "kind": "label",
+   "layer": "label", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[1.9, 3.7]], "px": [[209.0, 407.0]]},
+   "props": {
+    "text": "the kirre went W: 'past the western ravines' (Rhiv)", "angle": 0.0, "style": "normal"
+   }
+  },
+  {
+   "id": "label-6", "name": "to the West Gate, ~13 mi", "kind": "label", "layer": "label",
    "group": null, "gm_only": false, "secret": false,
    "geometry": {"type": "point", "world": [[11.3, 2.1]], "px": [[1243.0, 231.0]]},
    "props": {"text": "to the West Gate, ~13 mi", "angle": 0.0, "style": "normal"}
   },
   {
-   "id": "label-6", "name": "home to the depot: ~2.5 mi", "kind": "label", "layer": "label",
+   "id": "label-7", "name": "home to the depot: ~2.5 mi", "kind": "label", "layer": "label",
    "group": null, "gm_only": false, "secret": false,
    "geometry": {"type": "point", "world": [[9.1, 5.35]], "px": [[1001.0, 588.5]]},
    "props": {"text": "home to the depot: ~2.5 mi", "angle": 0.0, "style": "normal"}
   },
   {
-   "id": "label-7", "name": "depot to the ring: ~4-5 mi", "kind": "label", "layer": "label",
+   "id": "label-8", "name": "depot to the ring: ~4-5 mi", "kind": "label", "layer": "label",
    "group": null, "gm_only": false, "secret": false,
    "geometry": {"type": "point", "world": [[5.5, 4.35]], "px": [[605.0, 478.5]]},
    "props": {"text": "depot to the ring: ~4-5 mi", "angle": 0.0, "style": "normal"}
