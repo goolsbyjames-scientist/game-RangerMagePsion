@@ -1,0 +1,516 @@
+{
+ "mapkit": 2,
+ "meta": {
+  "name": "ravine", "view": "gm", "title": "The ravine by night",
+  "subtitle": "What Savia saw and heard from the east rim, 23:00-23:40 on 6 Thaumast. Distances paced; the west bank only glimpsed.",
+  "units": "ft", "world_size": [600.0, 720.0], "ppu": 1.6, "image_px": [960, 1152],
+  "north_deg": 0.0, "grid": null, "seed": 1, "origin": "top-left; +x right, +y down",
+  "sheet": {"map_offset_px": [26, 26], "panel_px": 380},
+  "fog": {"soft": 7.2, "soft_px": 11.5, "color": "#3B3026"},
+  "files": {
+   "layout": "ravine-layout.png", "gm": "ravine-gm.png", "gm-preview": "ravine-gm-preview.jpg",
+   "player-all": "ravine-player-all.png", "player-all-preview": "ravine-player-all-preview.jpg"
+  }
+ },
+ "layers": {
+  "ground": 0, "underlay": 5, "zone": 20, "floor": 20, "terrain": 20, "water": 20, "island": 20,
+  "vegetation": 20, "road_edge": 38, "road": 40, "plaza": 42, "bridge": 44, "block": 48,
+  "building": 50, "furniture": 54, "detail": 55, "grid": 58, "wall": 60, "gate": 61, "door": 62,
+  "tree": 66, "outline": 80, "anno": 85, "marker": 90, "label": 100
+ },
+ "groups": {},
+ "features": [
+  {
+   "id": "ground-1", "name": null, "kind": "ground", "layer": "ground", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[0.0, 0.0], [600.0, 0.0], [600.0, 720.0], [0.0, 720.0]],
+    "px": [[0.0, 0.0], [960.0, 0.0], [960.0, 1152.0], [0.0, 1152.0]]
+   },
+   "props": {"material": "grass"}
+  },
+  {
+   "id": "forest-1", "name": null, "kind": "forest", "layer": "vegetation", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[0.0, 0.0], [600.0, 0.0], [600.0, 720.0], [0.0, 720.0]],
+    "px": [[0.0, 0.0], [960.0, 0.0], [960.0, 1152.0], [0.0, 1152.0]]
+   }
+  },
+  {
+   "id": "zone-1", "name": "mountain wall", "kind": "zone", "layer": "zone", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[0.0, 0.0], [600.0, 0.0], [600.0, 18.0], [0.0, 18.0]],
+    "px": [[0.0, 0.0], [960.0, 0.0], [960.0, 28.8], [0.0, 28.8]]
+   },
+   "props": {"material": "#9c8a74"}
+  },
+  {
+   "id": "cliff-1", "name": null, "kind": "cliff", "layer": "terrain", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [[0.0, 18.0], [600.0, 18.0]],
+    "px": [[0.0, 28.8], [960.0, 28.8]],
+    "width": 30.0, "width_px": 48.0
+   },
+   "props": {"side": "right"}
+  },
+  {
+   "id": "zone-2", "name": "ravine floor (gravel shelves at low water)", "kind": "zone",
+   "layer": "zone", "group": null, "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [
+     [225.0, 18.0], [220.0, 150.0], [212.0, 300.0], [202.0, 450.0], [205.0, 600.0], [210.0, 720.0],
+     [315.0, 720.0], [318.0, 600.0], [332.0, 450.0], [312.0, 300.0], [290.0, 150.0], [285.0, 18.0]
+    ],
+    "px": [
+     [360.0, 28.8], [352.0, 240.0], [339.2, 480.0], [323.2, 720.0], [328.0, 960.0], [336.0, 1152.0],
+     [504.0, 1152.0], [508.8, 960.0], [531.2, 720.0], [499.2, 480.0], [464.0, 240.0], [456.0, 28.8]
+    ]
+   },
+   "props": {"material": "dirt"}
+  },
+  {
+   "id": "cliff-2", "name": null, "kind": "cliff", "layer": "terrain", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [
+     [225.0, 18.0], [220.0, 150.0], [212.0, 300.0], [202.0, 450.0], [205.0, 600.0], [210.0, 720.0]
+    ],
+    "px": [
+     [360.0, 28.8], [352.0, 240.0], [339.2, 480.0], [323.2, 720.0], [328.0, 960.0], [336.0, 1152.0]
+    ],
+    "width": 30.0, "width_px": 48.0
+   },
+   "props": {"side": "left"}
+  },
+  {
+   "id": "cliff-3", "name": null, "kind": "cliff", "layer": "terrain", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [
+     [285.0, 18.0], [290.0, 150.0], [312.0, 300.0], [332.0, 450.0], [318.0, 600.0], [315.0, 720.0]
+    ],
+    "px": [
+     [456.0, 28.8], [464.0, 240.0], [499.2, 480.0], [531.2, 720.0], [508.8, 960.0], [504.0, 1152.0]
+    ],
+    "width": 30.0, "width_px": 48.0
+   },
+   "props": {"side": "right"}
+  },
+  {
+   "id": "water-1", "name": "pools", "kind": "water", "layer": "water", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[232.0, 30.0], [278.0, 30.0], [280.0, 62.0], [236.0, 66.0]],
+    "px": [[371.2, 48.0], [444.8, 48.0], [448.0, 99.2], [377.6, 105.6]]
+   }
+  },
+  {
+   "id": "building-1", "name": "old masonry at the pools", "kind": "building", "layer": "building",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[240.0, 20.0], [274.0, 20.0], [274.0, 32.0], [240.0, 32.0]],
+    "px": [[384.0, 32.0], [438.4, 32.0], [438.4, 51.2], [384.0, 51.2]]
+   },
+   "props": {"roof": "ruin"}
+  },
+  {
+   "id": "river-1", "name": "seep channel", "kind": "river", "layer": "water", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [
+     [256.0, 66.0], [250.0, 150.0], [262.0, 250.0], [252.0, 350.0], [268.0, 450.0], [258.0, 560.0],
+     [262.0, 720.0]
+    ],
+    "px": [
+     [409.6, 105.6], [400.0, 240.0], [419.2, 400.0], [403.2, 560.0], [428.8, 720.0], [412.8, 896.0],
+     [419.2, 1152.0]
+    ],
+    "width": 12.0, "width_px": 19.2
+   }
+  },
+  {
+   "id": "building-2", "name": "tree platform (empty)", "kind": "building", "layer": "building",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[198.0, 96.0], [212.0, 96.0], [212.0, 106.0], [198.0, 106.0]],
+    "px": [[316.8, 153.6], [339.2, 153.6], [339.2, 169.6], [316.8, 169.6]]
+   },
+   "props": {"roof": "flat"}
+  },
+  {
+   "id": "building-3", "name": "tree platform (sentry)", "kind": "building", "layer": "building",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[292.0, 104.0], [306.0, 104.0], [306.0, 114.0], [292.0, 114.0]],
+    "px": [[467.2, 166.4], [489.6, 166.4], [489.6, 182.4], [467.2, 182.4]]
+   },
+   "props": {"roof": "flat"}
+  },
+  {
+   "id": "building-4", "name": "high crossing: fallen trunk, ~17 ft up", "kind": "building",
+   "layer": "building", "group": null, "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[196.0, 196.0], [300.0, 190.0], [300.0, 196.0], [196.0, 202.0]],
+    "px": [[313.6, 313.6], [480.0, 304.0], [480.0, 313.6], [313.6, 323.2]]
+   },
+   "props": {"roof": "flat"}
+  },
+  {
+   "id": "building-5", "name": "low crossing: fallen trunk, just above the water marks",
+   "kind": "building", "layer": "building", "group": null, "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[196.0, 446.0], [338.0, 440.0], [338.0, 446.0], [196.0, 452.0]],
+    "px": [[313.6, 713.6], [540.8, 704.0], [540.8, 713.6], [313.6, 723.2]]
+   },
+   "props": {"roof": "flat"}
+  },
+  {
+   "id": "zone-3", "name": "stone terrace", "kind": "zone", "layer": "zone", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[318.0, 300.0], [378.0, 300.0], [378.0, 356.0], [318.0, 356.0]],
+    "px": [[508.8, 480.0], [604.8, 480.0], [604.8, 569.6], [508.8, 569.6]]
+   },
+   "props": {"material": "paved"}
+  },
+  {
+   "id": "building-6", "name": null, "kind": "building", "layer": "building", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[322.0, 304.0], [338.0, 304.0], [338.0, 320.0], [322.0, 320.0]],
+    "px": [[515.2, 486.4], [540.8, 486.4], [540.8, 512.0], [515.2, 512.0]]
+   },
+   "props": {"roof": "ruin"}
+  },
+  {
+   "id": "building-7", "name": null, "kind": "building", "layer": "building", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[339.0, 304.0], [355.0, 304.0], [355.0, 320.0], [339.0, 320.0]],
+    "px": [[542.4, 486.4], [568.0, 486.4], [568.0, 512.0], [542.4, 512.0]]
+   },
+   "props": {"roof": "ruin"}
+  },
+  {
+   "id": "building-8", "name": null, "kind": "building", "layer": "building", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[356.0, 304.0], [374.0, 304.0], [374.0, 320.0], [356.0, 320.0]],
+    "px": [[569.6, 486.4], [598.4, 486.4], [598.4, 512.0], [569.6, 512.0]]
+   },
+   "props": {"roof": "ruin"}
+  },
+  {
+   "id": "stairs-1", "name": null, "kind": "stairs", "layer": "detail", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[308.0, 330.0], [320.0, 330.0], [320.0, 344.0], [308.0, 344.0]],
+    "px": [[492.8, 528.0], [512.0, 528.0], [512.0, 550.4], [492.8, 550.4]]
+   },
+   "props": {"up_deg": 0}
+  },
+  {
+   "id": "stairs-2", "name": null, "kind": "stairs", "layer": "detail", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[376.0, 334.0], [390.0, 334.0], [390.0, 346.0], [376.0, 346.0]],
+    "px": [[601.6, 534.4], [624.0, 534.4], [624.0, 553.6], [601.6, 553.6]]
+   },
+   "props": {"up_deg": 0}
+  },
+  {
+   "id": "point-1", "name": "fire pit", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[348.0, 338.0]], "px": [[556.8, 540.8]]},
+   "props": {"symbol": "star"}
+  },
+  {
+   "id": "building-9", "name": "hide awning", "kind": "building", "layer": "building",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[352.0, 340.0], [372.0, 340.0], [372.0, 350.0], [352.0, 350.0]],
+    "px": [[563.2, 544.0], [595.2, 544.0], [595.2, 560.0], [563.2, 560.0]]
+   },
+   "props": {"roof": "slum"}
+  },
+  {
+   "id": "cage-1", "name": "stone pen, palisade gate", "kind": "cage", "layer": "floor",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[396.0, 396.0], [418.0, 396.0], [418.0, 412.0], [396.0, 412.0]],
+    "px": [[633.6, 633.6], [668.8, 633.6], [668.8, 659.2], [633.6, 659.2]]
+   }
+  },
+  {
+   "id": "cage-1-bars1", "name": null, "kind": "bars", "layer": "door", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [[396.0, 396.0], [418.0, 396.0]],
+    "px": [[633.6, 633.6], [668.8, 633.6]],
+    "width": 1.35, "width_px": 2.2
+   }
+  },
+  {
+   "id": "cage-1-bars2", "name": null, "kind": "bars", "layer": "door", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [[418.0, 396.0], [418.0, 412.0]],
+    "px": [[668.8, 633.6], [668.8, 659.2]],
+    "width": 1.35, "width_px": 2.2
+   }
+  },
+  {
+   "id": "cage-1-bars3", "name": null, "kind": "bars", "layer": "door", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [[418.0, 412.0], [396.0, 412.0]],
+    "px": [[668.8, 659.2], [633.6, 659.2]],
+    "width": 1.35, "width_px": 2.2
+   }
+  },
+  {
+   "id": "cage-1-bars4", "name": null, "kind": "bars", "layer": "door", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [[396.0, 412.0], [396.0, 396.0]],
+    "px": [[633.6, 659.2], [633.6, 633.6]],
+    "width": 1.35, "width_px": 2.2
+   }
+  },
+  {
+   "id": "road-1", "name": "the path in", "kind": "road", "layer": "road", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [[418.0, 404.0], [470.0, 402.0], [555.0, 396.0], [600.0, 380.0]],
+    "px": [[668.8, 646.4], [752.0, 643.2], [888.0, 633.6], [960.0, 608.0]],
+    "width": 4.0, "width_px": 6.4
+   },
+   "props": {"material": "road"}
+  },
+  {
+   "id": "road-2", "name": "hunting path", "kind": "road", "layer": "road", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [[555.0, 396.0], [600.0, 420.0]],
+    "px": [[888.0, 633.6], [960.0, 672.0]],
+    "width": 3.0, "width_px": 4.8
+   },
+   "props": {"material": "road"}
+  },
+  {
+   "id": "road-3", "name": "hunting path", "kind": "road", "layer": "road", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [[555.0, 396.0], [600.0, 350.0]],
+    "px": [[888.0, 633.6], [960.0, 560.0]],
+    "width": 3.0, "width_px": 4.8
+   },
+   "props": {"material": "road"}
+  },
+  {
+   "id": "road-4", "name": "steps path to pen", "kind": "road", "layer": "road", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [[376.0, 340.0], [396.0, 400.0]],
+    "px": [[601.6, 544.0], [633.6, 640.0]],
+    "width": 3.0, "width_px": 4.8
+   },
+   "props": {"material": "road"}
+  },
+  {
+   "id": "zone-4", "name": null, "kind": "zone", "layer": "zone", "group": null, "gm_only": false,
+   "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[150.0, 560.0], [205.0, 560.0], [205.0, 572.0], [150.0, 572.0]],
+    "px": [[240.0, 896.0], [328.0, 896.0], [328.0, 915.2], [240.0, 915.2]]
+   },
+   "props": {"material": "#8fa36b"}
+  },
+  {
+   "id": "zone-5", "name": null, "kind": "zone", "layer": "zone", "group": null, "gm_only": false,
+   "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[150.0, 576.0], [205.0, 576.0], [205.0, 588.0], [150.0, 588.0]],
+    "px": [[240.0, 921.6], [328.0, 921.6], [328.0, 940.8], [240.0, 940.8]]
+   },
+   "props": {"material": "#8fa36b"}
+  },
+  {
+   "id": "zone-6", "name": null, "kind": "zone", "layer": "zone", "group": null, "gm_only": false,
+   "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[150.0, 592.0], [205.0, 592.0], [205.0, 604.0], [150.0, 604.0]],
+    "px": [[240.0, 947.2], [328.0, 947.2], [328.0, 966.4], [240.0, 966.4]]
+   },
+   "props": {"material": "#8fa36b"}
+  },
+  {
+   "id": "zone-7", "name": null, "kind": "zone", "layer": "zone", "group": null, "gm_only": false,
+   "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[150.0, 608.0], [205.0, 608.0], [205.0, 620.0], [150.0, 620.0]],
+    "px": [[240.0, 972.8], [328.0, 972.8], [328.0, 992.0], [240.0, 992.0]]
+   },
+   "props": {"material": "#8fa36b"}
+  },
+  {
+   "id": "zone-8", "name": null, "kind": "zone", "layer": "zone", "group": null, "gm_only": false,
+   "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[150.0, 624.0], [205.0, 624.0], [205.0, 636.0], [150.0, 636.0]],
+    "px": [[240.0, 998.4], [328.0, 998.4], [328.0, 1017.6], [240.0, 1017.6]]
+   },
+   "props": {"material": "#8fa36b"}
+  },
+  {
+   "id": "marker-pools-under-the-mountain-wall-old-fitted",
+   "name": "Pools under the mountain wall; old fitted masonry", "kind": "marker", "layer": "marker",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[256.0, 40.0]], "px": [[409.6, 64.0]]},
+   "props": {"number": 1}
+  },
+  {
+   "id": "marker-sentry-on-a-tree-platform-30-ft-up-awake",
+   "name": "Sentry on a tree platform, ~30 ft up, awake (one man)", "kind": "marker",
+   "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[299.0, 109.0]], "px": [[478.4, 174.4]]},
+   "props": {"number": 2}
+  },
+  {
+   "id": "marker-second-platform-west-bank-empty-tonight",
+   "name": "Second platform, west bank: empty tonight", "kind": "marker", "layer": "marker",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[205.0, 101.0]], "px": [[328.0, 161.6]]},
+   "props": {"number": 3}
+  },
+  {
+   "id": "marker-high-crossing-a-great-fallen-trunk-17-ft",
+   "name": "High crossing: a great fallen trunk ~17 ft above the floor", "kind": "marker",
+   "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[248.0, 196.0]], "px": [[396.8, 313.6]]},
+   "props": {"number": 4}
+  },
+  {
+   "id": "marker-ruin-west-room-many-sleepers-six-or-more",
+   "name": "Ruin, west room: many sleepers, six or more by the breathing", "kind": "marker",
+   "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[330.0, 312.0]], "px": [[528.0, 499.2]]},
+   "props": {"number": 5}
+  },
+  {
+   "id": "marker-ruin-middle-room-one-sleeper", "name": "Ruin, middle room: one sleeper",
+   "kind": "marker", "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[347.0, 312.0]], "px": [[555.2, 499.2]]},
+   "props": {"number": 6}
+  },
+  {
+   "id": "marker-ruin-east-room-one-sleeper-smell-of-ash",
+   "name": "Ruin, east room: one sleeper; smell of ash and dried herbs", "kind": "marker",
+   "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[365.0, 312.0]], "px": [[584.0, 499.2]]},
+   "props": {"number": 7}
+  },
+  {
+   "id": "marker-fire-pit-one-man-awake-half-elf-bow-acro",
+   "name": "Fire pit: one man awake, half-elf, bow across his knees", "kind": "marker",
+   "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[348.0, 332.0]], "px": [[556.8, 531.2]]},
+   "props": {"number": 8}
+  },
+  {
+   "id": "marker-hide-awning-five-sleepers-one-child-size",
+   "name": "Hide awning: five sleepers, one child-sized", "kind": "marker", "layer": "marker",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[362.0, 345.0]], "px": [[579.2, 552.0]]},
+   "props": {"number": 9}
+  },
+  {
+   "id": "marker-stone-pen-roofless-barred-gate-outside-t",
+   "name": "Stone pen, roofless; barred gate outside; three inside, alive", "kind": "marker",
+   "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[407.0, 404.0]], "px": [[651.2, 646.4]]},
+   "props": {"number": 10}
+  },
+  {
+   "id": "marker-east-end-of-the-low-crossing-one-guard-b",
+   "name": "East end of the low crossing: one guard behind roots, spear and shield",
+   "kind": "marker", "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[332.0, 452.0]], "px": [[531.2, 723.2]]},
+   "props": {"number": 11}
+  },
+  {
+   "id": "marker-stepped-stone-terraces-on-the-west-bank",
+   "name": "Stepped stone terraces on the west bank (glimpsed)", "kind": "marker",
+   "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[178.0, 600.0]], "px": [[284.8, 960.0]]},
+   "props": {"number": 12}
+  },
+  {
+   "id": "marker-where-the-path-in-splits-into-hunting-pa",
+   "name": "Where the path in splits into hunting paths", "kind": "marker", "layer": "marker",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[555.0, 396.0]], "px": [[888.0, 633.6]]},
+   "props": {"number": 13}
+  },
+  {
+   "id": "marker-paths-hidden-mouth-in-the-trees-140-ft-f",
+   "name": "Path's hidden mouth in the trees, ~140 ft from the pen", "kind": "marker",
+   "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[470.0, 402.0]], "px": [[752.0, 643.2]]},
+   "props": {"number": 14}
+  },
+  {
+   "id": "label-1", "name": "ridge overlook ~250 yd E >", "kind": "label", "layer": "label",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[520.0, 260.0]], "px": [[832.0, 416.0]]},
+   "props": {"text": "ridge overlook ~250 yd E >", "angle": 0.0, "style": "small"}
+  },
+  {
+   "id": "label-2", "name": "water marks 3-4 ft up the stones: it runs high, then drops",
+   "kind": "label", "layer": "label", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[255.0, 520.0]], "px": [[408.0, 832.0]]},
+   "props": {
+    "text": "water marks 3-4 ft up the stones: it runs high, then drops", "angle": 90,
+    "style": "small"
+   }
+  }
+ ]
+}
