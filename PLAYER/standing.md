@@ -11,10 +11,12 @@
 | Fire's reconnaissance office (Vashara) | +1 known | brought in Keshani's seal and the true telling; one of Vashara's independent scouts |
 | Tesh's Rest (free hold, Elder Ostran) | +2 trusted | killed the id fiend that held the hold; healed its wounded; guest-right |
 | Khelvash (the ravine company's headman) | +1 known | her terms kept his people alive; she healed Duan and Joss in front of him |
-| The ravine company ("Hookleaf") | −1 wary | she killed their leader, their witch and a spearman, and walked through their walls |
+| The ravine company ("Hookleaf") | 0 unknown | she killed their leader, their witch and a spearman; then she came back with salt, needles and honey |
 | Rath, Sopha and Duan | +2 trusted | brought out of the pen alive; Duan's leg saved |
 | Phirun (free hunter) | +2 trusted | healed his shoulder; brought his sister home |
 | Lord Borey Khem | +1 known | she kept the new drain out of the city's talk: he owes her a favour |
+| The free camps (Phirun's people and the other five) | +1 known | brought Rath, Sopha and Duan home; ended the ravine's tribute |
+| Nimol (hide-and-herb dealer, Westgate yards) | +1 known | paid her 100 cp unasked; "first look, fair weight" |
 
 ## Changes
 
@@ -31,3 +33,6 @@
 | 7 Thaumast | Phirun | 0 → +2 | Rath brought home alive (+2 on reactions with him) |
 | 8 Thaumast | Omri and Red Furrow | stays +1 | attacks shown over; Khem guest-mark |
 | 8 Thaumast | Lord Borey Khem | 0 → +1 | the drain kept quiet; he owes her a favour (+1 on reactions with him) |
+| 7 Thaumast | the free camps | 0 → +1 | Phirun's people home alive; the tribute ended (+1 on reactions with the camps; set down late, 9 Thaumast) |
+| 9 Thaumast | Nimol | 0 → +1 | paid the posted reward warmly (+1 on reactions with him) |
+| 9 Thaumast | the ravine company | −1 → 0 | came back with salt, sinew, needles, cloth, tools and honey, and asked nothing (the −1 is gone) |
