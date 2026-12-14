@@ -1,18 +1,20 @@
-IN PLAY: session 2
 # State
 
 GM only. Short; overwritten at each session's end.
 
-**After session 1** (played 13–14 Dec 2026).
+**After session 2** (played 14 Dec 2026).
 
-- **Date and place:** 4 Thaumast, Sun Ascending, ~07:01. The den crest above the bank-digger's den (M04 L1/L2 under water; crest ~L9), Crescent Forest, ~0.6 mi N of Red Furrow. The stony channel is in flood until ~13:00; the den side is cut off from the fields till then. Player maps: `den.jpg`, `den-fight.jpg`.
-- **hp / PSPs / spells / water:** hp 14/14 · PSP 7/263 (6 an hour sitting, 12 sleeping) · spells 2/2 (Sleep, Magic Missile; she's in leather) · water 1 gal. Planar Energies used 3 times on 4 Thaumast (none more today without the save). **Level 3 due in all three classes** at her next night's safe sleep: run `rules/character.md` and house rules §2 then.
-- **Gear set:** road (robe torn across the back). 19 sling stones; one lies on the crest.
-- **Companions:** none. **Rhiv** (Fire's free ranger, human, R2, 14 hp, AC 6, horn bow, 1 arrow spent in the dead tembo; standing +2) is beside her.
-- **On the crest:** four dead tembo (Savia's: heads = Fire's 5 cp each); Keshani (Fire templar, T05; seal, tabard, weapon, chalk tally), Gorm (husk), one half-giant soldier, old Tauk. By night the forest's scavengers come.
+- **Date and place:** 6 Thaumast, Sun Ascending, 05:45, first light. Tesh's Rest (free hold, depot spur), the north block, on Ostran's mat under guest-right (SAFE inside the walls). Weather: roll at dawn when she steps outside SAFE.
+- **hp / PSPs / spells / water:** hp 22/22 · PSP 209/275 · spells: Sleep, Magic Missile (Invisibility cast 5 Thaumast: restudy, 20 min) · water: the hold's, by guest-right. XP 7,578 each (next 9,000 / 10,000 / 8,800).
+- **Gear set:** casting (road set, leather in the pack). 7 bits. Vashara's token.
+- **Companions:** none.
 - **What's moving:**
-  - Tembo trouble: **ENDED** (all four dead, 07:01).
-  - **The four deserters** (half-giant Fire soldiers, unhurt, two without spears) are in the scrub SE of the crest on the den side, cut off by the flood like her. When the water drops (~13:00) they make for the depot. Desertion means the lash or the arena for them, so their story at the depot will put Keshani's death on the scout's call and her "witchery" (the flares). Rhiv's word stands against theirs. Size: one inquiry. It ends when Fire rules on the hunt: a messenger from Vashara's office (T02) to Chamkar Varreth or a summons to the Spear Court, within 1d4 days of the news reaching the city.
-  - **M04 (Red Furrow), under way:** Sili is at Chamkar Varreth, due home (Omri +5 cp). The mother's body, the drowned cub, Orren's remains and Tesh's cloth are in the flooded den (L4); it's reachable once the water drops. Proof for the 20 cp: the body, or two daylight work cycles quiet plus Belak's or Nesa's check. Award still open: verified end to the attacks, 75–150.
-  - The depot: two half-giants on the wall; Earth's camp-master; no Fire officer. Keshani's runner reached Vashara's office on 3 Thaumast with the pack report.
-- **Next session opens with:** 4 Thaumast, ~07:01, on the den crest with Rhiv among the dead, the flood roaring below until past midday.
+  - **M01 ENDED** (won, 5 Thaumast 18:53). Fallout in world.md and M01.md "Ended". At first light the hold buries 13 under stones on the ridge slope and sends men to the ravine for Tavin and Ilek and up the west gully for Ralik (dead there: they'll find him). Sola and Nesh lie farther SW. The fiend's headless carcass lies on the trail 1 mi E: scavengers by night; its blood and hide are worthless by noon on 6 Thaumast.
+  - **Mattan** (Sky Singer bazaar): heard Dosh's and his teamsters' news at ~16:30 on 5 Thaumast. He'll try to hire spears for the spur on 6 Thaumast (cash-short: slow); if nothing else happens his men reach the hold ~7 Thaumast and hear it's done. His offer to her stands: 35 cp sure answer, +25 for the eight jars (whole, in the cart; harness pin and pullers needed).
+  - **Imra**: knows the spur stop was in trouble; her ledger credits Savia when the news comes (M01 Won).
+  - **The four from Tesh's Rest** (Hessa, Oru, Venn, little Kalo) reached **Phum Sla** on 5 Thaumast; Phalla's runner took word to the city house that evening (Savia had left). The hold doesn't know they live. Savia hears it at home or the city house.
+  - **M04 (Red Furrow), under way:** Sili at Chamkar Varreth, due home (Omri +5 cp). Two daylight work cycles quiet have now passed (4 and 5 Thaumast): with Belak's or Nesa's check, Omri's 20 cp is payable. Daro's word to Khem's city house went 5 Thaumast morning. The den bodies (mother, cub, Orren's remains, Tesh's cloth) are in L4 once dry. Award still open: verified end to the attacks, 75–150.
+  - **Fire**: inquiry ENDED. A Fire file went to Chamkar Varreth for Keshani and the spears, then to the crest to burn Gorm and the half-giant.
+- **Board:** M02, M03 offered; M04 under way. Session 2 ran short on fighting (0.1): favour M02 and M03's ways in.
+- **Rulings to check (DRAFT, s2):** Invisibility persisting through Metamorphosis; psionics kept in a Metamorphosis form; a native form counts as protected from heat; reverting is 1 round, no roll; a diving attacker counts as higher ground (+1); Flesh Armor allows casting. Settled after s2: a Metamorphosis razorwing only glides (its flight is psionic, DS-MC1), no special attacks.
+- **Next session opens with:** 6 Thaumast, 05:45, first light at Tesh's Rest, the burying about to start. James's last word: she has no coin for food and may go home to eat.
