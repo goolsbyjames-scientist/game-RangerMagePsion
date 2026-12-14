@@ -25,6 +25,19 @@ In the character's words, with the danger money where there is any.
   Burnt Yards, and his partner Darrik is selling something and won't go
   back.
 
+## Heard at the depot
+
+- **Phirun's sister, 6 Thaumast.** Phirun, a free hunter, came out of the
+  forest at the depot with a bone arrow in his shoulder. Raiders hit his
+  party's camp at a seep ~3 mi up the hunters' path on 2 Thaumast, at first
+  light: more than six, shooting from up in the trees. A man walked across
+  the pool like it was stone and ran it; a woman stood back with the bracken
+  gone to grey ash round her feet. They took his sister Rath, old Duan and
+  Sopha alive, tied, and went north, uphill, on a path they knew. No coin:
+  his knowledge and the hunters' camps' goodwill. **Nimol** in the Westgate
+  yards buys the camps' hides and herbs and has lost suppliers before: he
+  might pay to know. Map: `maps/north-of-depot.jpg`.
+
 ## Taken
 
 - **Red Furrow (House Khem), 3 Thaumast.** Took Omri's terms at our gate:
