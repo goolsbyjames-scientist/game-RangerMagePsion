@@ -16,6 +16,7 @@
 | Phirun (free hunter) | +2 trusted | healed his shoulder; brought his sister home |
 | Lord Borey Khem | +1 known | she kept the new drain out of the city's talk: he owes her a favour |
 | The free camps (Phirun's people and the other five) | +1 known | brought Rath, Sopha and Duan home; ended the ravine's tribute |
+| Ketha (druid of the kirre's pool) | +1 known | asked leave at her water; killed the defiler of the ravine |
 | Nimol (hide-and-herb dealer, Westgate yards) | +1 known | paid her 100 cp unasked; "first look, fair weight" |
 
 ## Changes
@@ -36,3 +37,4 @@
 | 7 Thaumast | the free camps | 0 → +1 | Phirun's people home alive; the tribute ended (+1 on reactions with the camps; set down late, 9 Thaumast) |
 | 9 Thaumast | Nimol | 0 → +1 | paid the posted reward warmly (+1 on reactions with him) |
 | 9 Thaumast | the ravine company | −1 → 0 | came back with salt, sinew, needles, cloth, tools and honey, and asked nothing (the −1 is gone) |
+| 10 Thaumast | Ketha (druid) | 0 → +1 | asked leave at her water; ended a defiler (+1 on reactions with her) |
