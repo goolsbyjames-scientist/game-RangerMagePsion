@@ -1,0 +1,332 @@
+{
+ "mapkit": 2,
+ "meta": {
+  "name": "west-roads", "view": "gm", "title": "West of Nibenay: the roads to the forest edge",
+  "subtitle": "The West Gate, the Belt road, the Phum Chong trail and the depot spur, as Savia knows them on 5 Thaumast",
+  "units": "mi", "world_size": [15.8, 8.5], "ppu": 110.0, "image_px": [1738, 935], "north_deg": 0.0,
+  "grid": null, "seed": 1, "origin": "top-left; +x right, +y down",
+  "sheet": {"map_offset_px": [26, 26], "panel_px": 360},
+  "fog": {"soft": 0.1, "soft_px": 11.2, "color": "#3B3026"},
+  "files": {
+   "layout": "west-roads-layout.png", "gm": "west-roads-gm.png",
+   "gm-preview": "west-roads-gm-preview.jpg", "player-all": "west-roads-player-all.png",
+   "player-all-preview": "west-roads-player-all-preview.jpg"
+  }
+ },
+ "layers": {
+  "ground": 0, "underlay": 5, "zone": 20, "floor": 20, "terrain": 20, "water": 20, "island": 20,
+  "vegetation": 20, "road_edge": 38, "road": 40, "plaza": 42, "bridge": 44, "block": 48,
+  "building": 50, "furniture": 54, "detail": 55, "grid": 58, "wall": 60, "gate": 61, "door": 62,
+  "tree": 66, "outline": 80, "anno": 85, "marker": 90, "label": 100
+ },
+ "groups": {},
+ "features": [
+  {
+   "id": "ground-1", "name": null, "kind": "ground", "layer": "ground", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[0.0, 0.0], [15.8, 0.0], [15.8, 8.5], [0.0, 8.5]],
+    "px": [[0.0, 0.0], [1738.0, 0.0], [1738.0, 935.0], [0.0, 935.0]]
+   },
+   "props": {"material": "sand"}
+  },
+  {
+   "id": "zone-1", "name": "Verdant Belt", "kind": "zone", "layer": "zone", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [
+     [0.0, 3.3], [10.7, 2.9], [14.3, 3.3], [14.3, 7.7], [9.2, 7.9], [6.2, 8.1], [3.2, 7.1],
+     [0.0, 6.7]
+    ],
+    "px": [
+     [0.0, 363.0], [1177.0, 319.0], [1573.0, 363.0], [1573.0, 847.0], [1012.0, 869.0],
+     [682.0, 891.0], [352.0, 781.0], [0.0, 737.0]
+    ]
+   },
+   "props": {"material": "grass"}
+  },
+  {
+   "id": "forest-1", "name": "Crescent Forest", "kind": "forest", "layer": "vegetation",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [
+     [0.0, 0.0], [12.0, 0.0], [11.8, 2.1], [10.2, 2.9], [8.2, 3.1], [6.2, 3.2], [4.4, 2.8],
+     [3.7, 2.75], [3.0, 3.5], [2.2, 3.55], [1.7, 4.3], [1.0, 4.5], [0.0, 4.8]
+    ],
+    "px": [
+     [0.0, 0.0], [1320.0, 0.0], [1298.0, 231.0], [1122.0, 319.0], [902.0, 341.0], [682.0, 352.0],
+     [484.0, 308.0], [407.0, 302.5], [330.0, 385.0], [242.0, 390.5], [187.0, 473.0], [110.0, 495.0],
+     [0.0, 528.0]
+    ]
+   }
+  },
+  {
+   "id": "zone-2", "name": "disputed strip", "kind": "zone", "layer": "zone", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[0.0, 6.8], [2.9, 6.0], [4.6, 8.5], [0.0, 8.5]],
+    "px": [[0.0, 748.0], [319.0, 660.0], [506.0, 935.0], [0.0, 935.0]]
+   },
+   "props": {"material": "#c9a27a"}
+  },
+  {
+   "id": "field-1", "name": "Khem fields", "kind": "field", "layer": "vegetation", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[2.0, 3.65], [2.6, 3.65], [2.6, 4.15], [2.0, 4.15]],
+    "px": [[220.0, 401.5], [286.0, 401.5], [286.0, 456.5], [220.0, 456.5]]
+   },
+   "props": {"spacing": 0.136, "angle": 0}
+  },
+  {
+   "id": "field-2", "name": "Varreth fields", "kind": "field", "layer": "vegetation", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[2.8, 3.05], [3.9, 3.3], [3.6, 4.0], [2.7, 3.95]],
+    "px": [[308.0, 335.5], [429.0, 363.0], [396.0, 440.0], [297.0, 434.5]]
+   },
+   "props": {"spacing": 0.136, "angle": 90}
+  },
+  {
+   "id": "field-3", "name": "Chhay fields", "kind": "field", "layer": "vegetation", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[7.6, 6.1], [8.5, 6.1], [8.5, 6.7], [7.6, 6.7]],
+    "px": [[836.0, 671.0], [935.0, 671.0], [935.0, 737.0], [836.0, 737.0]]
+   },
+   "props": {"spacing": 0.136, "angle": 0}
+  },
+  {
+   "id": "zone-3", "name": "Nibenay", "kind": "zone", "layer": "zone", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [
+     [14.85, 1.5], [15.8, 1.5], [15.8, 7.9], [14.8, 7.9], [14.55, 6.0], [14.6, 4.7], [14.45, 4.2],
+     [14.5, 3.0]
+    ],
+    "px": [
+     [1633.5, 165.0], [1738.0, 165.0], [1738.0, 869.0], [1628.0, 869.0], [1600.5, 660.0],
+     [1606.0, 517.0], [1589.5, 462.0], [1595.0, 330.0]
+    ]
+   },
+   "props": {"material": "paved"}
+  },
+  {
+   "id": "wall-1", "name": "city wall", "kind": "wall", "layer": "wall", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [[14.85, 1.5], [14.5, 3.0], [14.45, 4.2], [14.6, 4.7], [14.55, 6.0], [14.8, 7.9]],
+    "px": [
+     [1633.5, 165.0], [1595.0, 330.0], [1589.5, 462.0], [1606.0, 517.0], [1600.5, 660.0],
+     [1628.0, 869.0]
+    ],
+    "width": 0.07, "width_px": 7.7
+   },
+   "props": {"towers": [], "gates": []}
+  },
+  {
+   "id": "gate-1", "name": "West Gate", "kind": "gate", "layer": "gate", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[14.63, 4.61], [14.68, 4.76], [14.57, 4.79], [14.52, 4.64]],
+    "px": [[1609.3, 506.8], [1614.3, 523.7], [1602.7, 527.2], [1597.7, 510.3]],
+    "extra": [
+     [[14.61, 4.49], [14.65, 4.6], [14.5, 4.65], [14.47, 4.53]],
+     [[14.7, 4.75], [14.73, 4.87], [14.59, 4.91], [14.55, 4.8]]
+    ],
+    "extra_px": [
+     [[1607.6, 493.5], [1611.4, 506.2], [1595.5, 511.0], [1591.7, 498.2]],
+     [[1616.5, 523.0], [1620.3, 535.8], [1604.4, 540.5], [1600.6, 527.8]]
+    ]
+   },
+   "props": {"width": 0.16, "angle": 73.3}
+  },
+  {
+   "id": "road-1", "name": "the Belt road", "kind": "road", "layer": "road", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [
+     [0.0, 6.2], [1.8, 4.9], [2.5, 4.25], [3.2, 3.8], [3.8, 3.5], [4.4, 2.5], [6.7, 2.2],
+     [9.2, 2.7], [11.7, 3.6], [13.7, 4.4], [14.6, 4.7]
+    ],
+    "px": [
+     [0.0, 682.0], [198.0, 539.0], [275.0, 467.5], [352.0, 418.0], [418.0, 385.0], [484.0, 275.0],
+     [737.0, 242.0], [1012.0, 297.0], [1287.0, 396.0], [1507.0, 484.0], [1606.0, 517.0]
+    ],
+    "width": 0.07, "width_px": 7.7
+   },
+   "props": {"material": "road"}
+  },
+  {
+   "id": "road-1-label", "name": "the Belt road", "kind": "label", "layer": "label", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[7.98, 2.46]], "px": [[877.7, 270.1]]},
+   "props": {"text": "the Belt road", "angle": 11.309932474020217, "style": "street"}
+  },
+  {
+   "id": "road-2", "name": "the Phum Chong trail", "kind": "road", "layer": "road", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [
+     [14.6, 4.7], [12.4, 5.7], [10.2, 6.6], [8.05, 6.4], [6.25, 7.2], [4.8, 7.9], [3.8, 8.5]
+    ],
+    "px": [
+     [1606.0, 517.0], [1364.0, 627.0], [1122.0, 726.0], [885.5, 704.0], [687.5, 792.0],
+     [528.0, 869.0], [418.0, 935.0]
+    ],
+    "width": 0.06, "width_px": 6.6
+   },
+   "props": {"material": "road"}
+  },
+  {
+   "id": "road-2-label", "name": "the Phum Chong trail", "kind": "label", "layer": "label",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[11.3, 6.15]], "px": [[1243.0, 676.5]]},
+   "props": {"text": "the Phum Chong trail", "angle": -22.249023657212348, "style": "street"}
+  },
+  {
+   "id": "road-3", "name": "the depot spur", "kind": "road", "layer": "road", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [[8.05, 6.4], [6.4, 5.65], [4.7, 5.1], [3.0, 4.8], [1.55, 4.55]],
+    "px": [[885.5, 704.0], [704.0, 621.5], [517.0, 561.0], [330.0, 528.0], [170.5, 500.5]],
+    "width": 0.04, "width_px": 5.0
+   },
+   "props": {"material": "road"}
+  },
+  {
+   "id": "road-3-label", "name": "the depot spur", "kind": "label", "layer": "label", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[5.59, 5.39]], "px": [[614.7, 592.6]]},
+   "props": {"text": "the depot spur", "angle": 17.927919762007264, "style": "street"}
+  },
+  {
+   "id": "road-4", "name": "field track", "kind": "road", "layer": "road", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [[1.55, 4.55], [2.3, 3.9], [3.4, 3.1]],
+    "px": [[170.5, 500.5], [253.0, 429.0], [374.0, 341.0]],
+    "width": 0.04, "width_px": 3.9
+   },
+   "props": {"material": "road"}
+  },
+  {
+   "id": "marker-chamkar-varreth-home", "name": "Chamkar Varreth: home", "kind": "marker",
+   "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[3.4, 3.1]], "px": [[374.0, 341.0]]},
+   "props": {"number": 1}
+  },
+  {
+   "id": "marker-red-furrow-house-khem", "name": "Red Furrow (House Khem)", "kind": "marker",
+   "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[2.3, 3.9]], "px": [[253.0, 429.0]]},
+   "props": {"number": 2}
+  },
+  {
+   "id": "marker-forest-edge-depot-earths-timber-a-fire-p",
+   "name": "Forest-edge depot (Earth's timber; a Fire post)", "kind": "marker", "layer": "marker",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[1.55, 4.55]], "px": [[170.5, 500.5]]},
+   "props": {"number": 3}
+  },
+  {
+   "id": "marker-teshs-rest-free-hold-and-water-stop-on-t",
+   "name": "Tesh's Rest: free hold and water stop on the spur", "kind": "marker", "layer": "marker",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[4.7, 5.1]], "px": [[517.0, 561.0]]},
+   "props": {"number": 4}
+  },
+  {
+   "id": "marker-chamkar-loeu-house-chhay-walled-estate-c",
+   "name": "Chamkar Loeu (House Chhay): walled estate, caravan stop", "kind": "marker",
+   "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[8.05, 6.4]], "px": [[885.5, 704.0]]},
+   "props": {"number": 5}
+  },
+  {
+   "id": "marker-phum-chong-walled-village", "name": "Phum Chong: walled village", "kind": "marker",
+   "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[6.25, 7.2]], "px": [[687.5, 792.0]]},
+   "props": {"number": 6}
+  },
+  {
+   "id": "marker-the-west-gate-imras-post", "name": "The West Gate (Imra's post)", "kind": "marker",
+   "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[14.6, 4.7]], "px": [[1606.0, 517.0]]},
+   "props": {"number": 7}
+  },
+  {
+   "id": "label-1", "name": "NIBENAY", "kind": "label", "layer": "label", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[15.1, 2.9]], "px": [[1661.0, 319.0]]},
+   "props": {"text": "NIBENAY", "angle": 90, "style": "district"}
+  },
+  {
+   "id": "label-2", "name": "CRESCENT FOREST", "kind": "label", "layer": "label", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[5.7, 1.1]], "px": [[627.0, 121.0]]},
+   "props": {"text": "CRESCENT FOREST", "angle": 0.0, "style": "title"}
+  },
+  {
+   "id": "label-3", "name": "the Verdant Belt", "kind": "label", "layer": "label", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[10.7, 5.1]], "px": [[1177.0, 561.0]]},
+   "props": {"text": "the Verdant Belt", "angle": 0.0, "style": "normal"}
+  },
+  {
+   "id": "label-4", "name": "disputed strip (Nibenay / Gulg)", "kind": "label", "layer": "label",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[1.8, 7.7]], "px": [[198.0, 847.0]]},
+   "props": {"text": "disputed strip (Nibenay / Gulg)", "angle": 0.0, "style": "normal"}
+  },
+  {
+   "id": "label-5", "name": "Belt road to Gulg, ~28 mi", "kind": "label", "layer": "label",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[1.2, 5.5]], "px": [[132.0, 605.0]]},
+   "props": {"text": "Belt road to Gulg, ~28 mi", "angle": 0.0, "style": "normal"}
+  },
+  {
+   "id": "label-6", "name": "to Gulg and Ombasi", "kind": "label", "layer": "label", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[3.6, 8.2]], "px": [[396.0, 902.0]]},
+   "props": {"text": "to Gulg and Ombasi", "angle": 0.0, "style": "normal"}
+  },
+  {
+   "id": "label-7", "name": "West Gate to Tesh's Rest: ~12 mi (trail, then the spur)",
+   "kind": "label", "layer": "label", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[10.6, 7.4]], "px": [[1166.0, 814.0]]},
+   "props": {
+    "text": "West Gate to Tesh's Rest: ~12 mi (trail, then the spur)", "angle": 0.0,
+    "style": "normal"
+   }
+  },
+  {
+   "id": "label-8", "name": "West Gate to Chamkar Varreth: ~13 mi (Belt road)", "kind": "label",
+   "layer": "label", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[9.2, 1.65]], "px": [[1012.0, 181.5]]},
+   "props": {
+    "text": "West Gate to Chamkar Varreth: ~13 mi (Belt road)", "angle": 0.0, "style": "normal"
+   }
+  },
+  {
+   "id": "label-9", "name": "depot to Tesh's Rest: 3 mi", "kind": "label", "layer": "label",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[3.1, 5.45]], "px": [[341.0, 599.5]]},
+   "props": {"text": "depot to Tesh's Rest: 3 mi", "angle": 0.0, "style": "normal"}
+  }
+ ]
+}
