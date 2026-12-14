@@ -262,7 +262,7 @@ of the PHB price; bone weapons 30% of the metal price (DS-RULES p.51).
 | 2 waterskins, a gallon each (one left with Sili at Chamkar Varreth) | 1 cp 6 bits | 16 lb |
 | Backpack, small belt pouch, blanket | 3 cp 2 bits | 6 lb |
 | Rations, 1 week | 3 cp | 14 lb |
-| Four tembo heads in a half-giant's ration net, with his obsidian knife (4 Thaumast) | — | ~50 lb |
+| A half-giant's obsidian knife and ration net, off the den crest (4 Thaumast) | — | 3 lb |
 | Fire kit (flint, obsidian striker, tinder) | 5 bits | ½ lb |
 | Seed pouch | 2 bits | ¼ lb |
 | Charcoal and scraped hides for maps | 5 bits | 1 lb |
