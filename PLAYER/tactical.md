@@ -94,14 +94,12 @@ Move Silently and Hiding: −4 off familiar ground; the GM rolls them.
 | Set | In a fight | AC | Spells |
 |---|---|---|---|
 | City or camp | robe; dagger under it | 6 | yes |
-| Road | leather under the robe; dagger, sling, 20 stones; pack | 4 | no |
+| Road | leather under the robe; dagger, sling, 19 stones; pack | 4 | no |
 | Fight | the road set, pack dropped | 4 | no |
 | Casting | the road set, leather off | 6 | yes |
 
-All protected from heat. 2 waterskins on the road.
+All protected from heat. One waterskin on the road (the other is with Sili).
 
 ## Companions
 
-| Who | Class, hp, AC | Attacks | Good at | Wants | Won't |
-|---|---|---|---|---|---|
-| **Pok**, Khem guard, 23 (on loan for the Red Furrow job) | warrior 1 · hp 5 · AC 7 | bone spear, THAC0 20; hide shield | steady, follows orders; carries the loaned rope, water jar, cloth | the hands back at work, so the house stops blaming the guards | crawl into a hole after the thing |
+None. (Pok went back to Red Furrow on 3 Thaumast.)

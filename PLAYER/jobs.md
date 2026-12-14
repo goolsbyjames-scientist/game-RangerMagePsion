@@ -37,3 +37,12 @@ In the character's words, with the danger money where there is any.
   if someone taken comes home alive. Food, water, shade, loaned gear, and
   Pok. Sili was taken yesterday afternoon from the lower bean row by the
   new drain.
+  *Since:* Sili is alive and safe at Chamkar Varreth, to go home to Red
+  Furrow. Omri owes 5 cp when she's back. The bank-digger is dead, killed by
+  the tembo in her den; her body is in the den, under the flood till past
+  midday on 4 Thaumast. Omri wants proof the attacks are over before the 20.
+- **Fire's scout (Keshani, forest depot), 3 Thaumast.** 2 cp a day and
+  water, 5 cp for every tembo head. All four tembo are dead on the den
+  crest, killed by me, 4 Thaumast. Keshani is dead too. Rhiv saw it all. The
+  pay is owed by Fire; who pays it now, and what Fire makes of the hunt, is
+  for the depot and the reconnaissance office (Vashara's) to say.

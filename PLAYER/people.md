@@ -46,3 +46,17 @@ ways; not all of them count a half-blood noble's daughter as one of theirs.
   and the country.
 - The Sky Singers' bazaar and road talk: who needs a guide, what's been seen
   on the routes.
+
+## Met in play
+
+- **Omri**, House Khem's steward at Red Furrow, next door. Hired me; owes 5 cp when Sili's home and 20 when the attacks are proven over.
+- **Mera**, Sili's mother, at Red Furrow.
+- **Sili**, a Red Furrow field hand. I found her in the crack by the den and healed her; she's resting at Chamkar Varreth.
+- **Pok**, a Khem guard, 23. Steady; came with me to the forest edge, then went back to Red Furrow.
+- **Tam**, a tenant's boy at Chamkar Varreth, about 12, a fast runner.
+- **Old Choum**, Phum Sla's goatherd: killed by the tembo, night of 3 Thaumast.
+- **Keshani**, Fire templar, junior forest patrol officer at the depot. Hired me as scout. Killed by the fourth tembo, 4 Thaumast.
+- **Gorm**, half-giant file-leader of the depot's Fire soldiers. Drained to death by a tembo, 4 Thaumast.
+- **Old Tauk**, free half-elf ranger of the depot, twenty years in those woods. Killed by the fourth tembo, 4 Thaumast.
+- **Rhiv**, free human ranger of the depot, lean, horn bow. The only one who stood the whole fight with me.
+- **Vashara**, Fire's reconnaissance office in the city (Imra's word): where reports on the forest go.

@@ -41,11 +41,14 @@ infravision 60 ft; gains Survival free at 3rd level.
 
 | Class | Level | XP | Next |
 |---|---|---|---|
-| Ranger (Explorer) | 2 | 2,500 | 4,500 |
-| Preserver (restorationist) | 2 | 2,500 | 5,000 |
-| Psionicist (tribal) | 2 | 2,500 | 4,400 |
+| Ranger (Explorer) | 2 | 6,262 | 4,500 |
+| Preserver (restorationist) | 2 | 6,262 | 5,000 |
+| Psionicist (tribal) | 2 | 6,262 | 4,400 |
 
 XP is split three ways (table rules §1).
+
+**Level 3 in all three classes is due.** It lands the next time she sleeps a
+night somewhere safe (table rules §1); the level-up is done then.
 
 - **hp 14.** Rolled openly (multi-class, PHB p.61).
 - **THAC0 19** (ranger 2). Melee +3 to hit, +7 damage. Thrown weapons +5 to
@@ -252,9 +255,9 @@ of the PHB price; bone weapons 30% of the metal price (DS-RULES p.51).
 |---|---|---|
 | Leather armour | 5 cp | 15 lb |
 | Bone dagger | 60 cp | ½ lb |
-| Sling, 20 sling stones | 1 bit | 10 lb |
-| Tribal dress: robe, headcloth, sandals | 1 cp | 2 lb |
-| 2 waterskins, a gallon each (full) | 1 cp 6 bits | 16 lb |
+| Sling, 19 sling stones (one lies on the den crest) | 1 bit | 10 lb |
+| Tribal dress: robe (torn across the back by her wings, 4 Thaumast), headcloth, sandals | 1 cp | 2 lb |
+| 2 waterskins, a gallon each (one left with Sili at Chamkar Varreth) | 1 cp 6 bits | 16 lb |
 | Backpack, small belt pouch, blanket | 3 cp 2 bits | 6 lb |
 | Rations, 1 week | 3 cp | 14 lb |
 | Fire kit (flint, obsidian striker, tinder) | 5 bits | ½ lb |
@@ -263,6 +266,9 @@ of the PHB price; bone weapons 30% of the metal price (DS-RULES p.51).
 | Spellbook, a planting almanac | (her own) | 3 lb |
 
 **Money: 19 cp 9 bits** (5 cp advance from Omri, Red Furrow, 3 Thaumast).
+Owed to her: Omri, 5 cp when Sili is home and 20 cp when the attacks are
+shown to be over; Fire (Keshani's terms, she is dead): 5 cp a tembo head,
+four killed, and 2 cp a day with water for 3 and 4 Thaumast.
 
 ## Gear sets
 
@@ -274,3 +280,25 @@ of the PHB price; bone weapons 30% of the metal price (DS-RULES p.51).
 | **Casting** | the road set with the leather off (it rides in the pack) | 6 | yes | protected |
 
 MV 12 in every set (about 70 lb on the road with full skins; she carries 485).
+
+## Record
+
+**Session 1 (3–4 Thaumast, Sun Ascending).** Took Omri's contract for House
+Khem; tracked the bank-digger to its den in the Crescent Forest and found Sili
+alive in a crack under the roots; healed her and teleported her home from in
+front of four tembo. Scouted for Keshani of Fire; on 4 Thaumast she killed
+all four tembo on the den crest. Keshani, Gorm, a half-giant soldier and old
+Tauk died; four half-giants ran.
+
+XP, session 1 (paid at its end), split three ways, +10% each:
+
+| For | XP |
+|---|---|
+| Four tembo, 975 each, all killed by her | 3,900 |
+| Warrior: 16 Hit Dice defeated, 10 each | 160 |
+| Ranger: tracking and stealth to real effect (the trail, the den, the lie-up) | 300 |
+| Psionicist: PSPs to overcome (25 Sili, 19 Imra, 256 the hunt), 10 each | 3,000 |
+| Psionicist: PSPs to avoid a fight (80, the teleport), 15 each | 1,200 |
+| Psionicist: psionic foes defeated, four tembo of 4 HD, 100 a HD | 1,600 |
+| Red Furrow: Sili brought out alive | 100 |
+| **Total** | **10,260**: 3,420 a class, +10% = **3,762** each |
