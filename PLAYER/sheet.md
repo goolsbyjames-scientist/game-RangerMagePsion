@@ -73,7 +73,8 @@ slot, one nonweapon slot, one science and two devotions, one 2nd-level spell.
 - A natural 20 on a power check fails, costs half, and brings the book's
   ill effect for a 20 (house rules §5).
 
-**Her own powers** (psionicist 2: 1 science, 5 devotions, 1 defence)
+**Her own powers** (psionicist 3: 2 sciences, 7 devotions, 1 defence; the
+second defence mode isn't free for a tribal psionicist)
 
 | Power | Kind | Score | Cost | Source |
 |---|---|---|---|---|
@@ -83,6 +84,9 @@ slot, one nonweapon slot, one science and two devotions, one 2nd-level spell.
 | **Adrenaline Control** | devotion, psychometabolism | Con −3 = 15 | 8, then 4 a round | PHBR5 p.54 |
 | **Time Shift** | devotion, psychoportation | Int 19 / 17 / 13 for 1 / 2 / 3 rounds | 16 | PHBR5 p.72 |
 | **Phase** | devotion, psychoportation | Wis −1 = 16 | 6, then 6 a round | DS-WW p.82 |
+| **Metamorphosis** (3rd level) | science, psychometabolism | Con −6 = 12 | 21, then 1 a turn; 5 rounds' preparation | PHBR5 p.53 |
+| **Flesh Armor** (3rd level) | devotion, psychometabolism | Con −3 = 15 | 8, then 4 a round | PHBR5 p.60 |
+| **Heightened Senses** (3rd level) | devotion, psychometabolism | Con = 18 | 5, then 1 a round | PHBR5 p.61 |
 | **Mind Blank** | defence mode | Wis −7 = 10 | 0 | PHBR5 p.88 |
 
 **Her wild talent** (rolled; doesn't count against her slots)
@@ -143,6 +147,24 @@ slot, one nonweapon slot, one science and two devotions, one 2nd-level spell.
   to within 200 yards. She has no control over it.
 - **Planar Transposition:** swaps a 30-ft cube of this world for a piece of
   another plane while maintained.
+- **Metamorphosis:** after 5 rounds' preparation, she becomes anything of
+  about her own mass (a beast, a rock, a tree) with its AC and physical
+  attacks, keeping her hit points and THAC0 and her six abilities (house
+  rules §5); gear melds in. System shock to survive the change (99%); on a
+  failure the PSPs are spent and she's out 2d6 turns. Exactly 12: the
+  shock passes by itself and the form can be up to three times her mass. A
+  20: save vs. paralysation or the form is permanent.
+- **Flesh Armor:** her skin becomes unseen, weightless armour by the check
+  roll: 1 a shield (AC 9), 2 leather (8), 3–4 ring (7), 5–6 scale (6), 7–8
+  chain (5), 9–10 banded (4), 11+ plate (3); exactly 15, one better. Dex
+  adds. No penalty for armour, so she can cast in it (DRAFT, s2). It
+  doesn't stack with worn armour. A 20: ugly hair all over, shaved off or
+  −2 Cha.
+- **Heightened Senses:** sight and hearing ranges tripled (a face known at
+  400 yd by day); anyone hiding or moving silently while she watches has
+  their chance halved, and must try again when she starts looking; tracks
+  by scent like a hound (an Int check each turn, MV 6, a trail under a day
+  old); tastes poison and impurities in harmless traces.
 
 ## Spells: preserver 3
 
@@ -161,6 +183,7 @@ slot, one nonweapon slot, one science and two devotions, one 2nd-level spell.
 | **Sleep** | 2d4 Hit Dice of creatures fall asleep, the weakest first (4+3 HD at most) | PHB |
 | **Magic Missile** | two missiles, 1d4+1 each, never miss (three at 5th level) | PHB |
 | **Gardener's Touch** | makes the growth on a patch of ground one step more fertile | DS-DP p.66 |
+| **Invisibility** (2nd level; at 3rd level, learned 5 Thaumast) | she and what she carries vanish until she attacks, or it's dispelled | PHB |
 
 ## Class abilities
 
@@ -172,7 +195,7 @@ slot, one nonweapon slot, one science and two devotions, one 2nd-level spell.
   GM rolls both in secret. Two weapons at once in studded leather or
   lighter, with no penalty. Species enemy **gith** (+4 to hit them; −4 on
   reaction rolls with them). Priest spells from 8th level.
-- **Explorer:** Survival in four terrains, one more each ranger level
+- **Explorer:** Survival in five terrains, one more each ranger level
   (house rules §2); *Find the Path* once a week (a day's guidance toward an
   outdoor place she has a clue, map or research about); *Culture Sense*
   once a week (touch a member of a tribe or village; they save vs. spells,
@@ -189,10 +212,10 @@ slot, one nonweapon slot, one science and two devotions, one 2nd-level spell.
 
 ## Proficiencies
 
-- **Weapons (4; warrior, the best of her classes):** horn short bow, dagger,
-  dart, sling. All four are on the Explorer's and the tribal kit's lists;
+- **Weapons (5; warrior, the best of her classes; +1 at 3rd level):** horn
+  short bow, dagger, dart, sling, short sword (in bone: no wood). All four are on the Explorer's and the tribal kit's lists;
   the horn bow counts as a short bow (James, at the build).
-- **Nonweapon (20 slots):** 4 (the best of her classes) and 16 for Int 19
+- **Nonweapon (21 slots):** 4 (the best of her classes), +1 at 3rd level, and 16 for Int 19
   doubled by the Explorer kit (house rules §2). The doubled 8 sit on the
   Explorer's list.
 
@@ -216,9 +239,11 @@ slot, one nonweapon slot, one science and two devotions, one 2nd-level spell.
 | Heat Protection | 1 | Int −2 = 17 |
 | Alertness | 1 | Wis +1 = 18 |
 | Etiquette | 1 | Cha = 17 |
+| Rejuvenation (psionicist; 3rd level) | 1 | Wis −1 = 16 |
 
 - **Free:** Tracking (ranger; Wis 17, +1 at 3rd level = 18); Survival (Explorer; Int 19) in
-  **built places, forest, scrub plains and rocky badlands**, and her home
+  **built places, forest, scrub plains, rocky badlands and sandy wastes**
+  (sandy wastes at 3rd level), and her home
   ground, the Varreth land and the forest edge; Weather Sense (tribal; Wis
   −1 = 16); Fire-building (tribal; Wis −1 = 16); Planetology
   (restorationist; Wis = 17); Move Silently and Hiding (ranger, above); the

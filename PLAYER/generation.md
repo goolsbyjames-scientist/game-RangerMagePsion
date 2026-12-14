@@ -124,3 +124,8 @@ ranger d10 **7** → 2; preserver d4 **3** → 1; psionicist d6 **1** → 1;
 2nd. Tracking +1 (PHB, every three ranger levels); Move Silently and Hiding
 +1 (house rules §1, every two levels in the class). Saves unchanged (the
 best of warrior 3, wizard 3, psionicist 3).
+Choices (James, 5 Thaumast): Survival in sandy wastes; weapon slot short
+sword (bone); nonweapon slot Rejuvenation; Metamorphosis (science), Flesh
+Armor and Heightened Senses (devotions, all psychometabolism); Invisibility
+for the almanac (DMG, a new spell level: learn roll d100 **72** on 95%,
+learned).

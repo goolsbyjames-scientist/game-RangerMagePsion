@@ -52,6 +52,9 @@ polymorph **10** · breath **15** · spell **12**.
 | **Adrenaline Control** | 15 | 8, +4/round | 1d6 points among Str, Dex, Con |
 | **Time Shift** | 19 / 17 / 13 | 16 | skip 1 / 2 / 3 rounds ahead, untouchable; reappear nearby, +4 to hit |
 | **Phase** | 16 | 6, +6/round | through walls at ¼ move; physical attacks pass through; falls harmless; psionics vs her −4; +2 vs mind magic. Drop inside matter: 3d10, coma, ethereal. 20: save vs death +4 or disintegrate |
+| **Metamorphosis** | 12 | 21, +1/turn; 5 rounds' prep | any shape of about her mass: its AC and attacks, her hp and THAC0; system shock 99% (fail: out 2d6 turns); 20: save vs paralysation or stuck |
+| **Flesh Armor** | 15 | 8, +4/round | skin armour by the roll: 9–10 AC 4, 11+ AC 3 (exact 15: AC 2); Dex adds (AC −1, −2); not with leather; spells allowed (DRAFT) |
+| **Heightened Senses** | 18 | 5, +1/round | sight and hearing ×3; foes' Hiding and Move Silently halved; track by scent; taste poison |
 | **Shadow Walk** | 19 | 9 (18 unseen) | shadow to shadow within 1,000 yd |
 | **Teleport** | Int +1 to −6 | 10 and up | herself to a known place, any distance |
 | **Contact** | Wis 17, adjusted | 3 / 8 / 13 / 18 by level, +1/round | opens a mind for telepathy |
@@ -68,6 +71,7 @@ polymorph **10** · breath **15** · spell **12**.
 - **Sleep:** 2d4 HD asleep, weakest first, up to 4+3 HD.
 - **Shield:** stops magic missiles; AC 2 vs hurled, 3 vs small missiles, 4
   vs the rest; +1 saves vs frontal attacks.
+- **Invisibility** (2nd): she and her gear vanish until she attacks.
 - **Detect Magic** · **Read Magic** · **Gardener's Touch.**
 
 ## Proficiencies
@@ -76,7 +80,7 @@ polymorph **10** · breath **15** · spell **12**.
 |---|---|---|---|
 | Tracking | 18 | Alertness | 18 |
 | Move Silently | 19 leather, 21 none | Hiding | 20 leather, 21 none |
-| Survival (built places, forest, scrub plains, rocky badlands, home) | 19 | Direction Sense | 18 |
+| Survival (built places, forest, scrub plains, rocky badlands, sandy wastes, home) | 19 | Direction Sense | 18 |
 | Somatic Concealment (GM rolls) | 17 | Herbalism | 17 |
 | Hunting | 16 | Ancient History: Green Age | 18 |
 | Water Find | 19 | Heat Protection | 17 |
@@ -86,6 +90,7 @@ polymorph **10** · breath **15** · spell **12**.
 | Cartography | 17 | Reading/Writing | 20 |
 | Agriculture | 19 | Bowyer/Fletcher | 17 |
 | Etiquette | 17 | Elven | 19 |
+| Rejuvenation (meditating: 12 PSPs an hour) | 16 | | |
 
 Move Silently and Hiding: −4 off familiar ground; the GM rolls them.
 
