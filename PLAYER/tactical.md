@@ -28,6 +28,7 @@ as any change to the sheet that touches it (CLAUDE.md section 5).
 |---|---|---|---|
 | Bone dagger (two), melee | +2 | 1d4−1 (min 1) +7 | 1 |
 | Bone dagger, thrown | +5 | 1d4−1 (min 1) +7 | 2 (one each dagger), 10/20/30 yd |
+| Bone darts (three), thrown | +5 | 1d3−1 (min 1) +7 | 3, 10/20/40 yd |
 | Sling | +2 | 1d4+7 | 1, 50/100/200 yd |
 | Razorwing wing (Animal Affinity) | +3 | 2d4+7 (double on surprise) | 1 on a man-sized foe, 2 on a large one |
 | Razorwing bite | +3 | 1d4+7 | 1 |
@@ -99,7 +100,7 @@ Move Silently and Hiding: −4 off familiar ground; the GM rolls them.
 | Set | In a fight | AC | Spells |
 |---|---|---|---|
 | City or camp | robe; two daggers under it | 6 | yes |
-| Road | leather under the robe; two daggers, sling, 19 stones; pack | 4 | no |
+| Road | leather under the robe; two daggers, three darts, sling, 19 stones; pack | 4 | no |
 | Fight | the road set, pack dropped | 4 | no |
 | Casting | the road set, leather off | 6 | yes |
 

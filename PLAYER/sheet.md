@@ -265,6 +265,7 @@ damage, a 1 on d20 breaks it. Against gith, +4 to hit.
 | Weapon | To hit | Damage | Thrown or shot |
 |---|---|---|---|
 | Bone dagger (she has two) | melee +2 | 1d4−1 (min 1) +7 | 2 a round, 10/20/30 yd, +5 |
+| Bone darts (three) | thrown +5 | 1d3−1 (min 1) +7 | 3 a round, 10/20/40 yd |
 | Sling, 20 sling stones | shot +2 | 1d4 +7 | 1 a round, 50/100/200 yd |
 | Razorwing (Animal Affinity) | melee +3 | wing 2d4+7, bite 1d4+7 | in place of weapons |
 
@@ -282,6 +283,7 @@ of the PHB price; bone weapons 30% of the metal price (DS-RULES p.51).
 | Leather armour | 5 cp | 15 lb |
 | Bone dagger | 60 cp | ½ lb |
 | Second bone dagger: Keshani's belt knife, taken by the custom of the field (4 Thaumast) | — | ½ lb |
+| Three bone darts, bought in the Westgate yards (5 Thaumast) | 45 cp | ¾ lb |
 | Sling, 19 sling stones (one lies on the den crest) | 1 bit | 10 lb |
 | Tribal dress: robe (split by her wings 4 Thaumast; recut with a laced shoulder placket for the wings, 5 Thaumast), headcloth, sandals | 1 cp | 2 lb |
 | At the Varreth city house: a good linen city robe with a sash, a plain spare road robe (both recut with laced shoulder plackets for the wings), two headcloths, city sandals | — | — |
@@ -295,7 +297,7 @@ of the PHB price; bone weapons 30% of the metal price (DS-RULES p.51).
 | Charcoal and scraped hides for maps | 5 bits | 1 lb |
 | Spellbook, a planting almanac | (her own) | 3 lb |
 
-**Money: 45 cp 7 bits** (5 cp advance from Omri, Red Furrow, 3 Thaumast; 2 cp off the dead half-giants on the den crest, 4 Thaumast; 2 bits to Ossek for the chit; 24 cp from Fire's reconnaissance office, 5 Thaumast: 20 head money, 4 scout's wages).
+**Money: 7 bits** (5 cp advance from Omri, Red Furrow, 3 Thaumast; 2 cp off the dead half-giants on the den crest, 4 Thaumast; 2 bits to Ossek for the chit; 24 cp from Fire's reconnaissance office, 5 Thaumast: 20 head money, 4 scout's wages; 45 cp for three bone darts, 5 Thaumast).
 Owed to her: Omri, 5 cp when Sili is home and 20 cp when the attacks are
 shown to be over. (Fire paid in full, 5 Thaumast.)
 
@@ -304,7 +306,7 @@ shown to be over. (Fire paid in full, 5 Thaumast.)
 | Set | Worn and carried | AC | Spells | Heat |
 |---|---|---|---|---|
 | **City or camp** | robe, headcloth, sandals; two daggers under the robe; pouch (blanket at night) | 6 | yes | protected |
-| **Road** | leather under the robe, headcloth; two daggers, sling and stones; backpack with waterskins, rations, blanket, fire kit, seed pouch, hides and charcoal, spellbook | 4 | no | protected |
+| **Road** | leather under the robe, headcloth; two daggers, three darts, sling and stones; backpack with waterskins, rations, blanket, fire kit, seed pouch, hides and charcoal, spellbook | 4 | no | protected |
 | **Fight** | the road set, backpack dropped | 4 | no | protected |
 | **Casting** | the road set with the leather off (it rides in the pack) | 6 | yes | protected |
 
