@@ -56,6 +56,7 @@ polymorph **10** · breath **15** · spell **12**.
 | **Metamorphosis** | 12 | 21, +1/turn; 5 rounds' prep | any shape of about her mass: its AC and physical attacks (no specials or powers), her hp, THAC0 and Str; system shock 99% (fail: out 2d6 turns); 20: save vs paralysation or stuck. Razorwing: glide 24 only |
 | **Flesh Armor** | 15 | 8, +4/round | skin armour by the roll: 9–10 AC 4, 11+ AC 3 (exact 15: AC 2); Dex adds (AC −1, −2); not with leather; spells allowed (DRAFT) |
 | **Heightened Senses** | 18 | 5, +1/round | sight and hearing ×3; foes' Hiding and Move Silently halved; track by scent; taste poison |
+| **Accelerate** | 16 | 10, +10/round | movement and attacks doubled, −2 initiative; spells and powers not sped up; after, rest as many rounds as used |
 | **Shadow Walk** | 19 | 9 (18 unseen) | shadow to shadow within 1,000 yd |
 | **Teleport** | Int +1 to −6 | 10 and up | herself to a known place, any distance |
 | **Contact** | Wis 17, adjusted | 3 / 8 / 13 / 18 by level, +1/round | opens a mind for telepathy |
@@ -73,6 +74,7 @@ polymorph **10** · breath **15** · spell **12**.
 - **Shield:** stops magic missiles; AC 2 vs hurled, 3 vs small missiles, 4
   vs the rest; +1 saves vs frontal attacks.
 - **Invisibility** (2nd): she and her gear vanish until she attacks.
+- **Web** (2nd): up to eight 10-ft cubes within 15 yd, anchored; save vs. spell −2 or stuck; Str 18+ tears 2 ft/round; burns (2d4 inside); 6 turns; spider silk.
 - **Detect Magic** · **Read Magic** · **Gardener's Touch.**
 
 ## Proficiencies
@@ -81,7 +83,7 @@ polymorph **10** · breath **15** · spell **12**.
 |---|---|---|---|
 | Tracking | 18 | Alertness | 18 |
 | Move Silently | 20 leather, 22 none | Hiding | 21 leather, 22 none |
-| Survival (built places, forest, scrub plains, rocky badlands, sandy wastes, home) | 19 | Direction Sense | 18 |
+| Survival (built places, forest, scrub plains, rocky badlands, sandy wastes, mountains, home) | 19 | Direction Sense | 18 |
 | Somatic Concealment (GM rolls) | 17 | Herbalism | 17 |
 | Hunting | 16 | Ancient History: Green Age | 18 |
 | Water Find | 19 | Heat Protection | 17 |

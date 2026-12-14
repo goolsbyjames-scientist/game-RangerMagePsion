@@ -309,3 +309,4 @@ play wins.
 - **Walk depot → home, 18:50–19:40, 8 Thaumast**, field track after dusk (WILD by night, 1 in 6): d6 5, nothing. Home SAFE.
 - **Night of 8/9 Thaumast, Chamkar Varreth**: slept ~20:30–05:30. **Ranger 4, psionicist 4** landed (generation.md): hp 27, THAC0 17, PSP max 287. PSP 155 +3 walk +5 resting +108 sleep = **271/287**. Studied at waking (05:30–05:50): Sleep, Shield; Invisibility kept.
 - **9 Thaumast, off-screen**: Phirun's people left the depot at first light for their camp. Teshali at the depot asking the free hunters (none will go; see above).
+- **9 Thaumast, 05:50–09:50, Chamkar Varreth**: Savia copied Web from the witch's book into her almanac (learned). PSP +6/h resting over 4 h = +16 (capped) → 287/287.

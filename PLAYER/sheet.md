@@ -49,7 +49,8 @@ XP is split three ways (table rules §1).
 
 **Ranger 4 and psionicist 4** landed at Chamkar Varreth, the night of 8/9
 Thaumast (`generation.md`): +5 hp, THAC0 17, +12 PSPs, Move Silently and
-Hiding +1. Choices open (James): two devotions, one Survival terrain.
+Hiding +1. Chosen (9 Thaumast): Accelerate (devotion); mountains (Survival). One
+devotion still open.
 
 **Level 3 in all three classes** landed at the Varreth city house, the night
 of 4/5 Thaumast. Choices still open (James): one Survival terrain, one weapon
@@ -77,7 +78,7 @@ slot, one nonweapon slot, one science and two devotions, one 2nd-level spell.
 - A natural 20 on a power check fails, costs half, and brings the book's
   ill effect for a 20 (house rules §5).
 
-**Her own powers** (psionicist 3: 2 sciences, 7 devotions, 1 defence; the
+**Her own powers** (psionicist 4: 2 sciences, 9 devotions (one open), 1 defence; the
 second defence mode isn't free for a tribal psionicist)
 
 | Power | Kind | Score | Cost | Source |
@@ -91,6 +92,7 @@ second defence mode isn't free for a tribal psionicist)
 | **Metamorphosis** (3rd level) | science, psychometabolism | Con −6 = 12 | 21, then 1 a turn; 5 rounds' preparation | PHBR5 p.53 |
 | **Flesh Armor** (3rd level) | devotion, psychometabolism | Con −3 = 15 | 8, then 4 a round | PHBR5 p.60 |
 | **Heightened Senses** (3rd level) | devotion, psychometabolism | Con = 18 | 5, then 1 a round | PHBR5 p.61 |
+| **Accelerate** (4th level) | devotion, psychometabolism | Con −2 = 16 | 10, then 10 a round | DS-WW p.76 |
 | **Mind Blank** | defence mode | Wis −7 = 10 | 0 | PHBR5 p.88 |
 
 **Her wild talent** (rolled; doesn't count against her slots)
@@ -192,6 +194,7 @@ second defence mode isn't free for a tribal psionicist)
 | **Magic Missile** | two missiles, 1d4+1 each, never miss (three at 5th level) | PHB |
 | **Gardener's Touch** | makes the growth on a patch of ground one step more fertile | DS-DP p.66 |
 | **Invisibility** (2nd level; at 3rd level, learned 5 Thaumast) | she and what she carries vanish until she attacks, or it's dispelled | PHB |
+| **Web** (2nd level; copied from the witch's book, 9 Thaumast) | sticky strands fill up to eight 10-ft cubes within 15 yd, anchored between solid points; those caught save vs. spell at −2 or are stuck; Str 18+ tears 2 ft a round; fire burns it away (2d4 to those inside); lasts 6 turns; needs a bit of spider silk | PHB |
 
 ## Class abilities
 
@@ -250,8 +253,8 @@ second defence mode isn't free for a tribal psionicist)
 | Rejuvenation (psionicist; 3rd level) | 1 | Wis −1 = 16 |
 
 - **Free:** Tracking (ranger; Wis 17, +1 at 3rd level = 18); Survival (Explorer; Int 19) in
-  **built places, forest, scrub plains, rocky badlands and sandy wastes**
-  (sandy wastes at 3rd level), and her home
+  **built places, forest, scrub plains, rocky badlands, sandy wastes and
+  mountains** (sandy wastes at 3rd level, mountains at 4th), and her home
   ground, the Varreth land and the forest edge; Weather Sense (tribal; Wis
   −1 = 16); Fire-building (tribal; Wis −1 = 16); Planetology
   (restorationist; Wis = 17); Move Silently and Hiding (ranger, above); the
@@ -309,7 +312,7 @@ of the PHB price; bone weapons 30% of the metal price (DS-RULES p.51).
 | **A dark metal band**, worn on her hand: Veshket's; magic (Detect Magic, 8 Thaumast), what it does unknown (7/8 Thaumast) | — | — |
 | **A steel knife**, a plain working blade a hand long, in oiled leather: from Veshket's chest (7 Thaumast) | — | ½ lb |
 | A third bone dagger: the ravine witch's (7 Thaumast) | — | ½ lb |
-| **The witch's spellbook**: hide folios tied with thong, bloodied at one edge: Magic Missile, Shield, **Web** (new to her; 95% to learn when copied); margins in a coded shorthand (7 Thaumast) | — | 3 lb |
+| **The witch's spellbook**: hide folios tied with thong, bloodied at one edge: Magic Missile, Shield, **Web** (copied into her almanac 9 Thaumast); margins in a coded shorthand (7 Thaumast) | — | 3 lb |
 | Veshket's studded leather (cut for a big man), hardwood spear and club (7 Thaumast) | — | 33 lb |
 
 **Money: 68 cp 5 bits** (25 cp from Omri, Red Furrow, 8 Thaumast: 20 for the end of the attacks, 5 for Sili home; half of Veshket's chest, 86 cp, split with Rhiv on 8 Thaumast; 2 bits to Ossek for Nimol's tablet, 7 Thaumast; 5 cp advance from Omri, Red Furrow, 3 Thaumast; 2 cp off the dead half-giants on the den crest, 4 Thaumast; 2 bits to Ossek for the chit; 24 cp from Fire's reconnaissance office, 5 Thaumast: 20 head money, 4 scout's wages; 45 cp for three bone darts, 5 Thaumast).
