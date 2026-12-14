@@ -41,18 +41,22 @@ infravision 60 ft; gains Survival free at 3rd level.
 
 | Class | Level | XP | Next |
 |---|---|---|---|
-| Ranger (Explorer) | 3 (4th lands at her next safe night's sleep) | 9,873 | 9,000 |
+| Ranger (Explorer) | 4 | 9,873 | 18,000 |
 | Preserver (restorationist) | 3 | 9,873 | 10,000 |
-| Psionicist (tribal) | 3 (4th lands at her next safe night's sleep) | 9,873 | 8,800 |
+| Psionicist (tribal) | 4 | 9,873 | 16,500 |
 
 XP is split three ways (table rules §1).
+
+**Ranger 4 and psionicist 4** landed at Chamkar Varreth, the night of 8/9
+Thaumast (`generation.md`): +5 hp, THAC0 17, +12 PSPs, Move Silently and
+Hiding +1. Choices open (James): two devotions, one Survival terrain.
 
 **Level 3 in all three classes** landed at the Varreth city house, the night
 of 4/5 Thaumast. Choices still open (James): one Survival terrain, one weapon
 slot, one nonweapon slot, one science and two devotions, one 2nd-level spell.
 
-- **hp 22.** Rolled openly (multi-class, PHB p.61; 3rd level +8, `generation.md`).
-- **THAC0 18** (ranger 3). Melee +3 to hit, +7 damage. Thrown weapons +5 to
+- **hp 27.** Rolled openly (multi-class, PHB p.61; 3rd level +8, 4th +5, `generation.md`).
+- **THAC0 17** (ranger 4). Melee +3 to hit, +7 damage. Thrown weapons +5 to
   hit (Str +3, Dex +2), +7 damage. Slings +2 to hit, +7 damage. Bows get Dex
   +2 only, unless made for her Strength.
 - **AC 4** in leather (8, Dex −4); **AC 6** without armour.
@@ -62,10 +66,10 @@ slot, one nonweapon slot, one science and two devotions, one 2nd-level spell.
   (Wis 17); +2 more against enchantment and charm (psionicist).
 - **MV 12.**
 
-## Psionics: 275 PSPs
+## Psionics: 287 PSPs
 
-- **PSPs 275:** 55 as a psionicist (Wis 17: 24, +4 Int, +3 Con; +12 at 2nd
-  level, +12 at 3rd; PHBR5 Table 5) and 220 from her tribal wild talent
+- **PSPs 287:** 67 as a psionicist (Wis 17: 24, +4 Int, +3 Con; +12 at 2nd
+  level, +12 at 3rd, +12 at 4th; PHBR5 Table 5) and 220 from her tribal wild talent
   (DS-WW p.28). +12 a level.
 - **Disciplines:** psychometabolism (primary), psychoportation. In no other
   discipline may she know as many sciences or devotions as in her primary;
@@ -193,8 +197,8 @@ second defence mode isn't free for a tribal psionicist)
 
 - **Ranger:** tracking (18: +1 at 3rd level, PHB); **Move Silently** and
   **Hiding** as proficiencies (house rules §1), in studded leather or
-  lighter: **19** and **20** in leather, **21** and **21** with no armour
-  (Dex 18; half-elf +1 Hiding; armour /5; +1 at ranger 3, house rules §1). Full on familiar ground (her Survival terrains and home
+  lighter: **20** and **21** in leather, **22** and **22** with no armour
+  (Dex 18; half-elf +1 Hiding; armour /5; +1 at ranger 3 and 4, house rules §1). Full on familiar ground (her Survival terrains and home
   ground), −4 elsewhere; Hiding needs something to hide in or behind. The
   GM rolls both in secret. Two weapons at once in studded leather or
   lighter, with no penalty. Species enemy **gith** (+4 to hit them; −4 on

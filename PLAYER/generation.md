@@ -129,3 +129,13 @@ sword (bone); nonweapon slot Rejuvenation; Metamorphosis (science), Flesh
 Armor and Heightened Senses (devotions, all psychometabolism); Invisibility
 for the almanac (DMG, a new spell level: learn roll d100 **72** on 95%,
 learned).
+
+## Ranger 4 and psionicist 4 (night of 8/9 Thaumast, Chamkar Varreth)
+
+Hit points as at 3rd level (each levelling class's die ÷3, rounded down, at
+least 1, plus a third of Con's +4 for each: 2⅔, rounded up to 3, DRAFT in
+her favour), one open `python3` run, seed **1264063333**: ranger d10 **3** →
+1; psionicist d6 **2** → 1 (minimum); +3. **+5: 27 hp.** THAC0 17 (ranger 4).
+PSPs +12: 287. Move Silently and Hiding +1 (house rules §1, ranger 4).
+Tracking, saves and proficiency slots unchanged. Psionicist 4 (PHBR5 Table
+4): two devotions. Explorer: one Survival terrain. Choices: James.

@@ -6,10 +6,10 @@ as any change to the sheet that touches it (CLAUDE.md section 5).
 
 ## At a glance
 
-- Half-elf ranger 3 / preserver 3 / psionicist 3. Neutral good.
-- **hp 22** (+8 as a razorwing) · **AC 4** in leather, **6** without
-  armour · **THAC0 18** · **MV 12** · infravision 60 ft.
-- **275 PSPs** · **spells a day: two 1st, one 2nd** (none in armour) · Mind Blank always up.
+- Half-elf ranger 4 / preserver 3 / psionicist 4. Neutral good.
+- **hp 27** (+8 as a razorwing) · **AC 4** in leather, **6** without
+  armour · **THAC0 17** · **MV 12** · infravision 60 ft.
+- **287 PSPs** · **spells a day: two 1st, one 2nd** (none in armour) · Mind Blank always up.
 
 ## Abilities
 
@@ -80,7 +80,7 @@ polymorph **10** · breath **15** · spell **12**.
 | Check | | Check | |
 |---|---|---|---|
 | Tracking | 18 | Alertness | 18 |
-| Move Silently | 19 leather, 21 none | Hiding | 20 leather, 21 none |
+| Move Silently | 20 leather, 22 none | Hiding | 21 leather, 22 none |
 | Survival (built places, forest, scrub plains, rocky badlands, sandy wastes, home) | 19 | Direction Sense | 18 |
 | Somatic Concealment (GM rolls) | 17 | Herbalism | 17 |
 | Hunting | 16 | Ancient History: Green Age | 18 |
