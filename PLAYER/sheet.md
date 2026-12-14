@@ -263,12 +263,13 @@ of the PHB price; bone weapons 30% of the metal price (DS-RULES p.51).
 | Backpack, small belt pouch, blanket | 3 cp 2 bits | 6 lb |
 | Rations, 1 week | 3 cp | 14 lb |
 | A half-giant's obsidian knife and ration net, off the den crest (4 Thaumast) | — | 3 lb |
+| Ossek's clay chit under Earth's mark: four tembo heads witnessed (Fire's head money) | 2 bits | — |
 | Fire kit (flint, obsidian striker, tinder) | 5 bits | ½ lb |
 | Seed pouch | 2 bits | ¼ lb |
 | Charcoal and scraped hides for maps | 5 bits | 1 lb |
 | Spellbook, a planting almanac | (her own) | 3 lb |
 
-**Money: 21 cp 9 bits** (5 cp advance from Omri, Red Furrow, 3 Thaumast; 2 cp off the dead half-giants on the den crest, 4 Thaumast).
+**Money: 21 cp 7 bits** (5 cp advance from Omri, Red Furrow, 3 Thaumast; 2 cp off the dead half-giants on the den crest, 4 Thaumast; 2 bits to Ossek for the chit).
 Owed to her: Omri, 5 cp when Sili is home and 20 cp when the attacks are
 shown to be over; Fire (Keshani's terms, she is dead): 5 cp a tembo head,
 four killed, and 2 cp a day with water for 3 and 4 Thaumast.
