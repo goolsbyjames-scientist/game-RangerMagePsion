@@ -47,5 +47,9 @@ coordinates, and the module code).
   `nibenay-region-day.png`; the ravine at (-21.5, -1.5) is Losthome's east
   edge; roadhead RG09 (-13.65, -0.05); muster at the Arena provisioning
   yard on the arena map.
+- **M05** Rootfall Ravine: about (-13.2, +4.05) mi, px (473, 949) on
+  `nibenay-region-day.png`: the Green Age walled ruin at the Windbreak
+  foot, deepest Crescent Forest; 4.1 mi N of the depot (RG09), ~7 trail
+  miles. Seep from the mountain wall; ravine N to S.
 - **M04** Red Furrow: about (-12.9, +0.6) mi on `nibenay-region-day.png`,
   ~1 mi NE of the depot (RG09); the den ~0.6 mi N into the forest (the render puts the forest N of the estates; fixed s1). Player maps: `PLAYER/maps/red-furrow.jpg`, `forest-edge.jpg`.
