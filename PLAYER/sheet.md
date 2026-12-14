@@ -303,7 +303,7 @@ shown to be over. (Fire paid in full, 5 Thaumast.)
 
 | Set | Worn and carried | AC | Spells | Heat |
 |---|---|---|---|---|
-| **City or camp** | robe, headcloth, sandals; dagger under the robe; pouch (blanket at night) | 6 | yes | protected |
+| **City or camp** | robe, headcloth, sandals; two daggers under the robe; pouch (blanket at night) | 6 | yes | protected |
 | **Road** | leather under the robe, headcloth; two daggers, sling and stones; backpack with waterskins, rations, blanket, fire kit, seed pouch, hides and charcoal, spellbook | 4 | no | protected |
 | **Fight** | the road set, backpack dropped | 4 | no | protected |
 | **Casting** | the road set with the leather off (it rides in the pack) | 6 | yes | protected |

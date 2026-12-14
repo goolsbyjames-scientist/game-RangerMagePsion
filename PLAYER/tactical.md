@@ -98,7 +98,7 @@ Move Silently and Hiding: −4 off familiar ground; the GM rolls them.
 
 | Set | In a fight | AC | Spells |
 |---|---|---|---|
-| City or camp | robe; dagger under it | 6 | yes |
+| City or camp | robe; two daggers under it | 6 | yes |
 | Road | leather under the robe; two daggers, sling, 19 stones; pack | 4 | no |
 | Fight | the road set, pack dropped | 4 | no |
 | Casting | the road set, leather off | 6 | yes |
