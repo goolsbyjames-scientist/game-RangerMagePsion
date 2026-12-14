@@ -287,3 +287,7 @@ play wins.
 - **Home, 07:55, 8 Thaumast**: Savia walked the field track to Chamkar Varreth (heat at 08:00: 15, pass). Phalla at the gate. Her room, her own mat, the house's water.
 - **M05 ENDED (won by pact), 7 Thaumast 16:05**: Rath, Sopha and Duan home alive. Khelvash holds the ravine on Savia's terms (no defilers, no prisoners; her mind on them); the ravine's water is hers when she passes, and Lio guides her in the forest. Tribute on the free hunters' camps ends with Veshket. Vorn is finished as a leader (his own men saw him give in); Teg follows Khelvash now; the hard men are three and quiet. The garden and the panels untouched. Phirun's people (the free camps) +1 with Savia; Nimol's trade through Phirun possible. **Tazheri's buyer still comes** to the old exchange at dusk 12 Thaumast (M06, outline): nobody has told him she's dead.
 - **Joss** stays in the witch's room at the ravine, 1 hp, with her things left as they lie (her tally hide on the wall). Savia promised to look in on 8 Thaumast.
+
+## Session 4 (8 Thaumast, Sun Ascending)
+
+- **Teshali** (M03) rode out to Chamkar Varreth on 7 Thaumast while Savia was in the forest, asking for "the Varreth girl who killed the tembo" as a forest guide; told Phalla he'd call again. Arrives at the gate ~08:30 on 8 Thaumast with one Earth guard (Jass) on a kank. The goats-and-dog village (line 61) is not named yet; not Phum Sla.
