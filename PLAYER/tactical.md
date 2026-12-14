@@ -57,6 +57,7 @@ polymorph **10** · breath **15** · spell **12**.
 | **Flesh Armor** | 15 | 8, +4/round | skin armour by the roll: 9–10 AC 4, 11+ AC 3 (exact 15: AC 2); Dex adds (AC −1, −2); not with leather; spells allowed (DRAFT) |
 | **Heightened Senses** | 18 | 5, +1/round | sight and hearing ×3; foes' Hiding and Move Silently halved; track by scent; taste poison |
 | **Accelerate** | 16 | 10, +10/round | movement and attacks doubled, −2 initiative; spells and powers not sped up; after, rest as many rounds as used |
+| **Pocket Dimension** | 17 | 14, +3/turn | a 5-ft cube of space, weightless, its hatch (0 to 5 ft) floating by her within 10 yd; she reaches in, can't enter; contents fall out where the hatch is when it ends; air for a living thing ~15 min unless left ajar; exact 17: up to 10 ft a side; 20: what's put in is lost |
 | **Shadow Walk** | 19 | 9 (18 unseen) | shadow to shadow within 1,000 yd |
 | **Teleport** | Int +1 to −6 | 10 and up | herself to a known place, any distance |
 | **Contact** | Wis 17, adjusted | 3 / 8 / 13 / 18 by level, +1/round | opens a mind for telepathy |

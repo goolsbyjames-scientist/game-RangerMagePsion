@@ -49,8 +49,8 @@ XP is split three ways (table rules §1).
 
 **Ranger 4 and psionicist 4** landed at Chamkar Varreth, the night of 8/9
 Thaumast (`generation.md`): +5 hp, THAC0 17, +12 PSPs, Move Silently and
-Hiding +1. Chosen (9 Thaumast): Accelerate (devotion); mountains (Survival). One
-devotion still open.
+Hiding +1. Chosen (9 Thaumast): Accelerate and Pocket Dimension (devotions);
+mountains (Survival).
 
 **Level 3 in all three classes** landed at the Varreth city house, the night
 of 4/5 Thaumast. Choices still open (James): one Survival terrain, one weapon
@@ -78,7 +78,7 @@ slot, one nonweapon slot, one science and two devotions, one 2nd-level spell.
 - A natural 20 on a power check fails, costs half, and brings the book's
   ill effect for a 20 (house rules §5).
 
-**Her own powers** (psionicist 4: 2 sciences, 9 devotions (one open), 1 defence; the
+**Her own powers** (psionicist 4: 2 sciences, 9 devotions, 1 defence; the
 second defence mode isn't free for a tribal psionicist)
 
 | Power | Kind | Score | Cost | Source |
@@ -93,6 +93,7 @@ second defence mode isn't free for a tribal psionicist)
 | **Flesh Armor** (3rd level) | devotion, psychometabolism | Con −3 = 15 | 8, then 4 a round | PHBR5 p.60 |
 | **Heightened Senses** (3rd level) | devotion, psychometabolism | Con = 18 | 5, then 1 a round | PHBR5 p.61 |
 | **Accelerate** (4th level) | devotion, psychometabolism | Con −2 = 16 | 10, then 10 a round | DS-WW p.76 |
+| **Pocket Dimension** (4th level) | devotion, psychoportation | Wis = 17 | 14, then 3 a turn | DS-WW p.83 |
 | **Mind Blank** | defence mode | Wis −7 = 10 | 0 | PHBR5 p.88 |
 
 **Her wild talent** (rolled; doesn't count against her slots)
