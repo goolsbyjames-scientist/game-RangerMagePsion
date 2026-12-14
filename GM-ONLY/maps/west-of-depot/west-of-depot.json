@@ -1,0 +1,239 @@
+{
+ "mapkit": 2,
+ "meta": {
+  "name": "west-of-depot", "view": "gm", "title": "West of the depot",
+  "subtitle": "Home, the depot and where Joss says the old exchange is, as Savia knows them on 8 Thaumast",
+  "units": "mi", "world_size": [12.0, 8.1], "ppu": 110.0, "image_px": [1320, 891], "north_deg": 0.0,
+  "grid": null, "seed": 1, "origin": "top-left; +x right, +y down",
+  "sheet": {"map_offset_px": [26, 26], "panel_px": 360},
+  "fog": {"soft": 0.1, "soft_px": 10.7, "color": "#3B3026"},
+  "files": {
+   "layout": "west-of-depot-layout.png", "gm": "west-of-depot-gm.png",
+   "gm-preview": "west-of-depot-gm-preview.jpg", "player-all": "west-of-depot-player-all.png",
+   "player-all-preview": "west-of-depot-player-all-preview.jpg"
+  }
+ },
+ "layers": {
+  "ground": 0, "underlay": 5, "zone": 20, "floor": 20, "terrain": 20, "water": 20, "island": 20,
+  "vegetation": 20, "road_edge": 38, "road": 40, "plaza": 42, "bridge": 44, "block": 48,
+  "building": 50, "furniture": 54, "detail": 55, "grid": 58, "wall": 60, "gate": 61, "door": 62,
+  "tree": 66, "outline": 80, "anno": 85, "marker": 90, "label": 100
+ },
+ "groups": {},
+ "features": [
+  {
+   "id": "ground-1", "name": null, "kind": "ground", "layer": "ground", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[0.0, 0.0], [12.0, 0.0], [12.0, 8.1], [0.0, 8.1]],
+    "px": [[0.0, 0.0], [1320.0, 0.0], [1320.0, 891.0], [0.0, 891.0]]
+   },
+   "props": {"material": "sand"}
+  },
+  {
+   "id": "zone-1", "name": "Verdant Belt", "kind": "zone", "layer": "zone", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[0.0, 4.4], [12.0, 4.0], [12.0, 8.1], [0.0, 8.1]],
+    "px": [[0.0, 484.0], [1320.0, 440.0], [1320.0, 891.0], [0.0, 891.0]]
+   },
+   "props": {"material": "grass"}
+  },
+  {
+   "id": "forest-1", "name": "Crescent Forest", "kind": "forest", "layer": "vegetation",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [
+     [0.0, 0.0], [12.0, 0.0], [12.0, 3.3], [10.7, 2.9], [10.0, 2.85], [9.3, 3.6], [8.5, 3.65],
+     [8.0, 4.4], [7.3, 4.6], [6.3, 4.9], [5.0, 5.05], [3.5, 4.9], [2.0, 5.3], [0.0, 5.6]
+    ],
+    "px": [
+     [0.0, 0.0], [1320.0, 0.0], [1320.0, 363.0], [1177.0, 319.0], [1100.0, 313.5], [1023.0, 396.0],
+     [935.0, 401.5], [880.0, 484.0], [803.0, 506.0], [693.0, 539.0], [550.0, 555.5], [385.0, 539.0],
+     [220.0, 583.0], [0.0, 616.0]
+    ]
+   }
+  },
+  {
+   "id": "zone-2", "name": "disputed strip", "kind": "zone", "layer": "zone", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[0.0, 6.1], [4.5, 6.5], [6.3, 6.9], [9.2, 6.1], [10.9, 8.1], [0.0, 8.1]],
+    "px": [
+     [0.0, 671.0], [495.0, 715.0], [693.0, 759.0], [1012.0, 671.0], [1199.0, 891.0], [0.0, 891.0]
+    ]
+   },
+   "props": {"material": "#c9a27a"}
+  },
+  {
+   "id": "field-1", "name": "Khem fields", "kind": "field", "layer": "vegetation", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[8.3, 3.75], [8.9, 3.75], [8.9, 4.25], [8.3, 4.25]],
+    "px": [[913.0, 412.5], [979.0, 412.5], [979.0, 467.5], [913.0, 467.5]]
+   },
+   "props": {"spacing": 0.1296, "angle": 0}
+  },
+  {
+   "id": "field-2", "name": "Varreth fields", "kind": "field", "layer": "vegetation", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[9.1, 3.15], [10.2, 3.4], [9.9, 4.1], [9.0, 4.05]],
+    "px": [[1001.0, 346.5], [1122.0, 374.0], [1089.0, 451.0], [990.0, 445.5]]
+   },
+   "props": {"spacing": 0.1296, "angle": 90}
+  },
+  {
+   "id": "road-1", "name": "the Belt road", "kind": "road", "layer": "road", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [
+     [3.9, 8.1], [6.3, 6.3], [8.1, 5.0], [8.8, 4.35], [9.5, 3.9], [10.1, 3.6], [10.7, 2.6],
+     [12.0, 2.4]
+    ],
+    "px": [
+     [429.0, 891.0], [693.0, 693.0], [891.0, 550.0], [968.0, 478.5], [1045.0, 429.0],
+     [1111.0, 396.0], [1177.0, 286.0], [1320.0, 264.0]
+    ],
+    "width": 0.07, "width_px": 7.7
+   },
+   "props": {"material": "road"}
+  },
+  {
+   "id": "road-2", "name": "the depot spur", "kind": "road", "layer": "road", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [[12.0, 5.35], [11.0, 5.2], [9.3, 4.9], [7.85, 4.65]],
+    "px": [[1320.0, 588.5], [1210.0, 572.0], [1023.0, 539.0], [863.5, 511.5]],
+    "width": 0.04, "width_px": 5.0
+   },
+   "props": {"material": "road"}
+  },
+  {
+   "id": "road-3", "name": "field track", "kind": "road", "layer": "road", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [[7.85, 4.65], [8.6, 4.0], [9.7, 3.2]],
+    "px": [[863.5, 511.5], [946.0, 440.0], [1067.0, 352.0]],
+    "width": 0.04, "width_px": 3.9
+   },
+   "props": {"material": "road"}
+  },
+  {
+   "id": "district-1", "name": "?", "kind": "district", "layer": "outline", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [
+     [5.2, 5.1], [5.19, 5.24], [5.14, 5.38], [5.07, 5.52], [4.97, 5.65], [4.85, 5.77], [4.7, 5.88],
+     [4.53, 5.97], [4.35, 6.05], [4.15, 6.12], [3.94, 6.16], [3.72, 6.19], [3.5, 6.2], [3.28, 6.19],
+     [3.06, 6.16], [2.85, 6.12], [2.65, 6.05], [2.47, 5.97], [2.3, 5.88], [2.15, 5.77],
+     [2.03, 5.65], [1.93, 5.52], [1.86, 5.38], [1.81, 5.24], [1.8, 5.1], [1.81, 4.96], [1.86, 4.82],
+     [1.93, 4.68], [2.03, 4.55], [2.15, 4.43], [2.3, 4.32], [2.47, 4.23], [2.65, 4.15],
+     [2.85, 4.08], [3.06, 4.04], [3.28, 4.01], [3.5, 4.0], [3.72, 4.01], [3.94, 4.04], [4.15, 4.08],
+     [4.35, 4.15], [4.53, 4.23], [4.7, 4.32], [4.85, 4.43], [4.97, 4.55], [5.07, 4.68],
+     [5.14, 4.82], [5.19, 4.96]
+    ],
+    "px": [
+     [572.0, 561.0], [570.4, 576.8], [565.6, 592.3], [557.8, 607.3], [546.9, 621.5], [533.4, 634.7],
+     [517.2, 646.6], [498.8, 657.0], [478.5, 665.8], [456.6, 672.8], [433.4, 677.9], [409.4, 681.0],
+     [385.0, 682.0], [360.6, 681.0], [336.6, 677.9], [313.4, 672.8], [291.5, 665.8], [271.2, 657.0],
+     [252.8, 646.6], [236.6, 634.7], [223.1, 621.5], [212.2, 607.3], [204.4, 592.3], [199.6, 576.8],
+     [198.0, 561.0], [199.6, 545.2], [204.4, 529.7], [212.2, 514.7], [223.1, 500.5], [236.6, 487.3],
+     [252.8, 475.4], [271.2, 465.0], [291.5, 456.2], [313.4, 449.2], [336.6, 444.1], [360.6, 441.0],
+     [385.0, 440.0], [409.4, 441.0], [433.4, 444.1], [456.6, 449.2], [478.5, 456.2], [498.8, 465.0],
+     [517.2, 475.4], [533.4, 487.3], [546.9, 500.5], [557.8, 514.7], [565.6, 529.7], [570.4, 545.2]
+    ]
+   }
+  },
+  {
+   "id": "marker-chamkar-varreth-home", "name": "Chamkar Varreth: home", "kind": "marker",
+   "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[9.7, 3.2]], "px": [[1067.0, 352.0]]},
+   "props": {"number": 1}
+  },
+  {
+   "id": "marker-red-furrow-house-khem", "name": "Red Furrow (House Khem)", "kind": "marker",
+   "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[8.6, 4.0]], "px": [[946.0, 440.0]]},
+   "props": {"number": 2}
+  },
+  {
+   "id": "marker-forest-edge-depot-where-the-kirre-broke",
+   "name": "Forest-edge depot: where the kirre broke its crate; the hunt starts here",
+   "kind": "marker", "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[7.85, 4.65]], "px": [[863.5, 511.5]]},
+   "props": {"number": 3}
+  },
+  {
+   "id": "marker-teshs-rest", "name": "Tesh's Rest", "kind": "marker", "layer": "marker",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[11.0, 5.2]], "px": [[1210.0, 572.0]]},
+   "props": {"number": 4}
+  },
+  {
+   "id": "marker-rootfall-ravine-khelvashs-company", "name": "Rootfall Ravine (Khelvash's company)",
+   "kind": "marker", "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[7.85, 0.55]], "px": [[863.5, 60.5]]},
+   "props": {"number": 5}
+  },
+  {
+   "id": "marker-the-old-exchange-somewhere-in-the-dashed",
+   "name": "The old exchange, somewhere in the dashed ring: Joss's word only (forest edge, about half a day W of the depot, toward the Gulg road). Not seen.",
+   "kind": "marker", "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[3.5, 5.1]], "px": [[385.0, 561.0]]},
+   "props": {"number": 6}
+  },
+  {
+   "id": "label-1", "name": "CRESCENT FOREST", "kind": "label", "layer": "label", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[4.0, 2.0]], "px": [[440.0, 220.0]]},
+   "props": {"text": "CRESCENT FOREST", "angle": 0.0, "style": "title"}
+  },
+  {
+   "id": "label-2", "name": "the Verdant Belt", "kind": "label", "layer": "label", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[10.5, 6.0]], "px": [[1155.0, 660.0]]},
+   "props": {"text": "the Verdant Belt", "angle": 0.0, "style": "normal"}
+  },
+  {
+   "id": "label-3", "name": "disputed strip (Nibenay / Gulg)", "kind": "label", "layer": "label",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[3.0, 7.4]], "px": [[330.0, 814.0]]},
+   "props": {"text": "disputed strip (Nibenay / Gulg)", "angle": 0.0, "style": "normal"}
+  },
+  {
+   "id": "label-4", "name": "Belt road to Gulg", "kind": "label", "layer": "label", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[4.9, 6.7]], "px": [[539.0, 737.0]]},
+   "props": {"text": "Belt road to Gulg", "angle": 0.0, "style": "normal"}
+  },
+  {
+   "id": "label-5", "name": "to the West Gate, ~13 mi", "kind": "label", "layer": "label",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[11.3, 2.1]], "px": [[1243.0, 231.0]]},
+   "props": {"text": "to the West Gate, ~13 mi", "angle": 0.0, "style": "normal"}
+  },
+  {
+   "id": "label-6", "name": "home to the depot: ~2.5 mi", "kind": "label", "layer": "label",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[9.1, 5.35]], "px": [[1001.0, 588.5]]},
+   "props": {"text": "home to the depot: ~2.5 mi", "angle": 0.0, "style": "normal"}
+  },
+  {
+   "id": "label-7", "name": "depot to the ring: ~4-5 mi", "kind": "label", "layer": "label",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[5.5, 4.35]], "px": [[605.0, 478.5]]},
+   "props": {"text": "depot to the ring: ~4-5 mi", "angle": 0.0, "style": "normal"}
+  }
+ ]
+}
