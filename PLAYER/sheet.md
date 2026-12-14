@@ -297,14 +297,19 @@ of the PHB price; bone weapons 30% of the metal price (DS-RULES p.51).
 | A half-giant's obsidian knife and ration net, off the den crest (4 Thaumast) | — | 3 lb |
 | **Guest-right at Tesh's Rest**: water and a roof for her and two with her, any time, said by Elder Ostran before the hold (5 Thaumast) | — | — |
 | **Vashara's token**: fired clay, Fire's flame-mark and the reconnaissance office's open eye, her name: one of Vashara's independent scouts. Fire patrols and posts give her water and shade and take her report (5 Thaumast) | — | — |
+| **The Khem guest-mark**: a carved bone token from Omri: shade, water and a mat at any Khem holding, and a hearing at Khem's city house (8 Thaumast) | — | — |
 | Fire kit (flint, obsidian striker, tinder) | 5 bits | ½ lb |
 | Seed pouch | 2 bits | ¼ lb |
 | Charcoal and scraped hides for maps | 5 bits | 1 lb |
 | Spellbook, a planting almanac | (her own) | 3 lb |
+| **A dark metal band**, worn on her hand: Veshket's; magic (Detect Magic, 8 Thaumast), what it does unknown (7/8 Thaumast) | — | — |
+| **A steel knife**, a plain working blade a hand long, in oiled leather: from Veshket's chest (7 Thaumast) | — | ½ lb |
+| A third bone dagger: the ravine witch's (7 Thaumast) | — | ½ lb |
+| **The witch's spellbook**: hide folios tied with thong, bloodied at one edge: Magic Missile, Shield, **Web** (new to her; 95% to learn when copied); margins in a coded shorthand (7 Thaumast) | — | 3 lb |
+| Veshket's studded leather (cut for a big man), hardwood spear and club (7 Thaumast) | — | 33 lb |
 
-**Money: 7 bits** (5 cp advance from Omri, Red Furrow, 3 Thaumast; 2 cp off the dead half-giants on the den crest, 4 Thaumast; 2 bits to Ossek for the chit; 24 cp from Fire's reconnaissance office, 5 Thaumast: 20 head money, 4 scout's wages; 45 cp for three bone darts, 5 Thaumast).
-Owed to her: Omri, 5 cp when Sili is home and 20 cp when the attacks are
-shown to be over. (Fire paid in full, 5 Thaumast.)
+**Money: 68 cp 5 bits** (25 cp from Omri, Red Furrow, 8 Thaumast: 20 for the end of the attacks, 5 for Sili home; half of Veshket's chest, 86 cp, split with Rhiv on 8 Thaumast; 2 bits to Ossek for Nimol's tablet, 7 Thaumast; 5 cp advance from Omri, Red Furrow, 3 Thaumast; 2 cp off the dead half-giants on the den crest, 4 Thaumast; 2 bits to Ossek for the chit; 24 cp from Fire's reconnaissance office, 5 Thaumast: 20 head money, 4 scout's wages; 45 cp for three bone darts, 5 Thaumast).
+Nothing owed. (Fire paid in full, 5 Thaumast; Omri paid in full, 8 Thaumast.)
 
 ## Gear sets
 

@@ -5,7 +5,7 @@
 
 | Group or person | Standing | Why |
 |---|---|---|
-| Omri and Red Furrow (House Khem) | +1 known | brought Sili out alive |
+| Omri and Red Furrow (House Khem) | +1 known | brought Sili out alive; ended the attacks; Khem guest-mark |
 | Rhiv (free ranger, forest depot) | +2 trusted | saw her kill all four tembo, and lived |
 | Fire's forest depot | +1 known | the scout who killed the pack |
 | Fire's reconnaissance office (Vashara) | +1 known | brought in Keshani's seal and the true telling; one of Vashara's independent scouts |
