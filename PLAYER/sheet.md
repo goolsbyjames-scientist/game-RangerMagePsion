@@ -282,7 +282,6 @@ of the PHB price; bone weapons 30% of the metal price (DS-RULES p.51).
 | Leather armour | 5 cp | 15 lb |
 | Bone dagger | 60 cp | ½ lb |
 | Second bone dagger: Keshani's belt knife, taken by the custom of the field (4 Thaumast) | — | ½ lb |
-| To hand in to Fire: Keshani's seal; her agafari-wood sword with obsidian teeth (wood: never used, her kit) | — | 3 lb |
 | Sling, 19 sling stones (one lies on the den crest) | 1 bit | 10 lb |
 | Tribal dress: robe (split by her wings 4 Thaumast; recut with a laced shoulder placket for the wings, 5 Thaumast), headcloth, sandals | 1 cp | 2 lb |
 | At the Varreth city house: a good linen city robe with a sash, a plain spare road robe (both recut with laced shoulder plackets for the wings), two headcloths, city sandals | — | — |
@@ -290,16 +289,15 @@ of the PHB price; bone weapons 30% of the metal price (DS-RULES p.51).
 | Backpack, small belt pouch, blanket | 3 cp 2 bits | 6 lb |
 | Rations, 1 week | 3 cp | 14 lb |
 | A half-giant's obsidian knife and ration net, off the den crest (4 Thaumast) | — | 3 lb |
-| Ossek's clay chit under Earth's mark: four tembo heads witnessed (Fire's head money) | 2 bits | — |
+| **Vashara's token**: fired clay, Fire's flame-mark and the reconnaissance office's open eye, her name: one of Vashara's independent scouts. Fire patrols and posts give her water and shade and take her report (5 Thaumast) | — | — |
 | Fire kit (flint, obsidian striker, tinder) | 5 bits | ½ lb |
 | Seed pouch | 2 bits | ¼ lb |
 | Charcoal and scraped hides for maps | 5 bits | 1 lb |
 | Spellbook, a planting almanac | (her own) | 3 lb |
 
-**Money: 21 cp 7 bits** (5 cp advance from Omri, Red Furrow, 3 Thaumast; 2 cp off the dead half-giants on the den crest, 4 Thaumast; 2 bits to Ossek for the chit).
+**Money: 45 cp 7 bits** (5 cp advance from Omri, Red Furrow, 3 Thaumast; 2 cp off the dead half-giants on the den crest, 4 Thaumast; 2 bits to Ossek for the chit; 24 cp from Fire's reconnaissance office, 5 Thaumast: 20 head money, 4 scout's wages).
 Owed to her: Omri, 5 cp when Sili is home and 20 cp when the attacks are
-shown to be over; Fire (Keshani's terms, she is dead): 5 cp a tembo head,
-four killed, and 2 cp a day with water for 3 and 4 Thaumast.
+shown to be over. (Fire paid in full, 5 Thaumast.)
 
 ## Gear sets
 

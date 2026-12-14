@@ -46,3 +46,7 @@ In the character's words, with the danger money where there is any.
   crest, killed by me, 4 Thaumast. Keshani is dead too. Rhiv saw it all. The
   pay is owed by Fire; who pays it now, and what Fire makes of the hunt, is
   for the depot and the reconnaissance office (Vashara's) to say.
+  *Done, 5 Thaumast:* Vashara heard me at the Spear Court and took my telling
+  and Rhiv's. Paid 24 cp (heads and wages). The four who ran go to the arena
+  at Zenalia. I carry Vashara's scout's token: water and shade at any Fire
+  post. She'll send to Father's house when she needs the forest searched.

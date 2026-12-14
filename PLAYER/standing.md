@@ -7,7 +7,8 @@
 |---|---|---|
 | Omri and Red Furrow (House Khem) | +1 known | brought Sili out alive |
 | Rhiv (free ranger, forest depot) | +2 trusted | saw her kill all four tembo, and lived |
-| Fire's forest depot | +1 known | the scout who killed the pack; what Fire makes of Keshani's death is still to come |
+| Fire's forest depot | +1 known | the scout who killed the pack |
+| Fire's reconnaissance office (Vashara) | +1 known | brought in Keshani's seal and the true telling; one of Vashara's independent scouts |
 
 ## Changes
 
@@ -16,3 +17,4 @@
 | 4 Thaumast | Omri and Red Furrow | 0 → +1 | Sili brought home alive from the den (+1 on reactions with them) |
 | 4 Thaumast | Rhiv | 0 → +2 | stood beside her through the tembo fight (+2 on reactions with her) |
 | 4 Thaumast | Fire's forest depot | 0 → +1 | killed the pack Keshani hired her to find (+1 on reactions there, until Fire judges the hunt) |
+| 5 Thaumast | Fire's reconnaissance office (Vashara) | 0 → +1 | the hunt judged her way; Vashara's scout's token (+1 on reactions with Fire's scouts and patrols) |
