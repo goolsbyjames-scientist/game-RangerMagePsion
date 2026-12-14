@@ -37,6 +37,21 @@ In the character's words, with the danger money where there is any.
   his knowledge and the hunters' camps' goodwill. **Nimol** in the Westgate
   yards buys the camps' hides and herbs and has lost suppliers before: he
   might pay to know. Map: `maps/north-of-depot.jpg`.
+  *Done, 7 Thaumast:* all three back at the depot alive. Ossek's tablet to
+  Nimol went with the timber carts on 8 Thaumast; his answer comes back with
+  them at dusk.
+- **The witch's buyer.** Joss says the ravine witch had a buyer for the three
+  and her plant cuttings: "her man from outside", not Nibenese, who meets at
+  **the old exchange**, a dead cutting camp on the forest edge toward the Gulg
+  road, half a day W of the depot, **at dusk on 12 Thaumast**. He pays in salt
+  and good obsidian. Nobody has told him she's dead. Her book's margins are in
+  a code; the hide of tallies on her wall may name him.
+- **The ravine (Khelvash's company), 7 Thaumast.** My terms: no defilers, no
+  prisoners, and I leave them to the woods; I'll look in on them by mind. If
+  someone needs healing they send to the village and ask for Savia. Theirs:
+  the ravine's water is mine whenever I pass; Lio will guide me anywhere in
+  the forest. I said I'd check on **Joss** on 8 Thaumast; he's in the witch's
+  room with her things, left as they are.
 
 ## Taken
 
@@ -45,7 +60,9 @@ In the character's words, with the danger money where there is any.
   if someone taken comes home alive. Food, water, shade, loaned gear, and
   Pok. Sili was taken yesterday afternoon from the lower bean row by the
   new drain.
-  *Since:* Sili is alive and safe at Chamkar Varreth, to go home to Red
+  *Done, 8 Thaumast:* Omri paid 25 cp and gave me the Khem guest-mark. I keep
+  the new drain out of the city's talk; Lord Borey owes me a favour.
+  *Before that:* Sili is alive and safe at Chamkar Varreth, to go home to Red
   Furrow. Omri owes 5 cp when she's back. The bank-digger is dead, killed by
   the tembo in her den; her body is in the den, under the flood till past
   midday on 4 Thaumast. Omri wants proof the attacks are over before the 20.

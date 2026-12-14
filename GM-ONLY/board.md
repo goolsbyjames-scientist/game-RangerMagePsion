@@ -11,7 +11,8 @@ CLAUDE.md section 2.
 | M02 | The_Dead_of_the_Seventh_Court | Seventh Court, W edge of the Burnt Yards, ~0.4 mi S of the Mekillot Gate | Imra (retired templar Serethan, countersign); Nereth the weaver via a Sky Singer trader (50 cp); rumour of the speared scavenger at the salvage stalls | offered |
 | M03 | Alive-for-the-Arena | hunt in the central Crescent Forest ~(-20,-2) mi; roadhead the forest-edge depot; muster at the Arena provisioning yard | Sky Singer elder names Savia; writ in the Arena square and Earth yards (Imra hears of it); a Varreth village's lost goats; Teshali calls at the house | offered |
 | M04 | blood_among_the_furrows | Red Furrow (Chamkar Krahom), House Khem's estate next to Varreth land, ~1 mi NE of the depot | Omri, Khem's steward, at the Varreth gate her first morning home; Borey Khem's posted commission (word via Imra); Varreth village talk | done (s3, 8 Thaumast: attacks verified ended; paid; Khem guest-mark; Borey owes her a favour for keeping the drain quiet) |
-| M05 | the-teeth-of-the-green | Rootfall Ravine, Green Age ruin at the Windbreak foot, deepest Crescent Forest, ~4 mi N of the depot, 3 mi NNW of Chamkar Varreth | Rhiv and the wounded hunter Phirun at the depot (from 5 Thaumast dusk); Nimol the hide-and-herb dealer, Westgate yards (~7 Thaumast); Tavari, a Sky Singer gatherer (ash scars, masonry, strange plants) | under way (s3: Savia at the ravine, night of 6 Thaumast; clock: captives sold at dusk 12 Thaumast) |
+| M05 | the-teeth-of-the-green | Rootfall Ravine, Green Age ruin at the Windbreak foot, deepest Crescent Forest, ~4 mi N of the depot, 3 mi NNW of Chamkar Varreth | Rhiv and the wounded hunter Phirun at the depot (from 5 Thaumast dusk); Nimol the hide-and-herb dealer, Westgate yards (~7 Thaumast); Tavari, a Sky Singer gatherer (ash scars, masonry, strange plants) | done (s3, 7 Thaumast: won by pact; three home alive; Tazheri and Veshket dead; see M05.md 'Ended') |
+| M06 | outline: The Old Exchange (Tazheri's buyer) | dead cutting camp on the forest edge, ~half a day W of the depot toward the Gulg road | Joss's word (she has it); the witch's coded margins and tally hide; Lio; Nimol; kank tracks on the haul road | offered (clock: buyer at dusk 12 Thaumast, gone at dawn 13; raids the free camps if he leaves empty) |
 
 An outline is written in full only when he takes it on or is forced in
 (CLAUDE.md section 2, "Library or outline").
@@ -24,7 +25,7 @@ and placing (CLAUDE.md section 2) before it goes on offer.
 
 | Folder | Entry file | Notes |
 |---|---|---|
-| (none) | | M01–M04 placed from library commit 9d9dc1f; M05 from fc4f5b2. Fresh in the library, unused here: The_Weight_of_Water (4 cp, talk), the-empty-lead-rope-v1.0 (no fights, Mekillot foothills); Crooked-Weir, broken-crown-v1.0, house-of-silent-vines (2–3 PCs, level ~4), house-of-the-seventh-brood-v1.0: not yet read for fit. A commission was offered after s2 (raiders in the badlands). |
+| (none) | | M01–M04 placed from library commit 9d9dc1f; M05 from fc4f5b2. Fresh in the library, unused here: The_Weight_of_Water (4 cp, talk), the-empty-lead-rope-v1.0 (no fights, Mekillot foothills); Crooked-Weir, broken-crown-v1.0, house-of-silent-vines (2–3 PCs, level ~4), house-of-the-seventh-brood-v1.0: not yet read for fit. A commission was offered after s2 (raiders in the badlands): still not delivered. Board after s3: M02, M03, M06 offered; fighting short over s1–s3 (0.23): M03 and M06 are fight-heavy. |
 
 ## Done or dropped
 

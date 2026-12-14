@@ -21,3 +21,13 @@ A few lines a scene, in the character's knowledge.
 - **Tesh's Rest.** Bought three bone darts. Cast Invisibility in the kitchen garden unseen, took a razorwing's shape and flew to the hold. Dead in the court, one guard alive on a roof, a worn trail east to a ravine den.
 - **The id fiend.** Watched it come out at dusk: a cart-long lizard that hunts with fear. Called up the surge and stooped on it from behind. It never turned. Wings and bite in one pass; it's dead on its own trail.
 - **The hold.** Took its head and the two dead guards' things from the den. Naro knew Ilek's wren; Ostran opened the gate and gave me guest-right, water and a roof, me and two, any time. Healed five, carried out thirteen dead, slept on Ostran's mat. Sixteen live. Mattan's eight syrup jars are whole in the cart.
+
+## Session 3: 6–8 Thaumast, Sun Ascending
+
+- **6 Thaumast, Tesh's Rest.** Ate Ostran's porridge, righted Mattan's cart, carried the dead up the ridge. Fifteen cairns. Rhiv came down the spur with Jori: a hunter at the depot wants his sister back.
+- **The depot.** Phirun: raiders hit his camp at the seep four days ago, took Rath, Duan and Sopha north. A man walked on the pool; a woman stood in ash. I healed his shoulder and went in at four with Rhiv.
+- **The trail.** At the seep: a crossfire from the trees, an ash ring, a man's prints across the water. Fresh prints over old ones. On by night to a clearing scarred seven times by a defiler; a hunter dead in the ferns, shot in the back. Smoke on the mountain air.
+- **The ravine.** An old Green Age ruin in a cleft that floods and drains. Two sentries, a half-elf at the fire, sleepers in three rooms, the three alive in a stone pen. I put the half-elf to sleep, walked through the wall and killed the witch and the big man in their beds. Drew the three going home in his blood on his wall. Took his chest, his ring, his leather, her book. Teleported out.
+- **7 Thaumast, the seep.** Five came down at dawn. I killed one, cut down their tracker, Joss, and three ran. Healed Joss; he talked. Vorn leads the hard men; Khelvash wanted the taking stopped. I spoke into both their heads. Vorn broke. Khelvash brought the three himself at four. I healed Duan's rotting leg, sent Joss home with him, and gave my name and my terms: no defilers, no prisoners, and I leave them to the woods. They give me the ravine's water and a guide.
+- **Back at the depot.** Rath and Phirun. Sent a tablet to Nimol. Slept in Keshani's hut.
+- **8 Thaumast.** The witch's book: Magic Missile, Shield, Web, and margins in a code. The big man's band is magic; I'm wearing it. Split his chest with Rhiv. Omri paid 25 cp and gave me Khem's guest-mark; I keep the drain quiet, and Lord Borey owes me. Home.

@@ -108,8 +108,4 @@ All protected from heat. One waterskin on the road (the other is with Sili).
 
 ## Companions
 
-**Rhiv** (from 6 Thaumast): free human ranger 2, ~27.
-- hp 15 · AC 7 (leather, Dex) · THAC0 19 · MV 12.
-- Horn short bow, 2 a round, 1d6−1 (bone arrows), 50/100/150 yd; bone knife 1d4−1.
-- Good at: tracking and moving quietly in the depot's woods; reading sign.
-- Wants: a place nobody can burn, and her chits worth something. Won't: go into a defended camp ("a guide and a bow, not a spear").
+None. (Rhiv stayed at the forest depot on 8 Thaumast.)

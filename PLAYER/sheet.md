@@ -41,9 +41,9 @@ infravision 60 ft; gains Survival free at 3rd level.
 
 | Class | Level | XP | Next |
 |---|---|---|---|
-| Ranger (Explorer) | 3 | 7,578 | 9,000 |
-| Preserver (restorationist) | 3 | 7,578 | 10,000 |
-| Psionicist (tribal) | 3 | 7,578 | 8,800 |
+| Ranger (Explorer) | 3 (4th lands at her next safe night's sleep) | 9,873 | 9,000 |
+| Preserver (restorationist) | 3 | 9,873 | 10,000 |
+| Psionicist (tribal) | 3 (4th lands at her next safe night's sleep) | 9,873 | 8,800 |
 
 XP is split three ways (table rules §1).
 
@@ -367,3 +367,33 @@ XP, session 2 (paid at its end), split three ways, +10% each:
 | Tesh's Rest: the beast ended | 100 |
 | Tesh's Rest: all sixteen left alive safe | 150 |
 | **Total** | **3,590**: 1,196⅔ a class, +10% = **1,316** each |
+
+**Session 3 (6–8 Thaumast, Sun Ascending).** Helped Tesh's Rest bury its
+fifteen dead and righted Mattan's cart. At the depot Phirun asked for his
+sister Rath and two others taken by forest raiders; Savia healed his shoulder
+and went in with Rhiv. Followed the raiders' path by night past a defiler's
+ash clearing to their ravine, scouted it unseen, put the half-elf on watch to
+sleep, phased through the ruin's walls and killed the defiler Tazheri and the
+leader Veshket in their beds; left a picture in blood and teleported out with
+their goods. At the seep at dawn she killed a spearman and cut down their
+tracker Joss; three ran. By mind she broke Vorn and made terms with Khelvash:
+the three were handed over that afternoon, Duan's rotting leg healed, Joss
+sent home. Khelvash's company keeps the ravine on her terms: no defilers, no
+prisoners. On 8 Thaumast Omri paid out the Red Furrow job and she kept the
+drain quiet for Lord Borey.
+
+XP, session 3 (paid at its end), split three ways, +10% each:
+
+| For | XP |
+|---|---|
+| The ravine company: Veshket 270, Tazheri 120, a spearman and Joss killed or felled (35, 65), three routed (65, 65, 35), the rest yielded to her terms (Khelvash 120, five fighters 265) | 1,040 |
+| Psionicist: psionic foe defeated, Veshket, level 4, 100 a level | 400 |
+| Warrior: 15 Hit Dice defeated, 10 each | 150 |
+| Ranger: tracking and stealth to real effect (the night trail, the camp unseen, the ambush at the seep) | 300 |
+| Wizard: Sleep cast to overcome a foe, 50; cast unseen, 50 | 100 |
+| Psionicist: PSPs to overcome (80 sharpened senses scouting, 30 Phase, 36 Flesh Armor and Adrenaline, 10 Joss, 61 the minds of Vorn and Khelvash, 35 Duan), 10 each | 2,520 |
+| Psionicist: PSPs to avoid a fight (80, the teleport out of the ruin), 15 each | 1,200 |
+| The ravine: one hunter back 50, all three 100, the taking ended by a pact 300 | 450 |
+| Red Furrow: the attacks shown to be over | 100 |
+| **Total** | **6,260**: 2,086⅔ a class, +10% = **2,295** each |
+

@@ -13,6 +13,8 @@
 | Khelvash (the ravine company's headman) | +1 known | her terms kept his people alive; she healed Duan and Joss in front of him |
 | The ravine company ("Hookleaf") | −1 wary | she killed their leader, their witch and a spearman, and walked through their walls |
 | Rath, Sopha and Duan | +2 trusted | brought out of the pen alive; Duan's leg saved |
+| Phirun (free hunter) | +2 trusted | healed his shoulder; brought his sister home |
+| Lord Borey Khem | +1 known | she kept the new drain out of the city's talk: he owes her a favour |
 
 ## Changes
 
@@ -26,3 +28,6 @@
 | 7 Thaumast | Khelvash | 0 → +1 | the deal kept: three handed over, her word given (+1 on reactions with him) |
 | 7 Thaumast | the ravine company | 0 → −1 | fear: two leaders killed in their beds (−1 on reactions with them) |
 | 7 Thaumast | Rath, Sopha and Duan | 0 → +2 | freed and healed (+2 on reactions with them) |
+| 7 Thaumast | Phirun | 0 → +2 | Rath brought home alive (+2 on reactions with him) |
+| 8 Thaumast | Omri and Red Furrow | stays +1 | attacks shown over; Khem guest-mark |
+| 8 Thaumast | Lord Borey Khem | 0 → +1 | the drain kept quiet; he owes her a favour (+1 on reactions with him) |
