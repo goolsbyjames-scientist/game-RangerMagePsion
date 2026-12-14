@@ -76,7 +76,8 @@ polymorph **10** · breath **15** · spell **12**.
   vs the rest; +1 saves vs frontal attacks.
 - **Invisibility** (2nd): she and her gear vanish until she attacks.
 - **Web** (2nd): up to eight 10-ft cubes within 15 yd, anchored; save vs. spell −2 or stuck; Str 18+ tears 2 ft/round; burns (2d4 inside); 6 turns; spider silk.
-- **Detect Magic** · **Read Magic** · **Gardener's Touch.**
+- **Gardener's Touch:** range 0; everything growing within 15 ft of her one step more fertile (infertile → fertile → abundant); nothing on ground worse than infertile; recast within a week to hold it (DRAFT). A seed.
+- **Detect Magic** · **Read Magic**.
 
 ## Proficiencies
 
