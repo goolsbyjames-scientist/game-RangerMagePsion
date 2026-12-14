@@ -53,7 +53,7 @@ polymorph **10** · breath **15** · spell **12**.
 | **Adrenaline Control** | 15 | 8, +4/round | 1d6 points among Str, Dex, Con |
 | **Time Shift** | 19 / 17 / 13 | 16 | skip 1 / 2 / 3 rounds ahead, untouchable; reappear nearby, +4 to hit |
 | **Phase** | 16 | 6, +6/round | through walls at ¼ move; physical attacks pass through; falls harmless; psionics vs her −4; +2 vs mind magic. Drop inside matter: 3d10, coma, ethereal. 20: save vs death +4 or disintegrate |
-| **Metamorphosis** | 12 | 21, +1/turn; 5 rounds' prep | any shape of about her mass: its AC and attacks, her hp and THAC0; system shock 99% (fail: out 2d6 turns); 20: save vs paralysation or stuck |
+| **Metamorphosis** | 12 | 21, +1/turn; 5 rounds' prep | any shape of about her mass: its AC and physical attacks (no specials or powers), her hp, THAC0 and Str; system shock 99% (fail: out 2d6 turns); 20: save vs paralysation or stuck. Razorwing: glide 24 only |
 | **Flesh Armor** | 15 | 8, +4/round | skin armour by the roll: 9–10 AC 4, 11+ AC 3 (exact 15: AC 2); Dex adds (AC −1, −2); not with leather; spells allowed (DRAFT) |
 | **Heightened Senses** | 18 | 5, +1/round | sight and hearing ×3; foes' Hiding and Move Silently halved; track by scent; taste poison |
 | **Shadow Walk** | 19 | 9 (18 unseen) | shadow to shadow within 1,000 yd |

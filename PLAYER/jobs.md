@@ -19,11 +19,6 @@ In the character's words, with the danger money where there is any.
 
 ## Heard in the city
 
-- **Tesh's Rest, up the depot spur.** Imra says a caravan's water stop
-  there hasn't answered, and she wants the road looked at before the train
-  goes up: a guide's wage. At the bazaar a factor, Mattan, is fretting over
-  a syrup cart from there, a day late: 35 cp for a sure answer, 25 more if
-  his eight jars come back, and water for the walk.
 - **The dead quarter.** A weaver named Nereth wants someone to look into the
   dead quarter where her brother is buried; the families have pooled 50 cp.
   At the salvage stalls they say a scavenger was found speared out in the
@@ -50,3 +45,13 @@ In the character's words, with the danger money where there is any.
   and Rhiv's. Paid 24 cp (heads and wages). The four who ran go to the arena
   at Zenalia. I carry Vashara's scout's token: water and shade at any Fire
   post. She'll send to Father's house when she needs the forest searched.
+- **Tesh's Rest, up the depot spur, 5 Thaumast.** The water stop that went
+  quiet: an id fiend held it three nights. I killed it at dusk on its own
+  trail and gave its head to the hold. Sixteen live; nineteen of theirs are
+  dead. Elder Ostran gave me guest-right: water and a roof for me and two
+  with me, any time.
+  *Still open:* **Mattan** at the Sky Singer bazaar offered 35 cp for a sure
+  answer about his late syrup cart and 25 more if his eight jars come back.
+  The jars are whole in the overturned cart in the hold's court; the cart
+  wants a harness pin and something to pull it. **Imra** keeps the spur's
+  water agreement on her ledger and will want to know the stop lives.

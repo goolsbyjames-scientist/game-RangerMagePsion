@@ -9,6 +9,7 @@
 | Rhiv (free ranger, forest depot) | +2 trusted | saw her kill all four tembo, and lived |
 | Fire's forest depot | +1 known | the scout who killed the pack |
 | Fire's reconnaissance office (Vashara) | +1 known | brought in Keshani's seal and the true telling; one of Vashara's independent scouts |
+| Tesh's Rest (free hold, Elder Ostran) | +2 trusted | killed the id fiend that held the hold; healed its wounded; guest-right |
 
 ## Changes
 
@@ -18,3 +19,4 @@
 | 4 Thaumast | Rhiv | 0 → +2 | stood beside her through the tembo fight (+2 on reactions with her) |
 | 4 Thaumast | Fire's forest depot | 0 → +1 | killed the pack Keshani hired her to find (+1 on reactions there, until Fire judges the hunt) |
 | 5 Thaumast | Fire's reconnaissance office (Vashara) | 0 → +1 | the hunt judged her way; Vashara's scout's token (+1 on reactions with Fire's scouts and patrols) |
+| 5 Thaumast | Tesh's Rest | 0 → +2 | killed the beast; every one of the sixteen still alive when she came lived (+2 on reactions there) |

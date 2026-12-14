@@ -41,9 +41,9 @@ infravision 60 ft; gains Survival free at 3rd level.
 
 | Class | Level | XP | Next |
 |---|---|---|---|
-| Ranger (Explorer) | 3 | 6,262 | 9,000 |
-| Preserver (restorationist) | 3 | 6,262 | 10,000 |
-| Psionicist (tribal) | 3 | 6,262 | 8,800 |
+| Ranger (Explorer) | 3 | 7,578 | 9,000 |
+| Preserver (restorationist) | 3 | 7,578 | 10,000 |
+| Psionicist (tribal) | 3 | 7,578 | 8,800 |
 
 XP is split three ways (table rules §1).
 
@@ -154,6 +154,10 @@ second defence mode isn't free for a tribal psionicist)
   failure the PSPs are spent and she's out 2d6 turns. Exactly 12: the
   shock passes by itself and the form can be up to three times her mass. A
   20: save vs. paralysation or the form is permanent.
+  A form gives its body only: no special attacks (a razorwing's doubled
+  charge) and no powers. A **razorwing** only glides (24) in this form: its
+  real flight is a psionic power (DS-MC1). Ruled after session 2; the flight
+  to Tesh's Rest that night stands.
 - **Flesh Armor:** her skin becomes unseen, weightless armour by the check
   roll: 1 a shield (AC 9), 2 leather (8), 3–4 ring (7), 5–6 scale (6), 7–8
   chain (5), 9–10 banded (4), 11+ plate (3); exactly 15, one better. Dex
@@ -291,6 +295,7 @@ of the PHB price; bone weapons 30% of the metal price (DS-RULES p.51).
 | Backpack, small belt pouch, blanket | 3 cp 2 bits | 6 lb |
 | Rations, 1 week | 3 cp | 14 lb |
 | A half-giant's obsidian knife and ration net, off the den crest (4 Thaumast) | — | 3 lb |
+| **Guest-right at Tesh's Rest**: water and a roof for her and two with her, any time, said by Elder Ostran before the hold (5 Thaumast) | — | — |
 | **Vashara's token**: fired clay, Fire's flame-mark and the reconnaissance office's open eye, her name: one of Vashara's independent scouts. Fire patrols and posts give her water and shade and take her report (5 Thaumast) | — | — |
 | Fire kit (flint, obsidian striker, tinder) | 5 bits | ½ lb |
 | Seed pouch | 2 bits | ¼ lb |
@@ -333,3 +338,27 @@ XP, session 1 (paid at its end), split three ways, +10% each:
 | Psionicist: psionic foes defeated, four tembo of 4 HD, 100 a HD | 1,600 |
 | Red Furrow: Sili brought out alive | 100 |
 | **Total** | **10,260**: 3,420 a class, +10% = **3,762** each |
+
+**Session 2 (4–5 Thaumast, Sun Ascending).** Brought Keshani home wrapped in
+Gorm's tabard, took the seal and the heads to the depot and the city, and told
+it plain at the Spear Court: Fire took her telling, paid 24 cp and gave her
+Vashara's token. Level 3 in all three classes at the city house. On 5
+Thaumast she flew to Tesh's Rest invisible as a razorwing, followed the id
+fiend out of its ravine den at dusk and killed it in one stoop under
+Adrenaline Control. She gave its head to the hold, healed its wounded,
+carried out its dead and was given guest-right.
+
+XP, session 2 (paid at its end), split three ways, +10% each:
+
+| For | XP |
+|---|---|
+| The id fiend, 420, killed by her | 420 |
+| Defeating a creature in single combat (DMG Table 33) | 420 |
+| Warrior: 5 Hit Dice defeated, 10 each | 50 |
+| Psionicist: psionic foe defeated, the id fiend, level 7, 100 a level | 700 |
+| Psionicist: PSPs to overcome (36 Metamorphosis, 12 Adrenaline Control, 107 healing the hold), 10 each | 1,550 |
+| Wizard: Invisibility cast to overcome a foe, 50 a spell level | 100 |
+| Preserver: Invisibility cast unseen, 50 a spell level | 100 |
+| Tesh's Rest: the beast ended | 100 |
+| Tesh's Rest: all sixteen left alive safe | 150 |
+| **Total** | **3,590**: 1,196⅔ a class, +10% = **1,316** each |
