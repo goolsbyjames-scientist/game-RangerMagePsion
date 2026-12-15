@@ -49,3 +49,5 @@
 | 12 Thaumast | Huon | 0 → +2 | freed from the chain; bound to her by the forest custom (+2 on reactions with him) |
 | 13 Thaumast | the Sky Singers | 0 → +1 | the tembo told at the elders' fire, Tiila's song; the buyers' names given (+1 on reactions with Singers) |
 | 15 Thaumast | Teshali and Earth's arena office | 0 → +1 | the band ended, the heads and fangs brought in, no name asked (+1 on reactions with him and the office) |
+| 21 Thaumast | Wheh-ti's people and "the others" (forest halflings) | −2 → +1 | killed Hroo-ka's nine, then brought Tsik home fed and unbound; ate at their fire; peace sworn (+1 on reactions with them) |
+| 21 Thaumast | Tsik | −2 → +2 | brought home fed, never bound on the road, his dead seen to (+2 on reactions with him) |
