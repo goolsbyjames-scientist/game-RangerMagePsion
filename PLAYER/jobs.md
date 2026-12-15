@@ -117,18 +117,19 @@ In the character's words, with the danger money where there is any.
 
 ## Since the exchange
 
-- **Dara** wants to go home to **Phum Chong**, the walled quarry village on
+- **Dara** (at Chamkar Varreth with Huon from 13 Thaumast) wants to go home to **Phum Chong**, the walled quarry village on
   the Gulg trail, to her father Sokha the rope-twister. Raiders from the Gulg
   side took her and two others from the date-groves on the strip; the other
   two were sold to buyers she never saw.
 - **Huon** owes me by the forest custom and wants work somewhere Gulg's arm
   doesn't reach. He knows the forest's fruit, resins, bark and roots.
-- **Tsik**, the halfling, is tied at Ketha's water. She wants him gone.
-- **Hadesh's slate** names whoever he sold to; his clay tokens are Gulg
-  market passes.
-- **Two pack kanks** and a trader's load of salt and obsidian. Kanks fetch
-  about 25 cp; salt about 5 cp a brick in the city.
-- **Teshali** said he'd be back at the house on the 13th.
+- **Tsik**, the halfling, is tied at Ketha's water. She wants him gone. The kirre keeps coming for him at night.
+- **The head-takers at the pool** (14 Thaumast): five, two bows and three spears, came along the dry wash from the south-west in the morning, read his prints at the drinking edge and went back before the heat. Ketha thinks they'll be back at dusk to sit over the water.
+- **Hadesh's slate** (read at the elders' fire): **Taressa of the Shaded Court**, the oba's groves in Gulg, wants all the glassleaf there is and hands to tend it, and pays double for mother-stock; the **oba's salt yard** buys hands; **Imbrel**, a rootseller on the Altaruk road by Fort Adros, wants esperweed at any price; **Kesa Urmi** of the salt yard is owed 12 bricks at Descending and will miss him first. His clay tokens are Gulg market passes.
+- **Two pack kanks** and the salt man's load: sold in the Westgate yards, 13 Thaumast.
+- **Teshali** holds his crew at the depot and goes into the forest at first light on the 17th, guide or none, unless I bring him better. He'd pay 6 cp for a scout's report on the head-takers with numbers and a place.
+- **Imra's ledger:** the Gulg brand on the old kank sits beside my name in Water's book at the West Gate. The ledgers go up at the month's end. She'll tell me if anyone asks to read that page at her gate.
+- **Mother** wants me back every hand of days.
 
 
 - **The old road's debt** (13 Thaumast, the elders' fire): Tiila sang me the old gold road west, Muuton's road, sixty years old. The price: walk it and bring it back to Tiila as it is now, every water and every danger. A road-song nobody renews is a grave.

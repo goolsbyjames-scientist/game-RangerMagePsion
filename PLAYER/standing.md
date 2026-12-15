@@ -11,12 +11,14 @@
 | Fire's reconnaissance office (Vashara) | +1 known | brought in Keshani's seal and the true telling; one of Vashara's independent scouts |
 | Tesh's Rest (free hold, Elder Ostran) | +2 trusted | killed the id fiend that held the hold; healed its wounded; guest-right |
 | Khelvash (the ravine company's headman) | +1 known | her terms kept his people alive; she healed Duan and Joss in front of him |
-| The ravine company ("Hookleaf") | 0 unknown | she killed their leader, their witch and a spearman; then she came back with salt, needles and honey |
+| The ravine company ("Hookleaf") | +1 known | she killed their leader, their witch and a spearman; then came back with salt, needles and honey, and brought back one of the halflings who ate Nam's grandson |
 | Rath, Sopha and Duan | +2 trusted | brought out of the pen alive; Duan's leg saved |
 | Phirun (free hunter) | +2 trusted | healed his shoulder; brought his sister home |
 | Lord Borey Khem | +1 known | she kept the new drain out of the city's talk: he owes her a favour |
-| The free camps (Phirun's people and the other five) | +1 known | brought Rath, Sopha and Duan home; ended the ravine's tribute |
-| Ketha (druid of the kirre's pool) | +1 known | asked leave at her water; killed the defiler of the ravine |
+| The free camps (Phirun's people and the other five) | +2 trusted | brought Rath, Sopha and Duan home; ended the ravine's tribute; freed Moli and Sren from the halflings |
+| Ketha (druid of the kirre's pool) | +2 trusted | asked leave at her water; killed the defiler of the ravine; healed ground with a preserver's spell |
+| Dara (rope-twister's daughter, Phum Chong) | +2 trusted | freed from the chain |
+| Huon (gatherer) | +2 trusted | freed from the chain; bound to her by the forest custom |
 | Nimol (hide-and-herb dealer, Westgate yards) | +1 known | paid her 100 cp unasked; "first look, fair weight" |
 | The Sky Singers (Muuton's tribe) | +1 known | Tiila's song of the tembo; she gave the fire the names of the salt man's buyers |
 

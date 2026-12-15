@@ -41,9 +41,9 @@ infravision 60 ft; gains Survival free at 3rd level.
 
 | Class | Level | XP | Next |
 |---|---|---|---|
-| Ranger (Explorer) | 4 | 14,225 | 18,000 |
-| Preserver (restorationist) | 4 | 14,225 | 20,000 |
-| Psionicist (tribal) | 4 | 14,225 | 16,500 |
+| Ranger (Explorer) | 4 | 14,261 | 18,000 |
+| Preserver (restorationist) | 4 | 14,261 | 20,000 |
+| Psionicist (tribal) | 4 | 14,261 | 16,500 |
 
 XP is split three ways (table rules §1).
 
@@ -473,3 +473,22 @@ XP, session 5 (paid at its end), split three ways, +10% each:
 | Preserver: Invisibility cast unseen (the exchange), 50 a spell level | 100 |
 | The old exchange: two gatherers freed 200, two slaves freed 100, Hadesh's trade broken 200 | 500 |
 | **Total** | **11,120**: 3,706⅔ a class, +10% = **4,077** each |
+
+**Session 6 (13–14 Thaumast, Sun Ascending).** Preserver 4 landed at the
+depot. Had Huon written on Earth's tally as bound to her and took him and
+Dara to Chamkar Varreth. Warned Teshali of a judaga party in the wood, and he
+holds his crew at the depot till the 17th. Sold the kanks and the salt man's
+gear in the Westgate yards and bought climbing gear. At Singers' Field traded
+Web for three of her mother's spells, told the tembo at the elders' fire,
+read Hadesh's slate before them and gave Muuton two Gulg names; Tiila sang
+her the old gold road west, owed back renewed. Saari sold the esperweed.
+Said goodbye to her father and told Imra the truth about the Gulg kank.
+Bought a tent, a spade and a writing kit, changed 600 cp for gold and
+silver, and jumped to Ketha's pool with her gear in a pocket of space.
+
+XP, session 6 (paid at its end), split three ways, +10% each:
+
+| For | XP |
+|---|---|
+| A clever idea (DMG Table 33): the judaga warning that held Teshali's crew out of the forest four days | 100 |
+| **Total** | **100**: 33⅓ a class, +10% = **36** each |
