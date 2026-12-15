@@ -23,6 +23,7 @@ house rules, a table rule to the campaign template.
 
 | Date | Change |
 |---|---|
+| 15 Dec 2026 | Psionic meditation (DS-WW ch.7, pp.57–60) is in play: a progress check adds ONE ability modifier, the best of Wis, Con, Int; "once every other level" counts psionicist levels (James, s8). |
 | 13 Dec 2026 | Built from campaign template 1.1, house rules 1.4 (`2ndEd-HouseRules` 1ea210d) and supplements 88bcf73 (Nibenay play set; atlas renders with the Hill held). Character rules: a multi-class character starts at 2nd level in each class (`character.md`). |
 | 13 Dec 2026 | Psionic class awards count only PSPs spent when it mattered; all XP splits equally among her classes (James). |
 | 13 Dec 2026 | Campaign template 1.3: commissioning modules from another model (`MODULE-SPEC.md`, CLAUDE.md §2). |

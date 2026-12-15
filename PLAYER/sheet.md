@@ -41,9 +41,9 @@ infravision 60 ft; gains Survival free at 3rd level.
 
 | Class | Level | XP | Next |
 |---|---|---|---|
-| Ranger (Explorer) | 4 | 14,641 | 18,000 |
-| Preserver (restorationist) | 4 | 14,641 | 20,000 |
-| Psionicist (tribal) | 4 | 14,641 | 16,500 |
+| Ranger (Explorer) | 4 | 15,767 | 18,000 |
+| Preserver (restorationist) | 4 | 15,767 | 20,000 |
+| Psionicist (tribal) | 4 | 15,767 | 16,500 |
 
 XP is split three ways (table rules §1).
 
@@ -514,3 +514,25 @@ XP, session 7 (paid at its end), split three ways, +10% each:
 
 The two spearmen and the kirre were killed by the kirre and the arrows, not
 by her: nothing for them.
+
+Session 8 (16–21 Thaumast): set the bow aside to take Tsik home. Teleported
+to Ketha's pool, fed him, walked him past the drowned exchange and the rock
+spur, where free-camp men had staked the halfling heads; he mourned and took
+Hroo-ka's finger bone. Two days west to the Split-Fig: empty, his people gone
+to "the others". Sent Tsik on with her terms; worked the bow at the city house
+three days (now to be exceptional); came back at dusk on the 21st, ate at
+their fire, and swore a peace with the witch doctor and the eldest, Wheh-ti:
+the others leave the free camps east of the Split-Fig alone, she keeps her
+hand off halflings in this forest, and their secret stays hers. She'll walk
+Tiila's road home with those who choose to go, from the Split-Fig at dusk
+on the 26th; the walkers owe her an open debt.
+
+XP, session 8 (paid at its end), split three ways, +10% each:
+
+| For | XP |
+|---|---|
+| M08's goal: a peace sworn with the forest halflings (story award) | 2,000 |
+| Psionicist: PSPs against the module's obstacle (15, Animal Affinity flight at the parley), 10 each | 150 |
+| Preserver: Invisibility cast unseen, twice (50 a spell level) | 200 |
+| Correction from session 7: PSPs in the fight paid at 1 each, the book is 10 (80 PSPs: 800, 80 paid) | 720 |
+| **Total** | **3,070**: 1,023⅓ a class, +10% = **1,126** each |

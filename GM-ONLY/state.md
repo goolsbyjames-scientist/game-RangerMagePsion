@@ -1,27 +1,22 @@
-IN PLAY: session 8
 # State
 
 GM only. Short; overwritten at each session's end.
 
-**After session 7** (played 15 Dec 2026).
+**After session 8** (played 15 Dec 2026).
 
-- **Date and place:** 16 Thaumast, Sun Ascending, ~12:00, the Varreth city house in Nibenay (SAFE). Sandstorm until ~18:40. She has begun her own strength bow (two weeks, to ~30 Th).
-- **hp / PSPs / spells / water:** hp 25/29 · PSP 287/287 · spells held: 1st Shield, Sleep, Shield; 2nd Invisibility ×2 · in the city. XP 14,641 each.
+- **Date and place:** 21 Thaumast, Sun Ascending, ~19:15, night, the Split-Fig camp (~16 mi W of Ketha's pool, deep Crescent Forest; WILD). At the cooking stone with Grelzen, Wheh-ti and Tsik; Zivlil invisible by the fire-pits; Pletaw + 8 hunters in the trees (unseen by her). Peace sworn.
+- **hp / PSPs / spells / water:** hp 29/29 · PSP 222/287 · spells held: 1st Shield, Sleep, Shield; 2nd Invisibility (one used) · casting set, 1 waterskin, food ~1 day. XP 15,767 each.
 - **Money:** 127 cp 8 bits good ceramic, 14 forged pieces (Ilenne's), 4 gp (Draji), 2 sp (Tyrian).
-- **James's standing order (s7):** two weeks in the city: the bow, and meditating. He asked about improving powers and Wisdom by meditation: **wrong at s7; DS-WW ch.7 pp.57–60 does it** (s8, see log).
-- **Bow:** Bowyer/Fletcher at the end vs 15 (17, hard −4, time +2): James rolls at s8 when the work ends.
-- **What's moving (the montage must roll these openly, odds said):**
-  - **Gulg misses the judaga band** (when, and who comes looking at Ketha's pool).
-  - **Earth's festival templar** on five Gulg heads in Nibenese woods (d6 when it matters).
-  - **Imra** and the Gulg kank brand: Water's gate ledgers go up at the end of Thaumast.
-  - **Arrek of Inika** heard the road-west ask (moot now; d6 if it matters). **X1** tells Gulg's salt yards (d6 when it matters). Hadesh's silence noticed in Gulg ~10 Descending.
-  - **Ilenne** cheated her (15 forged pieces): her move is her own; Savia's is hers.
-  - **Tsik** still tied at Ketha's; Ketha wants him gone.
-  - **Saari** every five days (~19, 24, 29 Th); Tiila's song wants an ending. Free camps at +2; Khelvash's company; Dara wants to go home to Phum Chong.
-- **M09 to write between sessions** (Tiila's road with Grelzen's walkers; the M07 road revived): outline now, full before play enters. Season clock: High Sun after Anabasis.
-- **s8:** rewound to 16 Th noon (see log); M08 under way. Exceptional bow ruling (DRAFT, 21 Th): check 17 −4 hard +2 time −4 exceptional = 11; fail useless (PHB p.80 option); success Str to hit too +1/+1 (PHBR1 p.11): shot +6, 1d6+8; 8 weeks full days at home (PHBR1 exceptional ×4), 6 with ~38 cp best materials; spare-time ×4 (PHBR1 p.10). Check between sessions. At session end, add to rules.md: DS-WW ch.7 meditation, progress check uses ONE (best) ability modifier; "every other level" = psionicist levels (James, s8).
-- **Board:** only M02 on offer. Add at least two before the montage passes their ways in (CLAUDE.md §2). James: "don't worry about modules now" (s7): do it between sessions, quietly.
-- **Mix:** s1–s7 explore 0.41 / fight 0.20 / talk 0.39. Next shown at s9. Short on fighting: new modules should carry fights.
-- **GAME.md now holds two standing instructions (James, s7):** tell him what Savia would know before any choice (times with windows); foes act only on what they could know; fight checks note it.
-- **Rulings to check (DRAFT):** activating a power is the round's action, Accelerate doubles from the next (s7); Entangled foe +4 to hit (s7); earlier: Pocket Dimension contents vs Teleport weight; power-check 20 felt as failure; knife under dagger proficiency; Planar Transposition details; Metamorphosis drop instant; Shadow Walk attack same round; Time Shift holds Accelerate; Adrenaline one roll per job; Animal Affinity flight; s3/s4.
-- **Next session opens with:** 16 Thaumast noon at the city house, the bow begun; run the two weeks as montage on his standing order, stopping where the world reaches her.
+- **Next session opens with:** Savia leaving the Split-Fig tonight (21 Th ~19:15), then five days to prepare; **dusk 26 Th at the Split-Fig: leave W on Tiila's road with Grelzen's walkers** (how many: Grelzen tells on the 26th). **M09 must be written in full before then** (the road; fights; the Gulg side first: judaga, Gulg's groves by night).
+- **The exceptional bow** (DRAFT ruling, check between sessions): check 11 (17 −4 hard +2 time −4 exceptional); fail useless; success shot +6, 1d6+8; 8 weeks of full days at home (6 with ~38 cp of Old Tamsin's best); spare-time ×4. ~3 days done; it waits in the clamps.
+- **What's moving:**
+  - **Gulg's seven judaga** reach **Ketha's pool 22 Th** on the lost band's trail (fixed). Tsik is gone, so they find only the five headless bodies past the ward-sign tree and Ketha. Their answer to Ketha and what they learn: roll when it matters (Ketha took a side; she knows Savia by sight, not her house).
+  - **Earth's festival templar**: filed the heads (done). **Ilenne**: poison not used before 30 Th. **Imra**: the ledger goes up 30 Th.
+  - **X1** tells Gulg's salt yards (d6 when it matters). Hadesh's silence noticed in Gulg ~10 Descending.
+  - **Losthome (M08)**: peace kept unless broken; Grelzen's walkers leave with her 26 Th; Zivlil stays and disapproves (the clan splits); Pletaw hates tall ones. Wheh-ti's "another fire" (telepathy teacher) stands.
+  - **Thornwell** staked Hroo-ka's head; the free camps don't know of the peace.
+  - **Saari** every five days (~24, 29 Th); Tiila's song: Savia walks it now. Dara wants Phum Chong.
+- **Board:** M02 offered; M08 done (peace); M09 the road (under way 26 Th). Add a third between sessions (a fight).
+- **Mix:** s1–s8 explore 0.42 / fight 0.18 / talk 0.40. **Show James at s9.** Fighting is well short: M09 must carry fights at full strength.
+- **Rulings to check (DRAFT):** exceptional bow (above); caster may end her own Invisibility (s8); Animal Affinity dropped on landing, no upkeep (s8); activating a power is the round's action, Accelerate doubles from the next (s7); Entangled foe +4 to hit (s7); earlier: Pocket Dimension contents vs Teleport weight; power-check 20 felt as failure; knife under dagger proficiency; Planar Transposition details; Metamorphosis drop instant; Shadow Walk attack same round; Time Shift holds Accelerate; Adrenaline one roll per job; Animal Affinity flight; s3/s4.
+- **Fixed in s8:** the s7 PSP award was paid at 1 XP a PSP (80); the book is 10 (800): 720 more paid at s8's end.
