@@ -122,7 +122,7 @@ All protected from heat. Two waterskins on the road.
 ## Carried for a fight
 
 - **A waxy fruit in a gourd-skin case** (Hadesh's; unknown).
-- **Esperweed root** (one, good through 16 Thaumast: a week from picking, DS-MC1): eat (1 round); for 1 turn psionics as 5 levels higher (extra PSPs and powers) and all power scores +3.
+- (The esperweed root is with Saari to sell, 14 Thaumast.)
 
 ## Companions
 
