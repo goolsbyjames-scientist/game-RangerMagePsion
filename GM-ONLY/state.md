@@ -1,3 +1,4 @@
+IN PLAY: session 6
 # State
 
 GM only. Short; overwritten at each session's end.

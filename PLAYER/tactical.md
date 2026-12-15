@@ -6,10 +6,10 @@ as any change to the sheet that touches it (CLAUDE.md section 5).
 
 ## At a glance
 
-- Half-elf ranger 4 / preserver 3 / psionicist 4. Neutral good.
-- **hp 27** (+8 as a razorwing) · **AC 4** in leather, **6** without
+- Half-elf ranger 4 / preserver 4 / psionicist 4. Neutral good.
+- **hp 29** (+8 as a razorwing) · **AC 4** in leather, **6** without
   armour · **THAC0 17** · **MV 12** · infravision 60 ft.
-- **287 PSPs** · **spells a day: two 1st, one 2nd** (none in armour) · Mind Blank always up.
+- **287 PSPs** · **spells a day: three 1st, two 2nd** (none in armour) · Mind Blank always up.
 
 ## Abilities
 
@@ -72,7 +72,7 @@ polymorph **10** · breath **15** · spell **12**.
 | **Planar Transposition** | 15 | 65 / 130, +1/turn | swap a 30-ft cube with another plane |
 | **Mind Blank** | 10 | 0 | her only psionic defence |
 
-## Spells (two 1st and one 2nd a day; none in armour; taps a place once a day)
+## Spells (three 1st and two 2nd a day; none in armour; taps a place once a day)
 
 - **Magic Missile:** two missiles, 1d4+1 each, never miss.
 - **Sleep:** 2d4 HD asleep, weakest first, up to 4+3 HD.

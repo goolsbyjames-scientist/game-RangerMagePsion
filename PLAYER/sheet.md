@@ -1,7 +1,7 @@
 # Savia Varreth
 
-A **half-elf woman of 20**: **ranger 3** (Explorer, PHBR11) / **preserver 3**
-(restorationist, DS-DP p.59) / **psionicist 3** (tribal psionicist, DS-WW
+A **half-elf woman of 20**: **ranger 4** (Explorer, PHBR11) / **preserver 4**
+(restorationist, DS-DP p.59) / **psionicist 4** (tribal psionicist, DS-WW
 p.28). Alignment: neutral good (rangers are good, PHB p.40; restorationists
 good or neutral). Built 13 Dec 2026; the rolls are in `generation.md`.
 
@@ -42,12 +42,14 @@ infravision 60 ft; gains Survival free at 3rd level.
 | Class | Level | XP | Next |
 |---|---|---|---|
 | Ranger (Explorer) | 4 | 14,225 | 18,000 |
-| Preserver (restorationist) | 3 → 4 at her next safe night's sleep (the depot, night of 12/13 Thaumast) | 14,225 | 20,000 |
+| Preserver (restorationist) | 4 | 14,225 | 20,000 |
 | Psionicist (tribal) | 4 | 14,225 | 16,500 |
 
 XP is split three ways (table rules §1).
 
-**Preserver 4** is earned (session 4) and lands at her next safe night's sleep: roll hp and make the level's choices then.
+**Preserver 4** landed at the forest-edge depot, the night of 12/13 Thaumast
+(`generation.md`): +2 hp, three 1st-level and two 2nd-level spells a day.
+No new spell level, so no free spell.
 
 **Ranger 4 and psionicist 4** landed at Chamkar Varreth, the night of 8/9
 Thaumast (`generation.md`): +5 hp, THAC0 17, +12 PSPs, Move Silently and
@@ -58,7 +60,7 @@ mountains (Survival).
 of 4/5 Thaumast. Choices still open (James): one Survival terrain, one weapon
 slot, one nonweapon slot, one science and two devotions, one 2nd-level spell.
 
-- **hp 27.** Rolled openly (multi-class, PHB p.61; 3rd level +8, 4th +5, `generation.md`).
+- **hp 29.** Rolled openly (multi-class, PHB p.61; 3rd level +8, ranger and psionicist 4th +5, preserver 4th +2, `generation.md`).
 - **THAC0 17** (ranger 4). Melee +3 to hit, +7 damage. Thrown weapons +5 to
   hit (Str +3, Dex +2), +7 damage. Slings +2 to hit, +7 damage. Bows get Dex
   +2 only, unless made for her Strength.
@@ -179,9 +181,9 @@ second defence mode isn't free for a tribal psionicist)
   by scent like a hound (an Int check each turn, MV 6, a trail under a day
   old); tastes poison and impurities in harmless traces.
 
-## Spells: preserver 3
+## Spells: preserver 4
 
-- **Two 1st-level spells and one 2nd-level spell a day.** No spell in armour of any kind (PHB).
+- **Three 1st-level spells and two 2nd-level spells a day.** No spell in armour of any kind (PHB).
 - She draws life from plants to cast (DS-RULES). As a restorationist she
   takes from any one place only once a day, and only when she casts; she
   never says she is a wizard, only that she knows plants and growing.

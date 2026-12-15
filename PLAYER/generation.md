@@ -139,3 +139,13 @@ her favour), one open `python3` run, seed **1264063333**: ranger d10 **3** →
 PSPs +12: 287. Move Silently and Hiding +1 (house rules §1, ranger 4).
 Tracking, saves and proficiency slots unchanged. Psionicist 4 (PHBR5 Table
 4): two devotions. Explorer: one Survival terrain. Choices: James.
+
+## Preserver 4 (night of 12/13 Thaumast, the forest-edge depot)
+
+Hit points as before (the levelling class's die ÷3, rounded down, at least
+1, plus a third of Con's +4: 1⅓, less the ⅓ rounded up in her favour at
+ranger 4 / psionicist 4, so +1 and the full level's bonus totals 4), one
+open `python3` run, seed **2014609569**: preserver d4 **4** → 1; +1. **+2:
+29 hp.** Spells a day: three 1st, two 2nd (PHB Table 21). No new spell
+level, so no free spell (DMG). Saves, THAC0, PSPs and proficiency slots
+unchanged. Same run: weather 13 Thaumast d20 **1**.
