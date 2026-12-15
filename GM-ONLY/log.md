@@ -188,3 +188,4 @@ and one line per session ending `mix: explore / fight / talk`.
 - s8 second rewind (route not asked): back to 17 Th 05:40 at the pool; watch rolls stand by the clock. Seed 1797367582: exchange lightly scavenged 5, no visitors 5, cistern holds 2.
 - s8 seed 1797367707: spur scavenged 2 heavy; visitors 2 yes, 6 woodsmen (Thornwell free-camp men, heads on stakes); Tsik 1 grief/rite.
 - s8 seed 1797367899 (open): Tsik reads sign 16 vs 8: no.
+- s8 seed 1797368555: Somatic Concealment (secret) 14 vs 17 made; Shadow Walk 9 vs 19 made; Tsik flees (1) 4 no; night 5,6,6; weather 18 Th 5.
