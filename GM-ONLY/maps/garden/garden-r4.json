@@ -196,9 +196,9 @@
    "props": {"number": 4}
   },
   {
-   "id": "point-1", "name": "Savia (invisible, razorwing)", "kind": "point", "layer": "anno",
+   "id": "point-1", "name": "Savia (invisible, flying)", "kind": "point", "layer": "anno",
    "group": null, "gm_only": false, "secret": false,
-   "geometry": {"type": "point", "world": [[212.0, 55.0]], "px": [[848.0, 220.0]]},
+   "geometry": {"type": "point", "world": [[210.0, 36.0]], "px": [[840.0, 144.0]]},
    "props": {"symbol": "star"}
   },
   {
@@ -256,7 +256,7 @@
    "props": {"symbol": "triangle"}
   },
   {
-   "id": "point-11", "name": "halfling (nearest, at the lip)", "kind": "point", "layer": "anno",
+   "id": "point-11", "name": "halfling (nearest, hit, running)", "kind": "point", "layer": "anno",
    "group": null, "gm_only": false, "secret": false,
    "geometry": {"type": "point", "world": [[208.0, 31.0]], "px": [[832.0, 124.0]]},
    "props": {"symbol": "triangle"}

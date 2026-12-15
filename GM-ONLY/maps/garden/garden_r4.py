@@ -23,7 +23,7 @@ m.marker((120, 62), "The lip: trunks, roots, deep fern")
 m.marker((330, 262), "To the camp (out of sight round the bend)")
 m.marker((90, 225), "Cleft wall: sheer rock, the ravine floor below")
 
-m.point((212, 55), symbol="star", name="Savia (invisible, razorwing)", size=9)
+m.point((210, 36), symbol="star", name="Savia (invisible, flying)", size=9)
 m.point((226, 204), symbol="star", name="Ketha", size=8)
 m.point((265, 192), symbol="star", name="Khelvash (spear)", size=8)
 m.point((290, 214), symbol="star", name="Lio", size=8)
@@ -33,7 +33,7 @@ m.point((85, 55), symbol="triangle", name="halfling on the lip (back in the trun
 m.point((40, 150), symbol="triangle", name="halfling, W", size=8)
 m.point((152, 48), symbol="triangle", name="halfling (hit, at the lip)", size=8)
 m.point((180, 36), symbol="triangle", name="halfling (hit, at the lip)", size=8)
-m.point((208, 31), symbol="triangle", name="halfling (nearest, at the lip)", size=8)
+m.point((208, 31), symbol="triangle", name="halfling (nearest, hit, running)", size=8)
 
 out = '/home/user/game-RangerMagePsion/GM-ONLY/maps/garden'
 m.build(out, 'garden-r4', reveals={"all": []})
