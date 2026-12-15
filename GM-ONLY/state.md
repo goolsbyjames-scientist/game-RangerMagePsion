@@ -11,7 +11,7 @@ GM only. Short; overwritten at each session's end.
 - **Gear:** sheet updated: steel short sword, hand crossbow, Hadesh's goods (slate unread, the potion fruit of cure light wounds unidentified, key, 3 Gulg oba tokens), 7 salt bricks, obsidian bundle, two kanks, dead men's weapons. 187 cp 9 bits. Esperweed root good till ~15 Th.
 - **What's moving:**
   - **Ossek** wants a word at first light about the kanks (whose they are; Earth buys kanks ~25 cp). The cutters' pens: a Gulg-sider with ring scars is what pens buy; Savia's name protects Huon only if she claims him.
-  - **Teshali** at Chamkar Varreth the morning of 13 Th, terms unchanged; leaves at dawn 14 for the forest with crew and crate (no hunter would go).
+  - **Teshali** (13 Th): warned of judaga, holds the crew at the depot; goes in at first light 17 Th unless she gives him better; 6 cp for a scout report.
   - **Ketha** holds Tsik at her water and wants him gone. The kirre came for him at ~22:00 12 Th; hunger/alarm as M03.
   - **Free camps:** Moli and Sren reach Thornwell / the depot spring by ~13–14 Th: camps +2 then; Doran's answer warms.
   - **X1** fled W along the road; tells Gulg's salt yards (d6 when it matters). Hadesh's silence noticed in Gulg ~10 Descending.
