@@ -190,3 +190,4 @@ and one line per session ending `mix: explore / fight / talk`.
 - s8 seed 1797367899 (open): Tsik reads sign 16 vs 8: no.
 - s8 seed 1797368555: Somatic Concealment (secret) 14 vs 17 made; Shadow Walk 9 vs 19 made; Tsik flees (1) 4 no; night 5,6,6; weather 18 Th 5.
 - s8 seed 1797368636: 18 Th watches 2,4,6,4 quiet. Split-Fig reached ~17:30, empty.
+- s8 seed 1797369081 (secret): Losthome answer d10 4: parley with hidden guard; Tsik exact 3; Grelzen comes 1. M08 written in full; fight check in M08 (one bad round 41 vs 27 hp; winning line yes; way out yes).
