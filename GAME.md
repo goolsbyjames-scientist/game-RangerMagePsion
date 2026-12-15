@@ -13,4 +13,16 @@ A template update never touches this file.
 
 ## This game's own GM instructions
 
-None. Anything written here wins over CLAUDE.md.
+Anything written here wins over CLAUDE.md.
+
+- **What she would know, James hears** (James, s7). Before any choice, if
+  Savia would know something James doesn't (how a foe hunts and when it
+  sets up, how long a thing takes, what a custom or a craft implies, what
+  an act will cost), say it in "What Savia understands", unasked. Her Int,
+  ranger lore, Hunting and Tracking are knowledge, not rolls. A time an NPC
+  gives ("at dusk") comes with its window in minutes.
+- **Foes know only what they could** (James, s7). Every opponent acts on
+  its own senses, skills, scouting, experience and what it was told, never
+  on the GM's knowledge. The fight check notes, for each foe, what it knows
+  of her and how it learned it. A foe that can't know where she is doesn't
+  aim there, guard there or plan for her.
