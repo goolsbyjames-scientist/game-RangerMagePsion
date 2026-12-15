@@ -372,3 +372,4 @@ play wins.
 ## Session 5 (11 Thaumast, Sun Ascending)
 
 - **~06:45, 11 Thaumast, the ridge**: Savia takes Ketha's hand to teleport her to the estate, then the company, then back. Ketha agrees to be carried by the Way (psionics are ordinary to her) but holds her word of 10 Thaumast: **not inside a lord's wall**; she'll stand at the forest edge by the Varreth fields. The kirre left full in the W ferns, lying up for the heat; Ketha's morning ask already made.
+- **Teleport, pool ridge → forest edge by the Varreth fields, ~06:47, 11 Thaumast**: ~8 mi, Savia + Ketha: 80 PSP vs 17; GM rolled for James (open) 11: made. PSP 247 → 167. Landed in the shade line where the cleared fields meet the trees, W of the house, ~¼ mi from the compound wall; field hands already in the bean rows. Ketha stays under the trees.
