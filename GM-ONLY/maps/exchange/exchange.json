@@ -2,7 +2,7 @@
  "mapkit": 2,
  "meta": {
   "name": "exchange", "view": "gm", "title": "The old exchange",
-  "subtitle": "As Savia saw it on 10 Thaumast; ~14:20, 12 Thaumast, in the storm (sight ~150 ft in the open). 10-ft grid. North up.",
+  "subtitle": "As Savia saw it on 10 Thaumast; ~14:20, 12 Thaumast, after the storm. 10-ft grid. North up.",
   "units": "ft", "world_size": [420.0, 340.0], "ppu": 4.0, "image_px": [1680, 1360],
   "north_deg": 0.0, "grid": 10, "seed": 1, "origin": "top-left; +x right, +y down",
   "sheet": {"map_offset_px": [26, 26], "panel_px": 380},
@@ -447,17 +447,30 @@
    "props": {"number": 5}
   },
   {
-   "id": "marker-forest-the-way-you-came-from-kethas-pool",
-   "name": "Forest: the way you came, from Ketha's pool ~2 mi WSW", "kind": "marker",
-   "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "id": "marker-the-main-crescent-forest-n-where-the-hal",
+   "name": "The main Crescent Forest, N: where the halfling came from and went back",
+   "kind": "marker", "layer": "marker", "group": null, "gm_only": false, "secret": false,
    "geometry": {"type": "point", "world": [[200.0, 40.0]], "px": [[800.0, 160.0]]},
    "props": {"number": 6}
   },
   {
+   "id": "marker-sw-across-the-road-and-open-ground-the-f",
+   "name": "SW across the road and open ground: the forest lobe and Ketha's pool, ~2 mi (the way you came)",
+   "kind": "marker", "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[40.0, 320.0]], "px": [[160.0, 1280.0]]},
+   "props": {"number": 7}
+  },
+  {
    "id": "point-42", "name": "Savia (invisible)", "kind": "point", "layer": "anno", "group": null,
    "gm_only": false, "secret": false,
-   "geometry": {"type": "point", "world": [[196.0, 86.0]], "px": [[784.0, 344.0]]},
+   "geometry": {"type": "point", "world": [[270.0, 140.0]], "px": [[1080.0, 560.0]]},
    "props": {"symbol": "star"}
+  },
+  {
+   "id": "point-43", "name": "halfling left the trees here and went back", "kind": "point",
+   "layer": "anno", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[90.0, 92.0]], "px": [[360.0, 368.0]]},
+   "props": {"symbol": "triangle"}
   }
  ]
 }
