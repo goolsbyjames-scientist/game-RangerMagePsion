@@ -20,5 +20,5 @@ GM only. Short; overwritten at each session's end.
   - Judaga (M03): sleep at the split rock ~1½ mi SW of the pool; they know of the kirre's water.
 - **Board:** M02 offered; M03 under way (changed); M06 done (s5, won); M07 taken. Three active. Fighting this session: heavy (three fights).
 - **Mix:** next shown at s6.
-- **Rulings to check (DRAFT):** Planar Transposition (separate cubes; creatures go with the chunk; elemental damage/drowning; return brings the plane's water); Metamorphosis drop is instant; Shadow Walk attack same round; Time Shift holds Accelerate free; Adrenaline one bend-bars roll for the whole job; Animal Affinity flight between trunks; earlier s3/s4 still open.
+- **Rulings to check (DRAFT):** the knife under dagger proficiency (s6); Planar Transposition (separate cubes; creatures go with the chunk; elemental damage/drowning; return brings the plane's water); Metamorphosis drop is instant; Shadow Walk attack same round; Time Shift holds Accelerate free; Adrenaline one bend-bars roll for the whole job; Animal Affinity flight between trunks; earlier s3/s4 still open.
 - **Next session opens with:** 13 Thaumast, waking in Keshani's hut at the depot; preserver 4 lands; Ossek waiting about the kanks; Rhiv in the yard.

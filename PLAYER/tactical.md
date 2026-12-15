@@ -30,6 +30,7 @@ as any change to the sheet that touches it (CLAUDE.md section 5).
 | Steel knife, melee | +3 | 1d3+7 | 1 (steel: never breaks) |
 | **Steel short sword**, melee | +3 | 1d6+7 | 1 (steel: never breaks) |
 | Bone dagger, thrown | +5 | 1d4−1 (min 1) +7 | 2 (one each dagger), 10/20/30 yd |
+| Steel knife, thrown | +5 | 1d3+7 | 2, 10/20/30 yd (dagger proficiency covers it, DRAFT) |
 | Bone darts (three), thrown | +5 | 1d3−1 (min 1) +7 | 3, 10/20/40 yd |
 | Sling | +2 | 1d4+7 | 1, 50/100/200 yd |
 | Hand crossbow (not proficient) | +0 | 1d3 | 1, 20/40/60 yd |
@@ -121,6 +122,5 @@ All protected from heat. Two waterskins on the road.
 
 ## Companions
 
-- **Dara** (17, no class): hp 4, AC 10, unarmed. Rope, dates, the Gulg trail. Wants home to Phum Chong. Won't go near Gulg.
-- **Huon** (~50, gatherer, no class): hp 6, AC 10, bone knife if given. Forest gathering, kanks. Works off his debt to her. Won't strip a living grove.
+- Dara and Huon are at Chamkar Varreth (from 13 Thaumast).
 - **Two pack kanks**: AC 5, HD 2, bite 1d6, MV 15; they flee a fight.
