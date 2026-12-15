@@ -1,3 +1,4 @@
+IN PLAY: session 8
 # State
 
 GM only. Short; overwritten at each session's end.
@@ -7,7 +8,7 @@ GM only. Short; overwritten at each session's end.
 - **Date and place:** 16 Thaumast, Sun Ascending, ~12:00, the Varreth city house in Nibenay (SAFE). Sandstorm until ~18:40. She has begun her own strength bow (two weeks, to ~30 Th).
 - **hp / PSPs / spells / water:** hp 25/29 · PSP 287/287 · spells held: 1st Shield, Sleep, Shield; 2nd Invisibility ×2 · in the city. XP 14,641 each.
 - **Money:** 127 cp 8 bits good ceramic, 14 forged pieces (Ilenne's), 4 gp (Draji), 2 sp (Tyrian).
-- **James's standing order (s7):** two weeks in the city: the bow, and meditating. He asked about improving powers and Wisdom by meditation: no book rule does it (powers come at levels; psionicist 5 at 16,500). If he wants a house rule, it is decided between sessions; until then it does nothing.
+- **James's standing order (s7):** two weeks in the city: the bow, and meditating. He asked about improving powers and Wisdom by meditation: **wrong at s7; DS-WW ch.7 pp.57–60 does it** (s8, see log).
 - **Bow:** Bowyer/Fletcher at the end vs 15 (17, hard −4, time +2): James rolls at s8 when the work ends.
 - **What's moving (the montage must roll these openly, odds said):**
   - **Gulg misses the judaga band** (when, and who comes looking at Ketha's pool).
