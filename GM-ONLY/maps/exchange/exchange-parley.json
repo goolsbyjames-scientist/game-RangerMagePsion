@@ -1,0 +1,526 @@
+{
+ "mapkit": 2,
+ "meta": {
+  "name": "exchange-parley", "view": "gm", "title": "The old exchange: the parley",
+  "subtitle": "~18:48, 12 Thaumast. What Savia sees from the fork, 15 ft up. 10-ft grid. North up. Light air from the W.",
+  "units": "ft", "world_size": [420.0, 480.0], "ppu": 4.0, "image_px": [1680, 1920],
+  "north_deg": 0.0, "grid": 10, "seed": 1, "origin": "top-left; +x right, +y down",
+  "sheet": {"map_offset_px": [26, 26], "panel_px": 380},
+  "fog": {"soft": 5.04, "soft_px": 20.2, "color": "#3B3026"},
+  "files": {
+   "layout": "exchange-parley-layout.png", "gm": "exchange-parley-gm.png",
+   "gm-preview": "exchange-parley-gm-preview.jpg", "player-all": "exchange-parley-player-all.png",
+   "player-all-preview": "exchange-parley-player-all-preview.jpg"
+  }
+ },
+ "layers": {
+  "ground": 0, "underlay": 5, "zone": 20, "floor": 20, "terrain": 20, "water": 20, "island": 20,
+  "vegetation": 20, "road_edge": 38, "road": 40, "plaza": 42, "bridge": 44, "block": 48,
+  "building": 50, "furniture": 54, "detail": 55, "grid": 58, "wall": 60, "gate": 61, "door": 62,
+  "tree": 66, "outline": 80, "anno": 85, "marker": 90, "label": 100
+ },
+ "groups": {},
+ "features": [
+  {
+   "id": "ground-1", "name": null, "kind": "ground", "layer": "ground", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[0.0, 0.0], [420.0, 0.0], [420.0, 480.0], [0.0, 480.0]],
+    "px": [[0.0, 0.0], [1680.0, 0.0], [1680.0, 1920.0], [0.0, 1920.0]]
+   },
+   "props": {"material": "dirt"}
+  },
+  {
+   "id": "forest-1", "name": null, "kind": "forest", "layer": "vegetation", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [
+     [0.0, 0.0], [420.0, 0.0], [420.0, 220.0], [300.0, 235.0], [200.0, 228.0], [100.0, 236.0],
+     [0.0, 224.0]
+    ],
+    "px": [
+     [0.0, 0.0], [1680.0, 0.0], [1680.0, 880.0], [1200.0, 940.0], [800.0, 912.0], [400.0, 944.0],
+     [0.0, 896.0]
+    ]
+   }
+  },
+  {
+   "id": "zone-1", "name": "old cutting ground: stumps, scrub, blown sand", "kind": "zone",
+   "layer": "zone", "group": null, "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [
+     [0.0, 224.0], [100.0, 236.0], [200.0, 228.0], [300.0, 235.0], [420.0, 220.0], [420.0, 402.0],
+     [0.0, 402.0]
+    ],
+    "px": [
+     [0.0, 896.0], [400.0, 944.0], [800.0, 912.0], [1200.0, 940.0], [1680.0, 880.0],
+     [1680.0, 1608.0], [0.0, 1608.0]
+    ]
+   },
+   "props": {"material": "sand"}
+  },
+  {
+   "id": "road-1", "name": "the old haul road", "kind": "road", "layer": "road", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [[0.0, 430.0], [140.0, 427.0], [280.0, 432.0], [420.0, 429.0]],
+    "px": [[0.0, 1720.0], [560.0, 1708.0], [1120.0, 1728.0], [1680.0, 1716.0]],
+    "width": 22.0, "width_px": 88.0
+   },
+   "props": {"material": "road"}
+  },
+  {
+   "id": "point-1", "name": "stump", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[141.29, 267.63]], "px": [[565.2, 1070.5]]},
+   "props": {"symbol": "ring"}
+  },
+  {
+   "id": "point-2", "name": "stump", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[268.86, 255.87]], "px": [[1075.5, 1023.5]]},
+   "props": {"symbol": "ring"}
+  },
+  {
+   "id": "point-3", "name": "stump", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[37.62, 321.12]], "px": [[150.5, 1284.5]]},
+   "props": {"symbol": "ring"}
+  },
+  {
+   "id": "point-4", "name": "stump", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[29.62, 310.05]], "px": [[118.5, 1240.2]]},
+   "props": {"symbol": "ring"}
+  },
+  {
+   "id": "point-5", "name": "stump", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[42.24, 258.61]], "px": [[169.0, 1034.4]]},
+   "props": {"symbol": "ring"}
+  },
+  {
+   "id": "point-6", "name": "stump", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[180.56, 369.03]], "px": [[722.2, 1476.1]]},
+   "props": {"symbol": "ring"}
+  },
+  {
+   "id": "point-7", "name": "stump", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[63.28, 278.49]], "px": [[253.1, 1113.9]]},
+   "props": {"symbol": "ring"}
+  },
+  {
+   "id": "point-8", "name": "stump", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[259.7, 387.16]], "px": [[1038.8, 1548.6]]},
+   "props": {"symbol": "ring"}
+  },
+  {
+   "id": "point-9", "name": "stump", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[395.74, 251.99]], "px": [[1583.0, 1007.9]]},
+   "props": {"symbol": "ring"}
+  },
+  {
+   "id": "point-10", "name": "stump", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[349.8, 288.44]], "px": [[1399.2, 1153.8]]},
+   "props": {"symbol": "ring"}
+  },
+  {
+   "id": "point-11", "name": "stump", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[71.26, 262.67]], "px": [[285.0, 1050.7]]},
+   "props": {"symbol": "ring"}
+  },
+  {
+   "id": "point-12", "name": "stump", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[135.31, 367.42]], "px": [[541.2, 1469.7]]},
+   "props": {"symbol": "ring"}
+  },
+  {
+   "id": "point-13", "name": "stump", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[85.48, 332.24]], "px": [[341.9, 1329.0]]},
+   "props": {"symbol": "ring"}
+  },
+  {
+   "id": "point-14", "name": "stump", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[264.18, 300.86]], "px": [[1056.7, 1203.4]]},
+   "props": {"symbol": "ring"}
+  },
+  {
+   "id": "point-15", "name": "stump", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[228.62, 254.42]], "px": [[914.5, 1017.7]]},
+   "props": {"symbol": "ring"}
+  },
+  {
+   "id": "point-16", "name": "stump", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[38.24, 275.89]], "px": [[153.0, 1103.6]]},
+   "props": {"symbol": "ring"}
+  },
+  {
+   "id": "point-17", "name": "stump", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[280.36, 309.14]], "px": [[1121.4, 1236.6]]},
+   "props": {"symbol": "ring"}
+  },
+  {
+   "id": "point-18", "name": "stump", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[137.52, 332.83]], "px": [[550.1, 1331.3]]},
+   "props": {"symbol": "ring"}
+  },
+  {
+   "id": "point-19", "name": "stump", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[324.81, 349.85]], "px": [[1299.2, 1399.4]]},
+   "props": {"symbol": "ring"}
+  },
+  {
+   "id": "point-20", "name": "stump", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[110.2, 331.16]], "px": [[440.8, 1324.7]]},
+   "props": {"symbol": "ring"}
+  },
+  {
+   "id": "point-21", "name": "stump", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[219.83, 376.27]], "px": [[879.3, 1505.1]]},
+   "props": {"symbol": "ring"}
+  },
+  {
+   "id": "point-22", "name": "stump", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[299.48, 288.19]], "px": [[1197.9, 1152.8]]},
+   "props": {"symbol": "ring"}
+  },
+  {
+   "id": "point-23", "name": "stump", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[397.27, 262.71]], "px": [[1589.1, 1050.8]]},
+   "props": {"symbol": "ring"}
+  },
+  {
+   "id": "point-24", "name": "stump", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[74.27, 318.34]], "px": [[297.1, 1273.4]]},
+   "props": {"symbol": "ring"}
+  },
+  {
+   "id": "point-25", "name": "stump", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[30.29, 345.23]], "px": [[121.2, 1380.9]]},
+   "props": {"symbol": "ring"}
+  },
+  {
+   "id": "point-26", "name": "stump", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[313.18, 330.95]], "px": [[1252.7, 1323.8]]},
+   "props": {"symbol": "ring"}
+  },
+  {
+   "id": "point-27", "name": "stump", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[356.44, 292.06]], "px": [[1425.7, 1168.2]]},
+   "props": {"symbol": "ring"}
+  },
+  {
+   "id": "point-28", "name": "stump", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[286.17, 334.16]], "px": [[1144.7, 1336.6]]},
+   "props": {"symbol": "ring"}
+  },
+  {
+   "id": "point-29", "name": "stump", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[342.59, 386.7]], "px": [[1370.3, 1546.8]]},
+   "props": {"symbol": "ring"}
+  },
+  {
+   "id": "point-30", "name": "stump", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[38.66, 350.22]], "px": [[154.6, 1400.9]]},
+   "props": {"symbol": "ring"}
+  },
+  {
+   "id": "point-31", "name": "stump", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[267.38, 393.96]], "px": [[1069.5, 1575.9]]},
+   "props": {"symbol": "ring"}
+  },
+  {
+   "id": "point-32", "name": "stump", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[335.55, 287.69]], "px": [[1342.2, 1150.8]]},
+   "props": {"symbol": "ring"}
+  },
+  {
+   "id": "point-33", "name": "stump", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[23.8, 314.25]], "px": [[95.2, 1257.0]]},
+   "props": {"symbol": "ring"}
+  },
+  {
+   "id": "point-34", "name": "stump", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[80.54, 262.56]], "px": [[322.2, 1050.3]]},
+   "props": {"symbol": "ring"}
+  },
+  {
+   "id": "point-35", "name": "stump", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[37.99, 360.23]], "px": [[152.0, 1440.9]]},
+   "props": {"symbol": "ring"}
+  },
+  {
+   "id": "point-36", "name": "stump", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[65.44, 282.14]], "px": [[261.8, 1128.6]]},
+   "props": {"symbol": "ring"}
+  },
+  {
+   "id": "point-37", "name": "stump", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[167.47, 375.71]], "px": [[669.9, 1502.9]]},
+   "props": {"symbol": "ring"}
+  },
+  {
+   "id": "point-38", "name": "stump", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[46.43, 312.38]], "px": [[185.7, 1249.5]]},
+   "props": {"symbol": "ring"}
+  },
+  {
+   "id": "point-39", "name": "stump", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[229.28, 377.51]], "px": [[917.1, 1510.0]]},
+   "props": {"symbol": "ring"}
+  },
+  {
+   "id": "wall-1", "name": "stockade", "kind": "wall", "layer": "wall", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [
+     [240.0, 310.0], [239.0, 317.57], [236.04, 324.75], [231.27, 331.2], [224.94, 336.58],
+     [217.36, 340.63], [208.9, 343.15], [200.0, 344.0], [191.1, 343.15], [182.64, 340.63],
+     [175.06, 336.58], [168.73, 331.2], [163.96, 324.75], [161.0, 317.57], [160.0, 310.0],
+     [161.0, 302.43], [163.96, 295.25], [168.73, 288.8], [175.06, 283.42], [182.64, 279.37],
+     [191.1, 276.85], [200.0, 276.0], [208.9, 276.85], [217.36, 279.37], [224.94, 283.42],
+     [231.27, 288.8], [236.04, 295.25], [239.0, 302.43]
+    ],
+    "px": [
+     [960.0, 1240.0], [956.0, 1270.3], [944.2, 1299.0], [925.1, 1324.8], [899.8, 1346.3],
+     [869.4, 1362.5], [835.6, 1372.6], [800.0, 1376.0], [764.4, 1372.6], [730.6, 1362.5],
+     [700.2, 1346.3], [674.9, 1324.8], [655.8, 1299.0], [644.0, 1270.3], [640.0, 1240.0],
+     [644.0, 1209.7], [655.8, 1181.0], [674.9, 1155.2], [700.2, 1133.7], [730.6, 1117.5],
+     [764.4, 1107.4], [800.0, 1104.0], [835.6, 1107.4], [869.4, 1117.5], [899.8, 1133.7],
+     [925.1, 1155.2], [944.2, 1181.0], [956.0, 1209.7]
+    ],
+    "width": 3.0, "width_px": 12.0, "closed": true
+   },
+   "props": {"towers": [], "gates": [[200.0, 344.0, 14.0]]}
+  },
+  {
+   "id": "pit-1", "name": "fire", "kind": "pit", "layer": "detail", "group": null, "gm_only": false,
+   "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [
+     [205.0, 306.0], [204.96, 306.65], [204.83, 307.29], [204.62, 307.91], [204.33, 308.5],
+     [203.97, 309.04], [203.54, 309.54], [203.04, 309.97], [202.5, 310.33], [201.91, 310.62],
+     [201.29, 310.83], [200.65, 310.96], [200.0, 311.0], [199.35, 310.96], [198.71, 310.83],
+     [198.09, 310.62], [197.5, 310.33], [196.96, 309.97], [196.46, 309.54], [196.03, 309.04],
+     [195.67, 308.5], [195.38, 307.91], [195.17, 307.29], [195.04, 306.65], [195.0, 306.0],
+     [195.04, 305.35], [195.17, 304.71], [195.38, 304.09], [195.67, 303.5], [196.03, 302.96],
+     [196.46, 302.46], [196.96, 302.03], [197.5, 301.67], [198.09, 301.38], [198.71, 301.17],
+     [199.35, 301.04], [200.0, 301.0], [200.65, 301.04], [201.29, 301.17], [201.91, 301.38],
+     [202.5, 301.67], [203.04, 302.03], [203.54, 302.46], [203.97, 302.96], [204.33, 303.5],
+     [204.62, 304.09], [204.83, 304.71], [204.96, 305.35]
+    ],
+    "px": [
+     [820.0, 1224.0], [819.8, 1226.6], [819.3, 1229.2], [818.5, 1231.7], [817.3, 1234.0],
+     [815.9, 1236.2], [814.1, 1238.1], [812.2, 1239.9], [810.0, 1241.3], [807.7, 1242.5],
+     [805.2, 1243.3], [802.6, 1243.8], [800.0, 1244.0], [797.4, 1243.8], [794.8, 1243.3],
+     [792.3, 1242.5], [790.0, 1241.3], [787.8, 1239.9], [785.9, 1238.1], [784.1, 1236.2],
+     [782.7, 1234.0], [781.5, 1231.7], [780.7, 1229.2], [780.2, 1226.6], [780.0, 1224.0],
+     [780.2, 1221.4], [780.7, 1218.8], [781.5, 1216.3], [782.7, 1214.0], [784.1, 1211.8],
+     [785.9, 1209.9], [787.8, 1208.1], [790.0, 1206.7], [792.3, 1205.5], [794.8, 1204.7],
+     [797.4, 1204.2], [800.0, 1204.0], [802.6, 1204.2], [805.2, 1204.7], [807.7, 1205.5],
+     [810.0, 1206.7], [812.2, 1208.1], [814.1, 1209.9], [815.9, 1211.8], [817.3, 1214.0],
+     [818.5, 1216.3], [819.3, 1218.8], [819.8, 1221.4]
+    ]
+   }
+  },
+  {
+   "id": "pit-2", "name": "dry cistern", "kind": "pit", "layer": "detail", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [
+     [269.0, 278.0], [268.94, 278.91], [268.76, 279.81], [268.47, 280.68], [268.06, 281.5],
+     [267.55, 282.26], [266.95, 282.95], [266.26, 283.55], [265.5, 284.06], [264.68, 284.47],
+     [263.81, 284.76], [262.91, 284.94], [262.0, 285.0], [261.09, 284.94], [260.19, 284.76],
+     [259.32, 284.47], [258.5, 284.06], [257.74, 283.55], [257.05, 282.95], [256.45, 282.26],
+     [255.94, 281.5], [255.53, 280.68], [255.24, 279.81], [255.06, 278.91], [255.0, 278.0],
+     [255.06, 277.09], [255.24, 276.19], [255.53, 275.32], [255.94, 274.5], [256.45, 273.74],
+     [257.05, 273.05], [257.74, 272.45], [258.5, 271.94], [259.32, 271.53], [260.19, 271.24],
+     [261.09, 271.06], [262.0, 271.0], [262.91, 271.06], [263.81, 271.24], [264.68, 271.53],
+     [265.5, 271.94], [266.26, 272.45], [266.95, 273.05], [267.55, 273.74], [268.06, 274.5],
+     [268.47, 275.32], [268.76, 276.19], [268.94, 277.09]
+    ],
+    "px": [
+     [1076.0, 1112.0], [1075.8, 1115.7], [1075.0, 1119.2], [1073.9, 1122.7], [1072.2, 1126.0],
+     [1070.2, 1129.0], [1067.8, 1131.8], [1065.0, 1134.2], [1062.0, 1136.2], [1058.7, 1137.9],
+     [1055.2, 1139.0], [1051.7, 1139.8], [1048.0, 1140.0], [1044.3, 1139.8], [1040.8, 1139.0],
+     [1037.3, 1137.9], [1034.0, 1136.2], [1031.0, 1134.2], [1028.2, 1131.8], [1025.8, 1129.0],
+     [1023.8, 1126.0], [1022.1, 1122.7], [1021.0, 1119.2], [1020.2, 1115.7], [1020.0, 1112.0],
+     [1020.2, 1108.3], [1021.0, 1104.8], [1022.1, 1101.3], [1023.8, 1098.0], [1025.8, 1095.0],
+     [1028.2, 1092.2], [1031.0, 1089.8], [1034.0, 1087.8], [1037.3, 1086.1], [1040.8, 1085.0],
+     [1044.3, 1084.2], [1048.0, 1084.0], [1051.7, 1084.2], [1055.2, 1085.0], [1058.7, 1086.1],
+     [1062.0, 1087.8], [1065.0, 1089.8], [1067.8, 1092.2], [1070.2, 1095.0], [1072.2, 1098.0],
+     [1073.9, 1101.3], [1075.0, 1104.8], [1075.8, 1108.3]
+    ]
+   }
+  },
+  {
+   "id": "zone-2", "name": "ramp", "kind": "zone", "layer": "zone", "group": null, "gm_only": false,
+   "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[193.0, 346.0], [207.0, 346.0], [209.0, 402.0], [191.0, 402.0]],
+    "px": [[772.0, 1384.0], [828.0, 1384.0], [836.0, 1608.0], [764.0, 1608.0]]
+   },
+   "props": {"material": "#8a6a42"}
+  },
+  {
+   "id": "marker-stockade-split-trunks-8-ft-leaning-one-g",
+   "name": "Stockade: split trunks ~8 ft, leaning; one gap S onto the ramp", "kind": "marker",
+   "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[200.0, 260.0]], "px": [[800.0, 1040.0]]},
+   "props": {"number": 1}
+  },
+  {
+   "id": "marker-dry-cistern-parley-spot-hadesh-the-half",
+   "name": "Dry cistern (parley spot): Hadesh, the half-giant, two crossbowmen, the bowman",
+   "kind": "marker", "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[300.0, 258.0]], "px": [[1200.0, 1032.0]]},
+   "props": {"number": 2}
+  },
+  {
+   "id": "marker-the-watch-fanna-you-on-the-bough-15-ft-u",
+   "name": "The watch-fanna: you on the bough 15 ft up; the dead halfling in the fork",
+   "kind": "marker", "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[170.0, 100.0]], "px": [[680.0, 400.0]]},
+   "props": {"number": 3}
+  },
+  {
+   "id": "point-40", "name": "Savia (tembo, 15 ft up)", "kind": "point", "layer": "anno",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[170.0, 108.0]], "px": [[680.0, 432.0]]},
+   "props": {"symbol": "star"}
+  },
+  {
+   "id": "point-41", "name": "Hadesh", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[255.0, 273.0]], "px": [[1020.0, 1092.0]]},
+   "props": {"symbol": "triangle"}
+  },
+  {
+   "id": "point-42", "name": "half-giant", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[249.0, 282.0]], "px": [[996.0, 1128.0]]},
+   "props": {"symbol": "triangle"}
+  },
+  {
+   "id": "point-43", "name": "crossbow", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[264.0, 267.0]], "px": [[1056.0, 1068.0]]},
+   "props": {"symbol": "triangle"}
+  },
+  {
+   "id": "point-44", "name": "crossbow", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[271.0, 285.0]], "px": [[1084.0, 1140.0]]},
+   "props": {"symbol": "triangle"}
+  },
+  {
+   "id": "point-45", "name": "bowman", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[268.0, 274.0]], "px": [[1072.0, 1096.0]]},
+   "props": {"symbol": "triangle"}
+  },
+  {
+   "id": "point-46", "name": "man at fire", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[191.0, 300.0]], "px": [[764.0, 1200.0]]},
+   "props": {"symbol": "triangle"}
+  },
+  {
+   "id": "point-47", "name": "", "kind": "point", "layer": "anno", "group": null, "gm_only": false,
+   "secret": false,
+   "geometry": {"type": "point", "world": [[209.0, 300.0]], "px": [[836.0, 1200.0]]},
+   "props": {"symbol": "triangle"}
+  },
+  {
+   "id": "point-48", "name": "", "kind": "point", "layer": "anno", "group": null, "gm_only": false,
+   "secret": false,
+   "geometry": {"type": "point", "world": [[193.0, 314.0]], "px": [[772.0, 1256.0]]},
+   "props": {"symbol": "triangle"}
+  },
+  {
+   "id": "point-49", "name": "", "kind": "point", "layer": "anno", "group": null, "gm_only": false,
+   "secret": false,
+   "geometry": {"type": "point", "world": [[208.0, 313.0]], "px": [[832.0, 1252.0]]},
+   "props": {"symbol": "triangle"}
+  },
+  {
+   "id": "point-50", "name": "crossbow (ramp top)", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[200.0, 345.0]], "px": [[800.0, 1380.0]]},
+   "props": {"symbol": "triangle"}
+  },
+  {
+   "id": "point-51", "name": "kank", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[184.0, 332.0]], "px": [[736.0, 1328.0]]},
+   "props": {"symbol": "dot"}
+  },
+  {
+   "id": "point-52", "name": "", "kind": "point", "layer": "anno", "group": null, "gm_only": false,
+   "secret": false,
+   "geometry": {"type": "point", "world": [[194.0, 336.0]], "px": [[776.0, 1344.0]]},
+   "props": {"symbol": "dot"}
+  },
+  {
+   "id": "point-53", "name": "", "kind": "point", "layer": "anno", "group": null, "gm_only": false,
+   "secret": false,
+   "geometry": {"type": "point", "world": [[208.0, 335.0]], "px": [[832.0, 1340.0]]},
+   "props": {"symbol": "dot"}
+  },
+  {
+   "id": "point-54", "name": "", "kind": "point", "layer": "anno", "group": null, "gm_only": false,
+   "secret": false,
+   "geometry": {"type": "point", "world": [[217.0, 330.0]], "px": [[868.0, 1320.0]]},
+   "props": {"symbol": "dot"}
+  },
+  {
+   "id": "marker-ramp-and-road-beyond-the-gap-the-wall-an",
+   "name": "Ramp and road beyond the gap: the wall and dusk hide most of it", "kind": "marker",
+   "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[200.0, 380.0]], "px": [[800.0, 1520.0]]},
+   "props": {"number": 4}
+  }
+ ]
+}
