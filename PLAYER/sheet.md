@@ -334,6 +334,11 @@ Nothing owed. (Fire paid in full, 5 Thaumast; Omri paid in full, 8 Thaumast.)
 
 MV 12 in every set (about 70 lb on the road with full skins; she carries 485).
 
+## Companions
+
+- **Dara** (17, human, no class): hp 4, AC 10, no weapon. Good at: rope-twisting, dates, the Gulg trail and the strip; she's from Phum Chong. Wants: home. Won't: go near Gulg again.
+- **Huon** (~50, human gatherer, no class): hp 6, AC 10, bone knife if given one. Good at: the forest's fruit, resins, bark and roots; kanks. Wants: to work off his debt to Savia where Gulg can't reach him. Won't: strip a living grove.
+
 ## Record
 
 **Session 1 (3–4 Thaumast, Sun Ascending).** Took Omri's contract for House
