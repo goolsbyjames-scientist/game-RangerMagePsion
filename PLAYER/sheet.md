@@ -200,6 +200,9 @@ second defence mode isn't free for a tribal psionicist)
 | **Gardener's Touch** | makes the growth on a patch of ground one step more fertile | DS-DP p.66 |
 | **Invisibility** (2nd level; at 3rd level, learned 5 Thaumast) | she and what she carries vanish until she attacks, or it's dispelled | PHB |
 | **Web** (2nd level; copied from the witch's book, 9 Thaumast) | sticky strands fill up to eight 10-ft cubes within 15 yd, anchored between solid points; those caught save vs. spell at −2 or are stuck; Str 18+ tears 2 ft a round; fire burns it away (2d4 to those inside); lasts 6 turns; needs a bit of spider silk | PHB |
+| **Spider Climb** (from Saari's roll, 13/14 Thaumast) | touch; for 3 rounds +1 a level she climbs walls and ceilings at MV 6, hands and feet bare; anything under a pound sticks to her hands | PHB |
+| **Feather Fall** (from Saari's roll, 13/14 Thaumast) | casting time 1; for 1 round a level, anything in a 10-ft cube up to 200 lb +200 a level, within 10 yd a level, falls at 2 ft a second and lands unhurt | PHB |
+| **Rope Trick** (2nd level; from Saari's roll, 13/14 Thaumast) | touch a rope of 5–30 ft: it rises and stands; up to eight climb into a hidden space at its top for 2 turns a level (80 minutes at 4th), the rope drawn up after them | PHB |
 
 ## Class abilities
 
