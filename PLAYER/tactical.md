@@ -27,6 +27,7 @@ as any change to the sheet that touches it (CLAUDE.md section 5).
 | Attack | To hit | Damage | Rate, range |
 |---|---|---|---|
 | Bone dagger (two), melee | +2 | 1d4−1 (min 1) +7 | 1 |
+| Steel knife, melee | +3 | 1d3+7 | 1 (steel: never breaks) |
 | Bone dagger, thrown | +5 | 1d4−1 (min 1) +7 | 2 (one each dagger), 10/20/30 yd |
 | Bone darts (three), thrown | +5 | 1d3−1 (min 1) +7 | 3, 10/20/40 yd |
 | Sling | +2 | 1d4+7 | 1, 50/100/200 yd |
