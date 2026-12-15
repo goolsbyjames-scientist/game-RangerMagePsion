@@ -186,3 +186,4 @@ and one line per session ending `mix: explore / fight / talk`.
 - s8 seed 1797366420 (open): Tsik reaction 5+2−4 = 3 Friendly col: friendly; believes d6 2.
 - s8 seed 1797366784 (open): Wheh-ti psionic d6 1 yes; night 4,3,4; weather 17 Th 7; walk 5,2,1(12–16),6. Seed 1797366818: Crescent Forest 2d10 13 stag beetle (DS-IT p.70); next-door 5; hour d4 2 (~13:20). Seed 1797366842: 2d6 8 beetles, 70 yd, surprise none. Canon fix: Losthome (DS-IT pp.48–53) replaces the invented band in M08 (James never heard it).
 - s8 second rewind (route not asked): back to 17 Th 05:40 at the pool; watch rolls stand by the clock. Seed 1797367582: exchange lightly scavenged 5, no visitors 5, cistern holds 2.
+- s8 seed 1797367707: spur scavenged 2 heavy; visitors 2 yes, 6 woodsmen (Thornwell free-camp men, heads on stakes); Tsik 1 grief/rite.
