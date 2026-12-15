@@ -41,9 +41,9 @@ infravision 60 ft; gains Survival free at 3rd level.
 
 | Class | Level | XP | Next |
 |---|---|---|---|
-| Ranger (Explorer) | 4 | 14,261 | 18,000 |
-| Preserver (restorationist) | 4 | 14,261 | 20,000 |
-| Psionicist (tribal) | 4 | 14,261 | 16,500 |
+| Ranger (Explorer) | 4 | 14,641 | 18,000 |
+| Preserver (restorationist) | 4 | 14,641 | 20,000 |
+| Psionicist (tribal) | 4 | 14,641 | 16,500 |
 
 XP is split three ways (table rules §1).
 
@@ -493,3 +493,24 @@ XP, session 6 (paid at its end), split three ways, +10% each:
 |---|---|
 | A clever idea (DMG Table 33): the judaga warning that held Teshali's crew out of the forest four days | 100 |
 | **Total** | **100**: 33⅓ a class, +10% = **36** each |
+
+Session 7 (14–16 Thaumast): the judaga came back to Ketha's pool at dusk and
+killed the kirre with poisoned arrows before she reached them; she killed four
+of the five and Ketha held the last for her. Gave the heads and fangs to
+Teshali (no name given), sold the bows, spears and jerkins to Garo and the
+poison to Ilenne the bard (who passed her 15 forged pieces), bought bow
+materials from Old Tamsin and began her own strength bow at the city house.
+
+XP, session 7 (paid at its end), split three ways, +10% each:
+
+| For | XP |
+|---|---|
+| Judaga bowman at the wash mouth (F4), killed | 420 |
+| Judaga rearguard spearman (F3), killed | 65 |
+| Judaga bowman held in Ketha's Entangle (F4), killed | 420 |
+| An obstacle overcome: the judaga band ended (M03) | 50 |
+| PSPs spent in the fight (Metamorphosis 22, Heightened Senses 18, Accelerate 40) | 80 |
+| **Total** | **1,035**: 345 a class, +10% = **380** each |
+
+The two spearmen and the kirre were killed by the kirre and the arrows, not
+by her: nothing for them.

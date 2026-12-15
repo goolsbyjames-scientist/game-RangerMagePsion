@@ -70,6 +70,8 @@ In the character's words, with the danger money where there is any.
   Mother's people: they're at Singers' Field for the bazaar, and the old
   routes west are the elders' to tell (Muuton, Tiila). A female to bring
   back one day, if one would come.
+  *Failed, 14 Thaumast:* the judaga shot him at Ketha's water at dusk. Ketha
+  is putting him in the ground. I killed the five.
 - **The salt-drinker.** Two cuttings alive at home, in moss; 10–15 days to
   root. They go to Ketha's water. Ketha wants to see the three shrubs on
   the terraces and meet the company. Later, if I come back, a bed at
@@ -124,13 +126,16 @@ In the character's words, with the danger money where there is any.
 - **Huon** owes me by the forest custom and wants work somewhere Gulg's arm
   doesn't reach. He knows the forest's fruit, resins, bark and roots.
 - **Tsik**, the halfling, is tied at Ketha's water. She wants him gone. The kirre keeps coming for him at night.
-- **The head-takers at the pool** (14 Thaumast): five, two bows and three spears, came along the dry wash from the south-west in the morning, read his prints at the drinking edge and went back before the heat. Ketha thinks they'll be back at dusk to sit over the water.
+- **The head-takers at the pool** (14 Thaumast): five, two bows and three spears. *Done:* all dead at Ketha's water that dusk. Ketha thinks Gulg will come looking for them, and the looking will come to her pool.
 - **Hadesh's slate** (read at the elders' fire): **Taressa of the Shaded Court**, the oba's groves in Gulg, wants all the glassleaf there is and hands to tend it, and pays double for mother-stock; the **oba's salt yard** buys hands; **Imbrel**, a rootseller on the Altaruk road by Fort Adros, wants esperweed at any price; **Kesa Urmi** of the salt yard is owed 12 bricks at Descending and will miss him first. His clay tokens are Gulg market passes.
 - **Two pack kanks** and the salt man's load: sold in the Westgate yards, 13 Thaumast.
-- **Teshali** holds his crew at the depot and goes into the forest at first light on the 17th, guide or none, unless I bring him better. He'd pay 6 cp for a scout's report on the head-takers with numbers and a place.
+- **Teshali** *(done, 15 Thaumast):* took the heads and fangs to Earth's templar, paid 6 cp, voided the hunt. My name stays out of it: "a free hunter who works the forest edge".
 - **Imra's ledger:** the Gulg brand on the old kank sits beside my name in Water's book at the West Gate. The ledgers go up at the month's end. She'll tell me if anyone asks to read that page at her gate.
 - **Mother** wants me back every hand of days.
 
 
 - **The old road's debt** (13 Thaumast, the elders' fire): Tiila sang me the old gold road west, Muuton's road, sixty years old. The price: walk it and bring it back to Tiila as it is now, every water and every danger. A road-song nobody renews is a grave.
   *Tiila's song, as I have it:* SW through the forest on the mountain side, past Gulg's groves on their west, by night; three days; out at the Broken Trunk (a lightning-split agafari). Then WNW eight or nine days by the four waters: Bone Cistern (day 2; sweet; something drinks there at night), the Three Sisters (day 4–5; one sweet, one bitter, one dry), Kank's Knee (day 6–7; a seep under a bent rock; fails in Descending), the cistern under Kalidnay's west gate (drink; never sleep inside the walls). Three days over the sand fans to Walis's canyon (don't ask to be lifted; their keepers make ash). Up the canyon, left at the Water Stair; beasts stay at the boulders; the high meadow belongs to the strongest; grey-skins in the rocks; at the summit water freezes and great wings knock you off the ledges; about twelve days. Two days down into the green that drips, where the little people take you to their king unless you come with an open hand. A moon of walking, if the waters hold.
+- **Tiila's road-song** wants an ending now that the kirre won't walk it. Mother says tell her.
+- **Ilenne**, a bard in the Hill's inner ward (rings on every finger, a reed flute in her hair): bought the Gulg poison for 53 cp and paid me fifteen forged pieces among them. I have fourteen of them still. Passing them is a templar matter.
+- **My bow**: horn, sinew and bone on an agafari core, pulled for my arm. Two weeks' work at the city house from 16 Thaumast. Hesh the dwarf bowyer would have made it for 225 cp.

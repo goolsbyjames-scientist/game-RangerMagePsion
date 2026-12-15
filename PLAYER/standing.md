@@ -20,6 +20,7 @@
 | Dara (rope-twister's daughter, Phum Chong) | +2 trusted | freed from the chain |
 | Huon (gatherer) | +2 trusted | freed from the chain; bound to her by the forest custom |
 | Nimol (hide-and-herb dealer, Westgate yards) | +1 known | paid her 100 cp unasked; "first look, fair weight" |
+| Teshali and Earth's arena office | +1 known | ended the judaga band before his crew went in; brought the proof; asked no credit |
 | The Sky Singers (Muuton's tribe) | +1 known | Tiila's song of the tembo; she gave the fire the names of the salt man's buyers |
 
 ## Changes
@@ -47,3 +48,4 @@
 | 12 Thaumast | Dara | 0 → +2 | freed from the chain (+2 on reactions with her) |
 | 12 Thaumast | Huon | 0 → +2 | freed from the chain; bound to her by the forest custom (+2 on reactions with him) |
 | 13 Thaumast | the Sky Singers | 0 → +1 | the tembo told at the elders' fire, Tiila's song; the buyers' names given (+1 on reactions with Singers) |
+| 15 Thaumast | Teshali and Earth's arena office | 0 → +1 | the band ended, the heads and fangs brought in, no name asked (+1 on reactions with him and the office) |
