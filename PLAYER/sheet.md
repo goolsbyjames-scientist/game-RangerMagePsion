@@ -41,11 +41,13 @@ infravision 60 ft; gains Survival free at 3rd level.
 
 | Class | Level | XP | Next |
 |---|---|---|---|
-| Ranger (Explorer) | 4 | 9,873 | 18,000 |
-| Preserver (restorationist) | 3 | 9,873 | 10,000 |
-| Psionicist (tribal) | 4 | 9,873 | 16,500 |
+| Ranger (Explorer) | 4 | 10,148 | 18,000 |
+| Preserver (restorationist) | 3 → 4 at her next safe night's sleep | 10,148 | 20,000 |
+| Psionicist (tribal) | 4 | 10,148 | 16,500 |
 
 XP is split three ways (table rules §1).
+
+**Preserver 4** is earned (session 4) and lands at her next safe night's sleep: roll hp and make the level's choices then.
 
 **Ranger 4 and psionicist 4** landed at Chamkar Varreth, the night of 8/9
 Thaumast (`generation.md`): +5 hp, THAC0 17, +12 PSPs, Move Silently and
@@ -296,7 +298,7 @@ of the PHB price; bone weapons 30% of the metal price (DS-RULES p.51).
 | Bone dagger | 60 cp | ½ lb |
 | Second bone dagger: Keshani's belt knife, taken by the custom of the field (4 Thaumast) | — | ½ lb |
 | Three bone darts, bought in the Westgate yards (5 Thaumast) | 45 cp | ¾ lb |
-| Sling, 19 sling stones (one lies on the den crest) | 1 bit | 10 lb |
+| Sling, 19 sling stones (one lies on the den crest; both at Chamkar Varreth since 11 Thaumast) | 1 bit | 10 lb |
 | Tribal dress: robe (split by her wings 4 Thaumast; recut with a laced shoulder placket for the wings, 5 Thaumast), headcloth, sandals | 1 cp | 2 lb |
 | At the Varreth city house: a good linen city robe with a sash, a plain spare road robe (both recut with laced shoulder plackets for the wings), two headcloths, city sandals | — | — |
 | 2 waterskins, a gallon each (one left with Sili at Chamkar Varreth) | 1 cp 6 bits | 16 lb |
@@ -316,7 +318,7 @@ of the PHB price; bone weapons 30% of the metal price (DS-RULES p.51).
 | **The witch's spellbook**: hide folios tied with thong, bloodied at one edge: Magic Missile, Shield, **Web** (copied into her almanac 9 Thaumast); margins in a coded shorthand (7 Thaumast) | — | 3 lb |
 | Veshket's studded leather (cut for a big man), hardwood spear and club (7 Thaumast) | — | 33 lb |
 
-**Money: 68 cp 5 bits** (25 cp from Omri, Red Furrow, 8 Thaumast: 20 for the end of the attacks, 5 for Sili home; half of Veshket's chest, 86 cp, split with Rhiv on 8 Thaumast; 2 bits to Ossek for Nimol's tablet, 7 Thaumast; 5 cp advance from Omri, Red Furrow, 3 Thaumast; 2 cp off the dead half-giants on the den crest, 4 Thaumast; 2 bits to Ossek for the chit; 24 cp from Fire's reconnaissance office, 5 Thaumast: 20 head money, 4 scout's wages; 45 cp for three bone darts, 5 Thaumast).
+**Money: 156 cp 9 bits** (100 cp from Nimol for word of the camps, Westgate yards, 9 Thaumast; 11 cp 6 bits on goods for the ravine company, 9 Thaumast: salt brick, bowstrings and sinew, needles and an obsidian surgeon's knife, 8 yd of cloth, tools, honey; before that 68 cp 5 bits: 25 cp from Omri, Red Furrow, 8 Thaumast: 20 for the end of the attacks, 5 for Sili home; half of Veshket's chest, 86 cp, split with Rhiv on 8 Thaumast; 2 bits to Ossek for Nimol's tablet, 7 Thaumast; 5 cp advance from Omri, Red Furrow, 3 Thaumast; 2 cp off the dead half-giants on the den crest, 4 Thaumast; 2 bits to Ossek for the chit; 24 cp from Fire's reconnaissance office, 5 Thaumast: 20 head money, 4 scout's wages; 45 cp for three bone darts, 5 Thaumast).
 Nothing owed. (Fire paid in full, 5 Thaumast; Omri paid in full, 8 Thaumast.)
 
 ## Gear sets
@@ -405,3 +407,22 @@ XP, session 3 (paid at its end), split three ways, +10% each:
 | Red Furrow: the attacks shown to be over | 100 |
 | **Total** | **6,260**: 2,086⅔ a class, +10% = **2,295** each |
 
+**Session 4 (8–11 Thaumast, Sun Ascending).** Heard Teshali's arena offer
+and put him off. Teleported into the witch's room, healed Joss and took her
+things; read the tally hide; tracked the kirre's breakout at the depot. Nimol
+paid 100 cp. Ranger 4 and psionicist 4 landed; she copied Web. Named the
+glassleaf, *sel-veran*, the salt-drinker, and set Khelvash's people to guard
+the terraces. Bought the company salt, strings, a healer's tools, cloth and
+honey and gave them at their fire; tamed the camp's thief-bird before them
+all and carried Khelvash's offer toward the free camps; Doran of Thornwell
+holds his answer. Ran west as a rasclinn, found the old exchange empty and
+the kirre's round, met the druid Ketha at its pool, and through her told the
+kirre she means to take him home, west past the mountains.
+
+XP, session 4 (paid at its end), split three ways, +10% each:
+
+| For | XP |
+|---|---|
+| Ranger: tracking to real effect (the kirre's round found) | 100 |
+| Psionicist: PSPs against the hunt's obstacle (49 Metamorphosis and its upkeep on the run west, 16 Time Shift at the pool), 10 each | 650 |
+| **Total** | **750**: 250 a class, +10% = **275** each |

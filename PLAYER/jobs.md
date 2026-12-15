@@ -12,7 +12,10 @@ In the character's words, with the danger money where there is any.
   Khem cut a new drain at the forest edge a fortnight back; their people
   won't work the forest rows now.
 - **The arena wants a forest guide.** Its templar is after a live beast for
-  the games: 18 cp for the guiding, more if it comes back alive. Mother's
+  the games: 18 cp for the guiding, more if it comes back alive.
+  *Teshali, 8 Thaumast:* 6 cp on muster, 18 for guiding, 12 more for help
+  taking it, 12 more for getting it to the arena fit. I told him maybe after
+  the 12th or 13th if he finds nobody else. Mother's
   people turned it down: they say it's head-hunter country. One of Father's
   villages lost two goats and a dog to "a cat with too many legs" that came
   out of the forest by the logging depot.
@@ -37,21 +40,44 @@ In the character's words, with the danger money where there is any.
   his knowledge and the hunters' camps' goodwill. **Nimol** in the Westgate
   yards buys the camps' hides and herbs and has lost suppliers before: he
   might pay to know. Map: `maps/north-of-depot.jpg`.
-  *Done, 7 Thaumast:* all three back at the depot alive. Ossek's tablet to
-  Nimol went with the timber carts on 8 Thaumast; his answer comes back with
-  them at dusk.
+  *Done, 7 Thaumast:* all three back at the depot alive. *Paid, 9 Thaumast:*
+  Nimol gave 100 cp for the word.
 - **The witch's buyer.** Joss says the ravine witch had a buyer for the three
   and her plant cuttings: "her man from outside", not Nibenese, who meets at
   **the old exchange**, a dead cutting camp on the forest edge toward the Gulg
   road, half a day W of the depot, **at dusk on 12 Thaumast**. He pays in salt
   and good obsidian. Nobody has told him she's dead. Her book's margins are in
   a code; the hide of tallies on her wall may name him.
+  *Ketha, 10 Thaumast:* his men call him **Hadesh**. About nine men,
+  crossbows, a half-giant, four kanks, along the old haul road from the
+  west. He buys seedlings dug up whole from camp gatherers too. The druids
+  wouldn't grieve if he stopped coming. I've seen the exchange: empty, for
+  now.
 - **The ravine (Khelvash's company), 7 Thaumast.** My terms: no defilers, no
   prisoners, and I leave them to the woods; I'll look in on them by mind. If
   someone needs healing they send to the village and ask for Savia. Theirs:
   the ravine's water is mine whenever I pass; Lio will guide me anywhere in
   the forest. I said I'd check on **Joss** on 8 Thaumast; he's in the witch's
   room with her things, left as they are.
+
+## Things I've set myself
+
+- **The kirre home.** He's a Forest Ridge male, dragged here in a crate for
+  a noble's fights. I told him, through Ketha, that I'll take him home: west
+  through Gulg's forest, where the judaga hunt him and take heads, and over
+  the Ringing Mountains. Ketha keeps him on her round meanwhile and her
+  order can pass him water to water to the forest's end. Past that I need
+  Mother's people: they're at Singers' Field for the bazaar, and the old
+  routes west are the elders' to tell (Muuton, Tiila). A female to bring
+  back one day, if one would come.
+- **The salt-drinker.** Two cuttings alive at home, in moss; 10–15 days to
+  root. They go to Ketha's water. Ketha wants to see the three shrubs on
+  the terraces and meet the company. Later, if I come back, a bed at
+  Father's land.
+- **The company and the camps.** Khelvash's offer: water through High Sun at
+  set hours, the ridge as the hunting line, their bows with the camps
+  against Gulg's head-hunters, no blood. Doran at Thornwell will hold his
+  first answer. The camps meet at the depot spring after the High Sun hunt.
 
 ## Taken
 
