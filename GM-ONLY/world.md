@@ -541,10 +541,11 @@ play wins.
 - **M07 dropped (s7)**: the kirre is dead before any leg was walked. Tiila's road-song is still owed back renewed if Savia ever walks it; Saari: "a song about a road nobody walked still needs an ending".
 - **Still open from M03/M07**: **Tsik**, the halfling, is still tied in Ketha's overhang, water only; Ketha wants him gone (no kirre to come for him now).
 
-## Session 8 (16–30 Thaumast, Sun Ascending)
+## Session 8 (16 Thaumast, Sun Ascending)
 
-- **16 Th noon – 30 Th noon, the Varreth city house**: Savia built her strength bow (horn and bone on the agafari stave). Bowyer/Fletcher 15, natural 20: flawed (PHB p.80: breaks on an unmodified 1 to hit). The flaw: a glue line where the inner horn strip meets the core, near the grip; it shows as a hairline when strung. Hp back to 29.
-- **Saari, 19, 24, 29 Th** (her five-day round): no job news (Nereth's word not reached her: d6 4, 4, 5 on 1–3). Tiila still wants the road-song's ending.
-- **Earth's festival templar on the five Gulg heads** (d6 3: filed): the office paid Teshali nothing more, filed the heads as "brought by a free hunter of the forest edge", and does nothing public with them. No one comes asking.
-- **Ilenne's poison** (d6 6 on 1–3): not used on the Hill in these two weeks.
-- **GM, at Ketha's pool (Savia doesn't know)**: Ketha kept Tsik tied, water only, 12–22 Th (d6 3, 3, 4 on 1–2 to cut him loose). **22 Th: a Gulg search band of seven judaga** (d6+4 7; stretch 21–25 d6 1, day 1) followed the lost band's trail to the pool. Ketha met them at her water (d6 4) and gave them Tsik, a Gulg runaway, theirs to take; their mood to her hostile (2d10 17) but they kept her water's rules and left her standing. They found the five headless bodies past the ward-sign tree. **Tsik told them what he knows** (he knows her name, d6 3 on 1–3): **"Savia"**, a half-elf woman who runs with the forest company at the ravine garden (Vorn's), took him there; teleports; went out as a beast and came back with heads; the heads went east. The seven went back W with Tsik ~23 Th. Gulg's judaga now hold: their band died at the pool, heads taken (their own custom turned on them), by a half-elf shapeshifter called Savia who works with Nibenese woodsmen. They don't know "Varreth", the city house or Chamkar Varreth. What they do with it: pending (Gulg's answer, d6 when it matters; a hunt for her is likely).
+- **Rewound (s8)**: a two-week bow montage was run and then undone at James's word: the GM hadn't told him before it ran that Tsik was still tied at Ketha's (GAME.md: what Savia would know). Play resumes **16 Th noon at the city house**; the bow is set aside, not built, and its roll is void. The world's own rolls for those days stand where Savia doesn't change them:
+- **Earth's festival templar on the five Gulg heads** (d6 3: filed): files them as "brought by a free hunter of the forest edge"; nothing public; no one comes asking.
+- **Ilenne's poison** (d6 6): not used on the Hill before 30 Th.
+- **GM, fixed**: **a Gulg search band of seven judaga** follows the lost band's trail from the SW and reaches **Ketha's pool 22 Th**. Ketha's patience: she'd have kept Tsik to 22 Th. Tsik knows Savia's name (d6 3).
+- **Tsik's band (GM, s8 seeds 1797364901/10)**: see M08: old camp abandoned; the remnant went to Whistle-Root camp; they blame the half-elf witch-woman of the druid's water.
+- **16 Th noon**: Savia sets the bow aside to take Tsik home to his people and offer trade and a peace: no more raiding Nibenay's free camps.

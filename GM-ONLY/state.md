@@ -18,6 +18,7 @@ GM only. Short; overwritten at each session's end.
   - **Ilenne** cheated her (15 forged pieces): her move is her own; Savia's is hers.
   - **Tsik** still tied at Ketha's; Ketha wants him gone.
   - **Saari** every five days (~19, 24, 29 Th); Tiila's song wants an ending. Free camps at +2; Khelvash's company; Dara wants to go home to Phum Chong.
+- **s8:** rewound to 16 Th noon (see log); M08 under way.
 - **Board:** only M02 on offer. Add at least two before the montage passes their ways in (CLAUDE.md §2). James: "don't worry about modules now" (s7): do it between sessions, quietly.
 - **Mix:** s1–s7 explore 0.41 / fight 0.20 / talk 0.39. Next shown at s9. Short on fighting: new modules should carry fights.
 - **GAME.md now holds two standing instructions (James, s7):** tell him what Savia would know before any choice (times with windows); foes act only on what they could know; fight checks note it.
