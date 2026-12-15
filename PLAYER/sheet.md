@@ -342,7 +342,7 @@ Nothing owed. (Fire paid in full, 5 Thaumast; Omri paid in full, 8 Thaumast.)
 | **City or camp** | robe, headcloth, sandals; two daggers under the robe; pouch (blanket at night) | 6 | yes | protected |
 | **Road** | leather under the robe, headcloth; two daggers, three darts, sling and stones; backpack with waterskins, rations, blanket, fire kit, seed pouch, hides and charcoal, spellbook; tent, spade, linen, ink, pens, chalk and map case | 4 | no | protected |
 | **Fight** | the road set, backpack dropped | 4 | no | protected |
-| **Casting** | the road set with the leather off (it rides in the pack) | 6 | yes | protected |
+| **Casting** | robe, headcloth; steel short sword, two bone daggers, steel knife, three darts, sling and stones, spell pouch; no leather, no pack (James, 14 Thaumast) | 6 | yes | protected |
 
 MV 12 in every set (about 70 lb on the road with full skins; she carries 485).
 

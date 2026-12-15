@@ -115,7 +115,7 @@ Climbing (no Mountaineering): Str 19 −2 untrained = **17**, +1 with the claws 
 | City or camp | robe; two daggers under it | 6 | yes |
 | Road | leather under the robe; two daggers, three darts, sling, 19 stones; pack | 4 | no |
 | Fight | the road set, pack dropped | 4 | no |
-| Casting | the road set, leather off | 6 | yes |
+| Casting | robe, headcloth; sword, two daggers, steel knife, three darts, sling and stones, spell pouch; no leather, no pack | 6 | yes |
 
 All protected from heat. Two waterskins on the road.
 

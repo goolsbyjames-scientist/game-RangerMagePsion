@@ -510,3 +510,5 @@ play wins.
 ## Session 7 (14 Thaumast, Sun Ascending)
 
 - **~12:20–12:35, 14 Th**: Savia carried her heap (bladders, skins, pack, tent, spade, climbing gear, sling and stones, darts, spare blades) down to Ketha's overhang in two trips; stacked by the cistern-stone. On her: robe, headcloth, leather, steel sword, two daggers, coin. Tsik bound in the overhang, watched the blades go into the bundle.
+- **12:40–18:15, 14 Th**: Savia in the casting set (leather left in the overhang) meditated (Rejuvenation) in Ketha's overhang; PSP 173 → 240. ~16:40 a dead fanna limb came down across the north path between the overhang and the root-hollow (wandering 16–dusk 1, forest d6 4: falling branch): the short way up is now over or under a trunk-thick limb, or round by the east end of the ridge (~5 min longer).
+- **Judaga, 14 Th (GM)**: came back along the dry wash ~17:50 and set up over the W rim drinking edge (secret: Ketha did NOT see them come, d6 6 on 1–4). Positions to fix when Savia looks.
