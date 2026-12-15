@@ -189,3 +189,4 @@ and one line per session ending `mix: explore / fight / talk`.
 - s8 seed 1797367707: spur scavenged 2 heavy; visitors 2 yes, 6 woodsmen (Thornwell free-camp men, heads on stakes); Tsik 1 grief/rite.
 - s8 seed 1797367899 (open): Tsik reads sign 16 vs 8: no.
 - s8 seed 1797368555: Somatic Concealment (secret) 14 vs 17 made; Shadow Walk 9 vs 19 made; Tsik flees (1) 4 no; night 5,6,6; weather 18 Th 5.
+- s8 seed 1797368636: 18 Th watches 2,4,6,4 quiet. Split-Fig reached ~17:30, empty.
