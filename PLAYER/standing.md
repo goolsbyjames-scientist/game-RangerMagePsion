@@ -18,6 +18,7 @@
 | The free camps (Phirun's people and the other five) | +1 known | brought Rath, Sopha and Duan home; ended the ravine's tribute |
 | Ketha (druid of the kirre's pool) | +1 known | asked leave at her water; killed the defiler of the ravine |
 | Nimol (hide-and-herb dealer, Westgate yards) | +1 known | paid her 100 cp unasked; "first look, fair weight" |
+| The Sky Singers (Muuton's tribe) | +1 known | Tiila's song of the tembo; she gave the fire the names of the salt man's buyers |
 
 ## Changes
 
@@ -43,4 +44,4 @@
 | 12 Thaumast | the free camps | +1 → +2 | Moli and Sren freed from the halflings; Hadesh, who meant to raid them, dead (+2 on reactions with the camps once Moli and Sren are home) |
 | 12 Thaumast | Dara | 0 → +2 | freed from the chain (+2 on reactions with her) |
 | 12 Thaumast | Huon | 0 → +2 | freed from the chain; bound to her by the forest custom (+2 on reactions with him) |
-
+| 13 Thaumast | the Sky Singers | 0 → +1 | the tembo told at the elders' fire, Tiila's song; the buyers' names given (+1 on reactions with Singers) |

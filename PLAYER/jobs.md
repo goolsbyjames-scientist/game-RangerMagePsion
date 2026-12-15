@@ -130,3 +130,5 @@ In the character's words, with the danger money where there is any.
   about 25 cp; salt about 5 cp a brick in the city.
 - **Teshali** said he'd be back at the house on the 13th.
 
+
+- **The old road's debt** (13 Thaumast, the elders' fire): Tiila sang me the old gold road west, Muuton's road, sixty years old. The price: walk it and bring it back to Tiila as it is now, every water and every danger. A road-song nobody renews is a grave.
