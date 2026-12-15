@@ -146,3 +146,4 @@ and one line per session ending `mix: explore / fight / talk`.
 - s6 20:35–04:45: spells copied (Savia d100 49, 65, 26 ≤95; Saari Web 60 ≤85). Copying counts as resting (+6/h): PSP 190 + 48 = 238. No sleep: 8 h rest for study not made. Esperweed (DS-MC1): a week from picking (9 Th → good through 16 Th); grows on the Forest Ridge; no canon price (Saari's guess 80–150 cp).
 - s6 14 Th: esperweed sale d6 4 → 120 cp (buyer d6 1: Pesh, a Hill mind-seller). Money 700 cp. Savia city house → Singers' Field 07:10–07:50 (SETTLED, morning <100°: no heat check). Saari back ~08:30.
 - s6 14 Th: seed 2041731064: Imra on the West Gate d6 3 (yes, on duty); Arrek has passed Savia's road ask to Inika d6 5 (no, not yet). Singers' Field → West Gate ~08:35–09:15, held streets, <1 h: no heat check.
+- s6 14 Th seed 2043426496: changer's commission d3 3 → 30%; barter 5+17=22 vs 8+14=22, tie, no change. Purchases 17 cp 6 bits; money 682 cp 4 bits. City errands, no heat check.
