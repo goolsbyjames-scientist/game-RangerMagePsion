@@ -192,3 +192,4 @@ and one line per session ending `mix: explore / fight / talk`.
 - s8 seed 1797368636: 18 Th watches 2,4,6,4 quiet. Split-Fig reached ~17:30, empty.
 - s8 seed 1797369081 (secret): Losthome answer d10 4: parley with hidden guard; Tsik exact 3; Grelzen comes 1. M08 written in full; fight check in M08 (one bad round 41 vs 27 hp; winning line yes; way out yes).
 - s8 seed 1797369923 (open): Teleport Split-Fig→city 15 vs 16 made, 50 PSP.
+- s8 21 Th: James goes for an exceptional bow; ruling DRAFT in state.md.
