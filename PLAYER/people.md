@@ -65,7 +65,7 @@ ways; not all of them count a half-blood noble's daughter as one of theirs.
 - **Nimol**, hide-and-herb dealer in the Westgate yards: paid 100 cp for word of the camps.
 - **Phirun**, free hunter; his sister **Rath**, old **Duan** and **Sopha**: brought home from the ravine, 7 Thaumast.
 - **Khelvash**, who leads the ravine company now; **Vorn**, its hard man, who set his grudge down (11 Thaumast); **Lio**, one of its bows; **Joss**, its tracker, healed and sent home.
-- **Teshali**, the arena's templar: wants the kirre alive for the games.
+- **Teshali**, the arena's man: Earth's beast agent, not a templar (Nibenay's templars are all women); he carries a templar's writ. Wants the kirre alive for the games. Holds his crew at the depot till first light on the 17th.
 - **Doran** of Thornwell, a free camp: holding his answer to Khelvash's offer. **Moli** of Thornwell and the boy **Sren** of the depot-spring camp: freed from the halflings, 12 Thaumast.
 - **Ketha**, druid of the pool in the forest west: keeps the kirre on her round and the sel-veran cuttings at her water; keeps my secret. **Brazin**, a druid she answers to.
 - **Tsik**, a renegade halfling: my prisoner, tied at Ketha's water. His chief **Hroo-ka**, the chief's brother **Oo-rak** and the girl **Pell-ki**: dead at the rock spur, 12 Thaumast.

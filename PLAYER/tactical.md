@@ -33,7 +33,6 @@ as any change to the sheet that touches it (CLAUDE.md section 5).
 | Steel knife, thrown | +5 | 1d3+7 | 2, 10/20/30 yd (dagger proficiency covers it, DRAFT) |
 | Bone darts (three), thrown | +5 | 1d3−1 (min 1) +7 | 3, 10/20/40 yd |
 | Sling | +2 | 1d4+7 | 1, 50/100/200 yd |
-| Hand crossbow (not proficient) | +0 | 1d3 | 1, 20/40/60 yd |
 | Razorwing wing (Animal Affinity) | +3 | 2d4+7 (double on surprise) | 1 on a man-sized foe, 2 on a large one |
 | Razorwing bite | +3 | 1d4+7 | 1 |
 | Tembo (Metamorphosis): claws ×2, rear claws ×2, bite | +3 | 1d4+7 ×2, 1d6+7 ×2, 1d8+7 | 5; AC 0, MV 15; no level drain or missile dodging (body only) |
@@ -104,6 +103,8 @@ polymorph **10** · breath **15** · spell **12**.
 
 Move Silently and Hiding: −4 off familiar ground; the GM rolls them.
 
+Climbing (no Mountaineering): Str 19 −2 untrained = **17**, +1 with the claws on hands, +1 on feet; graded by the wall. Silk rope 50 ft, chitin grappling hook, 6 pitons, mallet.
+
 ## Gear sets
 
 | Set | In a fight | AC | Spells |
@@ -123,4 +124,3 @@ All protected from heat. Two waterskins on the road.
 ## Companions
 
 - Dara and Huon are at Chamkar Varreth (from 13 Thaumast).
-- **Two pack kanks**: AC 5, HD 2, bite 1d6, MV 15; they flee a fight.
