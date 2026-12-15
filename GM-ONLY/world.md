@@ -547,7 +547,7 @@ play wins.
 - **Earth's festival templar on the five Gulg heads** (d6 3: filed): files them as "brought by a free hunter of the forest edge"; nothing public; no one comes asking.
 - **Ilenne's poison** (d6 6): not used on the Hill before 30 Th.
 - **GM, fixed**: **a Gulg search band of seven judaga** follows the lost band's trail from the SW and reaches **Ketha's pool 22 Th**. Ketha's patience: she'd have kept Tsik to 22 Th. Tsik knows Savia's name (d6 3).
-- **Tsik's band (GM, s8 seeds 1797364901/10)**: see M08: old camp abandoned; the remnant went to Whistle-Root camp; they blame the half-elf witch-woman of the druid's water.
+- **Tsik's band (GM, s8 seeds 1797364901/10)**: see M08: old camp abandoned; the remnant went to Losthome (canon, DS-IT pp.48–53); they blame the half-elf witch-woman of the druid's water.
 - **16 Th noon**: Savia sets the bow aside to take Tsik home to his people and offer trade and a peace: no more raiding Nibenay's free camps.
 - **Proof of the killing (s8)**: none on her. The halfling goods stripped 12 Th were sold with the odds or to Nimol (obsidian, agates); Hroo-ka's finger-bone necklace, Oo-rak's grey-barred feather fetish and Pell-ki's bone whistle are not on her sheet (gone with the odds). Tsik's own bone dagger and shield are with Vorn's company at the ravine.
 - **Teleport, city house → the pool's ridge, ~12:10, 16 Th** (~20 mi; open d20 8 vs 16: made; 50 PSP; 287 → 237), **casting set**, one waterskin, two days' food (James corrected the GM's road-set call). Sandstorm over the forest: the canopy roars, grit sifts down, light brown. Wandering 12–16: 4, nothing.
@@ -559,3 +559,7 @@ play wins.
   - **Salt**: "No salt man, no salt." Salt-licks are Gulg-side, where the black-arrow men walk. Gulg-side hunting is theirs already.
   - **Free-men**: "Meat that runs." But if free-men give salt, "maybe the old ones hear it."
   - His own want: his blade back (with Vorn's company) and to walk in first, ahead of her, so his people don't shoot. He knows only the old camp, two days W: **the Split-Fig camp**, under a strangler fig over a seep.
+- **Night 16/17 Th at Ketha's pool**: wandering 16–20 4, 20–24 3, 00–04 4: quiet. Savia slept in the overhang; PSP full (287), hp 26/29.
+- **Tsik on trade (evening 16 Th)**: "Forest things stay in the forest" (halfling custom: the land's riches aren't carried off, DS-RULES p.12). They can give food, guiding, knowing the wood and the Gulg side. No witch doctor in his band. **Wheh-ti knows the Way** (open d6 1 on 1–3): she taught Hroo-ka and the others their hooks (telepathy). Asked about other halflings: "There are others. Not mine to say." His people came from beyond the mountains, "the green that drips"; they want home and nobody knows the way across the hot lands.
+- **17 Th dawn**: weather d20 7, still and clear. Left at first light ~05:40, W, Tsik leading, slow. Shade under the canopy all day (no heat checks); water and forage easy here (DS-IT p.70). Wandering 04–08 5, 08–12 2.
+- **~13:20, 17 Th, ~6 mi W of the pool (UNKNOWN)**: **eight giant stag beetles** (MM p.18: herbivores, AC 3, HD 7, MV 6, bite 4d4, horns 1d10 ×2, poor sight and hearing; open 2d6 8) stripping a stand of young agafari across their line ~70 yd ahead in a sunlit gap where a tree fell. Neither side surprised.
