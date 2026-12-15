@@ -2,7 +2,7 @@
  "mapkit": 2,
  "meta": {
   "name": "exchange-dusk", "view": "gm", "title": "The old exchange at dusk",
-  "subtitle": "~18:40, 12 Thaumast. What Savia sees from under the watch-tree. 10-ft grid. North up. Light air from the W.",
+  "subtitle": "~18:40, 12 Thaumast. What Savia can see from the ground under the watch-tree. 10-ft grid. North up. Light air from the W.",
   "units": "ft", "world_size": [420.0, 480.0], "ppu": 4.0, "image_px": [1680, 1920],
   "north_deg": 0.0, "grid": 10, "seed": 1, "origin": "top-left; +x right, +y down",
   "sheet": {"map_offset_px": [26, 26], "panel_px": 380},
@@ -412,25 +412,18 @@
    "props": {"number": 1}
   },
   {
-   "id": "marker-dry-cistern-waist-high-rim-the-bowman-si",
-   "name": "Dry cistern, waist-high rim: the bowman sits on it, facing the trees", "kind": "marker",
+   "id": "marker-dry-cistern-a-bowman-sits-on-its-rim-fac",
+   "name": "Dry cistern: a bowman sits on its rim, facing the trees", "kind": "marker",
    "layer": "marker", "group": null, "gm_only": false, "secret": false,
    "geometry": {"type": "point", "world": [[276.0, 266.0]], "px": [[1104.0, 1064.0]]},
    "props": {"number": 2}
-  },
-  {
-   "id": "marker-ramp-crossbowman-on-top-two-people-chain",
-   "name": "Ramp: crossbowman on top; two people chained to the ring", "kind": "marker",
-   "layer": "marker", "group": null, "gm_only": false, "secret": false,
-   "geometry": {"type": "point", "world": [[212.0, 376.0]], "px": [[848.0, 1504.0]]},
-   "props": {"number": 3}
   },
   {
    "id": "marker-the-watch-fanna-halfling-15-ft-up-in-the",
    "name": "The watch-fanna: halfling 15 ft up in the fork; you at its foot", "kind": "marker",
    "layer": "marker", "group": null, "gm_only": false, "secret": false,
    "geometry": {"type": "point", "world": [[170.0, 100.0]], "px": [[680.0, 400.0]]},
-   "props": {"number": 4}
+   "props": {"number": 3}
   },
   {
    "id": "point-40", "name": "Savia (tembo)", "kind": "point", "layer": "anno", "group": null,
@@ -445,106 +438,23 @@
    "props": {"symbol": "triangle"}
   },
   {
-   "id": "point-42", "name": "bowman", "kind": "point", "layer": "anno", "group": null,
+   "id": "point-42", "name": "bowman (seen)", "kind": "point", "layer": "anno", "group": null,
    "gm_only": false, "secret": false,
    "geometry": {"type": "point", "world": [[268.0, 274.0]], "px": [[1072.0, 1096.0]]},
    "props": {"symbol": "triangle"}
   },
   {
-   "id": "point-43", "name": "crossbowman", "kind": "point", "layer": "anno", "group": null,
-   "gm_only": false, "secret": false,
-   "geometry": {"type": "point", "world": [[200.0, 350.0]], "px": [[800.0, 1400.0]]},
-   "props": {"symbol": "triangle"}
+   "id": "marker-inside-the-stockade-firelight-over-the-w",
+   "name": "Inside the stockade: firelight over the wall, many voices, kank chitter; you can't see in from the ground",
+   "kind": "marker", "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[200.0, 290.0]], "px": [[800.0, 1160.0]]},
+   "props": {"number": 4}
   },
   {
-   "id": "point-44", "name": "chained", "kind": "point", "layer": "anno", "group": null,
-   "gm_only": false, "secret": false,
-   "geometry": {"type": "point", "world": [[194.0, 356.0]], "px": [[776.0, 1424.0]]},
-   "props": {"symbol": "dot"}
-  },
-  {
-   "id": "point-45", "name": "chained", "kind": "point", "layer": "anno", "group": null,
-   "gm_only": false, "secret": false,
-   "geometry": {"type": "point", "world": [[206.0, 356.0]], "px": [[824.0, 1424.0]]},
-   "props": {"symbol": "dot"}
-  },
-  {
-   "id": "point-46", "name": "the salt man (hide coat)", "kind": "point", "layer": "anno",
-   "group": null, "gm_only": false, "secret": false,
-   "geometry": {"type": "point", "world": [[226.0, 294.0]], "px": [[904.0, 1176.0]]},
-   "props": {"symbol": "triangle"}
-  },
-  {
-   "id": "point-47", "name": "half-giant", "kind": "point", "layer": "anno", "group": null,
-   "gm_only": false, "secret": false,
-   "geometry": {"type": "point", "world": [[180.0, 322.0]], "px": [[720.0, 1288.0]]},
-   "props": {"symbol": "triangle"}
-  },
-  {
-   "id": "point-48", "name": "man at the fire", "kind": "point", "layer": "anno", "group": null,
-   "gm_only": false, "secret": false,
-   "geometry": {"type": "point", "world": [[188.0, 300.0]], "px": [[752.0, 1200.0]]},
-   "props": {"symbol": "triangle"}
-  },
-  {
-   "id": "point-49", "name": null, "kind": "point", "layer": "anno", "group": null,
-   "gm_only": false, "secret": false,
-   "geometry": {"type": "point", "world": [[212.0, 300.0]], "px": [[848.0, 1200.0]]},
-   "props": {"symbol": "triangle"}
-  },
-  {
-   "id": "point-50", "name": null, "kind": "point", "layer": "anno", "group": null,
-   "gm_only": false, "secret": false,
-   "geometry": {"type": "point", "world": [[186.0, 315.0]], "px": [[744.0, 1260.0]]},
-   "props": {"symbol": "triangle"}
-  },
-  {
-   "id": "point-51", "name": null, "kind": "point", "layer": "anno", "group": null,
-   "gm_only": false, "secret": false,
-   "geometry": {"type": "point", "world": [[214.0, 316.0]], "px": [[856.0, 1264.0]]},
-   "props": {"symbol": "triangle"}
-  },
-  {
-   "id": "point-52", "name": null, "kind": "point", "layer": "anno", "group": null,
-   "gm_only": false, "secret": false,
-   "geometry": {"type": "point", "world": [[200.0, 324.0]], "px": [[800.0, 1296.0]]},
-   "props": {"symbol": "triangle"}
-  },
-  {
-   "id": "point-53", "name": null, "kind": "point", "layer": "anno", "group": null,
-   "gm_only": false, "secret": false,
-   "geometry": {"type": "point", "world": [[206.0, 294.0]], "px": [[824.0, 1176.0]]},
-   "props": {"symbol": "triangle"}
-  },
-  {
-   "id": "point-54", "name": null, "kind": "point", "layer": "anno", "group": null,
-   "gm_only": false, "secret": false,
-   "geometry": {"type": "point", "world": [[192.0, 336.0]], "px": [[768.0, 1344.0]]},
-   "props": {"symbol": "cross"}
-  },
-  {
-   "id": "point-55", "name": null, "kind": "point", "layer": "anno", "group": null,
-   "gm_only": false, "secret": false,
-   "geometry": {"type": "point", "world": [[200.0, 338.0]], "px": [[800.0, 1352.0]]},
-   "props": {"symbol": "cross"}
-  },
-  {
-   "id": "point-56", "name": null, "kind": "point", "layer": "anno", "group": null,
-   "gm_only": false, "secret": false,
-   "geometry": {"type": "point", "world": [[208.0, 336.0]], "px": [[832.0, 1344.0]]},
-   "props": {"symbol": "cross"}
-  },
-  {
-   "id": "point-57", "name": null, "kind": "point", "layer": "anno", "group": null,
-   "gm_only": false, "secret": false,
-   "geometry": {"type": "point", "world": [[200.0, 330.0]], "px": [[800.0, 1320.0]]},
-   "props": {"symbol": "cross"}
-  },
-  {
-   "id": "marker-four-pack-kanks-hobbled-inside-the-s-gap",
-   "name": "Four pack kanks, hobbled inside the S gap", "kind": "marker", "layer": "marker",
-   "group": null, "gm_only": false, "secret": false,
-   "geometry": {"type": "point", "world": [[200.0, 337.0]], "px": [[800.0, 1348.0]]},
+   "id": "marker-beyond-the-stockade-s-gap-ramp-road-hidd",
+   "name": "Beyond the stockade (S gap, ramp, road): hidden from you by the wall", "kind": "marker",
+   "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[200.0, 370.0]], "px": [[800.0, 1480.0]]},
    "props": {"number": 5}
   }
  ]

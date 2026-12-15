@@ -8,7 +8,7 @@ def L(pts): return [P(x, y) for x, y in pts]
 
 m = Map(420, 340 + O, units="ft", ppu=4, grid=10,
         title="The old exchange at dusk",
-        subtitle="~18:40, 12 Thaumast. What Savia sees from under the watch-tree. 10-ft grid. North up. Light air from the W.",
+        subtitle="~18:40, 12 Thaumast. What Savia can see from the ground under the watch-tree. 10-ft grid. North up. Light air from the W.",
         north=0, panel=380)
 m.ground("dirt")
 m.forest(L([(0, -O), (420, -O), (420, 80), (300, 95), (200, 88), (100, 96), (0, 84)]), density=0.55, tree_r=7)
@@ -25,24 +25,15 @@ m.pit(P(200, 166), r=5, name="fire")
 m.pit(P(262, 138), r=7, name="dry cistern")
 m.zone(L([(193, 206), (207, 206), (209, 262), (191, 262)]), "#8a6a42", name="ramp")
 m.marker(P(200, 120), "Stockade: split trunks ~8 ft, leaning; one gap S onto the ramp")
-m.marker(P(276, 126), "Dry cistern, waist-high rim: the bowman sits on it, facing the trees")
-m.marker(P(212, 236), "Ramp: crossbowman on top; two people chained to the ring")
+m.marker(P(276, 126), "Dry cistern: a bowman sits on its rim, facing the trees")
 m.marker(P(170, -40), "The watch-fanna: halfling 15 ft up in the fork; you at its foot")
 
 # people
 m.point(P(170, -32), symbol="star", name="Savia (tembo)", size=9)
 m.point(P(176, -30), symbol="triangle", name="halfling (up the tree)", size=7)
-m.point(P(268, 134), symbol="triangle", name="bowman", size=7)
-m.point(P(200, 210), symbol="triangle", name="crossbowman", size=7)
-m.point(P(194, 216), symbol="dot", name="chained", size=6)
-m.point(P(206, 216), symbol="dot", name="chained", size=6)
-m.point(P(226, 154), symbol="triangle", name="the salt man (hide coat)", size=8)
-m.point(P(180, 182), symbol="triangle", name="half-giant", size=10)
-for i, p in enumerate([(188, 160), (212, 160), (186, 175), (214, 176), (200, 184), (206, 154)]):
-    m.point(P(*p), symbol="triangle", name="man at the fire" if i == 0 else None, label=(i == 0), size=6)
-for p in [(192, 196), (200, 198), (208, 196), (200, 190)]:
-    m.point(P(*p), symbol="cross", name=None, label=False, size=6)
-m.marker(P(200, 197), "Four pack kanks, hobbled inside the S gap")
+m.point(P(268, 134), symbol="triangle", name="bowman (seen)", size=7)
+m.marker(P(200, 150), "Inside the stockade: firelight over the wall, many voices, kank chitter; you can't see in from the ground")
+m.marker(P(200, 230), "Beyond the stockade (S gap, ramp, road): hidden from you by the wall")
 
 out = '/home/user/game-RangerMagePsion/GM-ONLY/maps/exchange'
 m.build(out, 'exchange-dusk', reveals={"all": []})
