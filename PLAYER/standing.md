@@ -39,3 +39,4 @@
 | 9 Thaumast | the ravine company | −1 → 0 | came back with salt, sinew, needles, cloth, tools and honey, and asked nothing (the −1 is gone) |
 | 10 Thaumast | Ketha (druid) | 0 → +1 | asked leave at her water; ended a defiler (+1 on reactions with her) |
 | 11 Thaumast | Ketha (druid) | +1 → +2 | saw her heal ground with a preserver's spell and keep nothing for herself (+2 on reactions with her; she keeps the secret) |
+| 11 Thaumast | the ravine company | 0 → +1 | killed two of the halflings who ate Nam's grandson and brought one back bound; Vorn sets his grudge down (+1 on reactions with the company) |
