@@ -193,3 +193,4 @@ and one line per session ending `mix: explore / fight / talk`.
 - s8 seed 1797369081 (secret): Losthome answer d10 4: parley with hidden guard; Tsik exact 3; Grelzen comes 1. M08 written in full; fight check in M08 (one bad round 41 vs 27 hp; winning line yes; way out yes).
 - s8 seed 1797369923 (open): Teleport Split-Fig→city 15 vs 16 made, 50 PSP.
 - s8 21 Th: James goes for an exceptional bow; ruling DRAFT in state.md.
+- s8 seeds 1797371112/16/33: Alertness (secret) 15 vs 10 missed; wandering 16–20 1 → 2d10 12 demihuman at 18:13 → Gulg forage party 10 slaves + 2 overseers, passed, no camp, saw no halflings; guard reaction 4 hold and signal. Teleport 7 (James) vs 16 made.
