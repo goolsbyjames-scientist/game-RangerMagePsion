@@ -114,3 +114,4 @@ and one line per session ending `mix: explore / fight / talk`.
 - s5 08:25–09:30: meditation (Rejuvenation 12/h) 36 → 49. Prisoner pouch d6 5 (nothing more); wakes 30 + d6 4 ×10 = 70 min → ~09:30 (DRAFT: PHB gives no recovery rate for temporary damage).
 - s5 night: wandering 20–24 4; 00–04 1 (M03 forest d6 6: kirre contact, ~01:30, hour d4 2); 04–08 6 (pending). Sleep 19:00–01:30 = 6.5 h ×12 → PSP 74 + 78 = 152. Weather 12 Thaumast d20 16 (sandstorm 2d6 h). Spells: sleep broken at 6.5 h: not yet relearned (8 h rest needed).
 - s5 01:32 kirre d6 1: backs off. Sleep 01:40–05:10 (3.5 h): PSP 152 + 42 = 194. Total sleep 10 h less the waking: 8 h rest made (DRAFT: a ten-minute break doesn't spoil a night's rest for spell study).
+- s5 12 Thaumast: spells studied (Invisibility, Shield, Sleep); meditation 06:00–13:00 → PSP 287. Wandering 08–12 5, 12–16 4. Kirre prey 3: fed. Water: skins refilled at the pool (2 gal).
