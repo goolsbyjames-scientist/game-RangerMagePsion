@@ -108,7 +108,7 @@ Move Silently and Hiding: −4 off familiar ground; the GM rolls them.
 | Fight | the road set, pack dropped | 4 | no |
 | Casting | the road set, leather off | 6 | yes |
 
-All protected from heat. One waterskin on the road (the other is with Sili).
+All protected from heat. Two waterskins on the road.
 
 ## Companions
 

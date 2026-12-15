@@ -298,10 +298,11 @@ of the PHB price; bone weapons 30% of the metal price (DS-RULES p.51).
 | Bone dagger | 60 cp | ½ lb |
 | Second bone dagger: Keshani's belt knife, taken by the custom of the field (4 Thaumast) | — | ½ lb |
 | Three bone darts, bought in the Westgate yards (5 Thaumast) | 45 cp | ¾ lb |
-| Sling, 19 sling stones (one lies on the den crest; both at Chamkar Varreth since 11 Thaumast) | 1 bit | 10 lb |
+| Sling, 19 sling stones (one lies on the den crest) | 1 bit | 10 lb |
 | Tribal dress: robe (split by her wings 4 Thaumast; recut with a laced shoulder placket for the wings, 5 Thaumast), headcloth, sandals | 1 cp | 2 lb |
 | At the Varreth city house: a good linen city robe with a sash, a plain spare road robe (both recut with laced shoulder plackets for the wings), two headcloths, city sandals | — | — |
-| 2 waterskins, a gallon each (one left with Sili at Chamkar Varreth) | 1 cp 6 bits | 16 lb |
+| 2 waterskins, a gallon each (one left with Sili; a house skin from Chamkar Varreth in its place, 11 Thaumast) | 1 cp 6 bits | 16 lb |
+| **Two sel-veran cuttings**, rooting in damp moss in a lidded clay pot, in the pack: for Ketha's water (11 Thaumast) | — | 3 lb |
 | Backpack, small belt pouch, blanket | 3 cp 2 bits | 6 lb |
 | Rations, 1 week | 3 cp | 14 lb |
 | A half-giant's obsidian knife and ration net, off the den crest (4 Thaumast) | — | 3 lb |
