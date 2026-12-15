@@ -33,6 +33,7 @@ as any change to the sheet that touches it (CLAUDE.md section 5).
 | Sling | +2 | 1d4+7 | 1, 50/100/200 yd |
 | Razorwing wing (Animal Affinity) | +3 | 2d4+7 (double on surprise) | 1 on a man-sized foe, 2 on a large one |
 | Razorwing bite | +3 | 1d4+7 | 1 |
+| Tembo (Metamorphosis): claws ×2, rear claws ×2, bite | +3 | 1d4+7 ×2, 1d6+7 ×2, 1d8+7 | 5; AC 0, MV 15; no level drain or missile dodging (body only) |
 
 - Bone weapons: on a hit for top damage, a 1 on d20 breaks them.
 - **Gith:** +4 to hit.
