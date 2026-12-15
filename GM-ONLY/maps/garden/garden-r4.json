@@ -1,0 +1,265 @@
+{
+ "mapkit": 2,
+ "meta": {
+  "name": "garden-r4", "view": "gm", "title": "The garden above the ravine: end of round 4",
+  "subtitle": "~08:08, 11 Thaumast. 10-ft grid. North up; the slope rises north to the lip.",
+  "units": "ft", "world_size": [340.0, 280.0], "ppu": 4.0, "image_px": [1360, 1120],
+  "north_deg": 0.0, "grid": 10, "seed": 1, "origin": "top-left; +x right, +y down",
+  "sheet": {"map_offset_px": [26, 26], "panel_px": 380},
+  "fog": {"soft": 3.36, "soft_px": 13.4, "color": "#3B3026"},
+  "files": {
+   "layout": "garden-r4-layout.png", "gm": "garden-r4-gm.png",
+   "gm-preview": "garden-r4-gm-preview.jpg", "player-all": "garden-r4-player-all.png",
+   "player-all-preview": "garden-r4-player-all-preview.jpg"
+  }
+ },
+ "layers": {
+  "ground": 0, "underlay": 5, "zone": 20, "floor": 20, "terrain": 20, "water": 20, "island": 20,
+  "vegetation": 20, "road_edge": 38, "road": 40, "plaza": 42, "bridge": 44, "block": 48,
+  "building": 50, "furniture": 54, "detail": 55, "grid": 58, "wall": 60, "gate": 61, "door": 62,
+  "tree": 66, "outline": 80, "anno": 85, "marker": 90, "label": 100
+ },
+ "groups": {},
+ "features": [
+  {
+   "id": "ground-1", "name": null, "kind": "ground", "layer": "ground", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[0.0, 0.0], [340.0, 0.0], [340.0, 280.0], [0.0, 280.0]],
+    "px": [[0.0, 0.0], [1360.0, 0.0], [1360.0, 1120.0], [0.0, 1120.0]]
+   },
+   "props": {"material": "rock"}
+  },
+  {
+   "id": "zone-1", "name": "fern slope (difficult ground), rising north", "kind": "zone",
+   "layer": "zone", "group": null, "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [
+     [0.0, 180.0], [0.0, 0.0], [340.0, 0.0], [340.0, 185.0], [170.0, 185.0], [160.0, 180.0]
+    ],
+    "px": [
+     [0.0, 720.0], [0.0, 0.0], [1360.0, 0.0], [1360.0, 740.0], [680.0, 740.0], [640.0, 720.0]
+    ]
+   },
+   "props": {"material": "grass"}
+  },
+  {
+   "id": "forest-1", "name": null, "kind": "forest", "layer": "vegetation", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[0.0, 0.0], [340.0, 0.0], [340.0, 30.0], [120.0, 60.0], [60.0, 110.0], [0.0, 170.0]],
+    "px": [
+     [0.0, 0.0], [1360.0, 0.0], [1360.0, 120.0], [480.0, 240.0], [240.0, 440.0], [0.0, 680.0]
+    ]
+   }
+  },
+  {
+   "id": "road-1", "name": "the lip of the cleft", "kind": "road", "layer": "road", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [[0.0, 170.0], [60.0, 110.0], [120.0, 60.0], [340.0, 30.0]],
+    "px": [[0.0, 680.0], [240.0, 440.0], [480.0, 240.0], [1360.0, 120.0]],
+    "width": 2.0, "width_px": 8.0
+   },
+   "props": {"material": "road"}
+  },
+  {
+   "id": "zone-2", "name": "terrace 1", "kind": "zone", "layer": "zone", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[174.0, 225.0], [300.0, 225.0], [300.0, 235.0], [174.0, 235.0]],
+    "px": [[696.0, 900.0], [1200.0, 900.0], [1200.0, 940.0], [696.0, 940.0]]
+   },
+   "props": {"material": "#b8a27a"}
+  },
+  {
+   "id": "zone-3", "name": "terrace 2", "kind": "zone", "layer": "zone", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[178.0, 215.0], [300.0, 215.0], [300.0, 225.0], [178.0, 225.0]],
+    "px": [[712.0, 860.0], [1200.0, 860.0], [1200.0, 900.0], [712.0, 900.0]]
+   },
+   "props": {"material": "#b8a27a"}
+  },
+  {
+   "id": "zone-4", "name": "terrace 3", "kind": "zone", "layer": "zone", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[182.0, 205.0], [300.0, 205.0], [300.0, 215.0], [182.0, 215.0]],
+    "px": [[728.0, 820.0], [1200.0, 820.0], [1200.0, 860.0], [728.0, 860.0]]
+   },
+   "props": {"material": "#b8a27a"}
+  },
+  {
+   "id": "zone-5", "name": "terrace 4", "kind": "zone", "layer": "zone", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[186.0, 195.0], [300.0, 195.0], [300.0, 205.0], [186.0, 205.0]],
+    "px": [[744.0, 780.0], [1200.0, 780.0], [1200.0, 820.0], [744.0, 820.0]]
+   },
+   "props": {"material": "#b8a27a"}
+  },
+  {
+   "id": "zone-6", "name": "terrace 5", "kind": "zone", "layer": "zone", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[190.0, 185.0], [300.0, 185.0], [300.0, 195.0], [190.0, 195.0]],
+    "px": [[760.0, 740.0], [1200.0, 740.0], [1200.0, 780.0], [760.0, 780.0]]
+   },
+   "props": {"material": "#b8a27a"}
+  },
+  {
+   "id": "zone-7", "name": "ravine wall below the garden", "kind": "zone", "layer": "zone",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[170.0, 236.0], [300.0, 236.0], [300.0, 240.0], [170.0, 240.0]],
+    "px": [[680.0, 944.0], [1200.0, 944.0], [1200.0, 960.0], [680.0, 960.0]]
+   },
+   "props": {"material": "rock"}
+  },
+  {
+   "id": "road-2", "name": "E steps down to the camp, round the bend", "kind": "road",
+   "layer": "road", "group": null, "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [[300.0, 230.0], [315.0, 245.0], [330.0, 262.0], [340.0, 275.0]],
+    "px": [[1200.0, 920.0], [1260.0, 980.0], [1320.0, 1048.0], [1360.0, 1100.0]],
+    "width": 5.0, "width_px": 20.0
+   },
+   "props": {"material": "road"}
+  },
+  {
+   "id": "tree-1", "name": "glassleaf", "kind": "tree", "layer": "tree", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "point",
+    "world": [[214.0, 198.0]],
+    "px": [[856.0, 792.0]],
+    "r": 3.0, "r_px": 12.0
+   }
+  },
+  {
+   "id": "tree-2", "name": "glassleaf", "kind": "tree", "layer": "tree", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "point",
+    "world": [[222.0, 196.0]],
+    "px": [[888.0, 784.0]],
+    "r": 3.0, "r_px": 12.0
+   }
+  },
+  {
+   "id": "tree-3", "name": "glassleaf", "kind": "tree", "layer": "tree", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "point",
+    "world": [[230.0, 199.0]],
+    "px": [[920.0, 796.0]],
+    "r": 3.0, "r_px": 12.0
+   }
+  },
+  {
+   "id": "marker-glassleaf-three-shrubs-step-4-gardeners",
+   "name": "Glassleaf, three shrubs, step 4 (Gardener's Touch, 15-ft ring)", "kind": "marker",
+   "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[222.0, 192.0]], "px": [[888.0, 768.0]]},
+   "props": {"number": 1}
+  },
+  {
+   "id": "marker-the-lip-trunks-roots-deep-fern", "name": "The lip: trunks, roots, deep fern",
+   "kind": "marker", "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[120.0, 62.0]], "px": [[480.0, 248.0]]},
+   "props": {"number": 2}
+  },
+  {
+   "id": "marker-to-the-camp-out-of-sight-round-the-bend",
+   "name": "To the camp (out of sight round the bend)", "kind": "marker", "layer": "marker",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[330.0, 262.0]], "px": [[1320.0, 1048.0]]},
+   "props": {"number": 3}
+  },
+  {
+   "id": "marker-cleft-wall-sheer-rock-the-ravine-floor-b",
+   "name": "Cleft wall: sheer rock, the ravine floor below", "kind": "marker", "layer": "marker",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[90.0, 225.0]], "px": [[360.0, 900.0]]},
+   "props": {"number": 4}
+  },
+  {
+   "id": "point-1", "name": "Savia (invisible, razorwing)", "kind": "point", "layer": "anno",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[212.0, 55.0]], "px": [[848.0, 220.0]]},
+   "props": {"symbol": "star"}
+  },
+  {
+   "id": "point-2", "name": "Ketha", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[226.0, 204.0]], "px": [[904.0, 816.0]]},
+   "props": {"symbol": "star"}
+  },
+  {
+   "id": "point-3", "name": "Khelvash (spear)", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[265.0, 192.0]], "px": [[1060.0, 768.0]]},
+   "props": {"symbol": "star"}
+  },
+  {
+   "id": "point-4", "name": "Lio", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[290.0, 214.0]], "px": [[1160.0, 856.0]]},
+   "props": {"symbol": "star"}
+  },
+  {
+   "id": "point-5", "name": "archer", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[305.0, 232.0]], "px": [[1220.0, 928.0]]},
+   "props": {"symbol": "star"}
+  },
+  {
+   "id": "point-6", "name": "archer", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[294.0, 228.0]], "px": [[1176.0, 912.0]]},
+   "props": {"symbol": "star"}
+  },
+  {
+   "id": "point-7", "name": "halfling on the lip (back in the trunks)", "kind": "point",
+   "layer": "anno", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[85.0, 55.0]], "px": [[340.0, 220.0]]},
+   "props": {"symbol": "triangle"}
+  },
+  {
+   "id": "point-8", "name": "halfling, W", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[40.0, 150.0]], "px": [[160.0, 600.0]]},
+   "props": {"symbol": "triangle"}
+  },
+  {
+   "id": "point-9", "name": "halfling (hit, at the lip)", "kind": "point", "layer": "anno",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[152.0, 48.0]], "px": [[608.0, 192.0]]},
+   "props": {"symbol": "triangle"}
+  },
+  {
+   "id": "point-10", "name": "halfling (hit, at the lip)", "kind": "point", "layer": "anno",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[180.0, 36.0]], "px": [[720.0, 144.0]]},
+   "props": {"symbol": "triangle"}
+  },
+  {
+   "id": "point-11", "name": "halfling (nearest, at the lip)", "kind": "point", "layer": "anno",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[208.0, 31.0]], "px": [[832.0, 124.0]]},
+   "props": {"symbol": "triangle"}
+  }
+ ]
+}
