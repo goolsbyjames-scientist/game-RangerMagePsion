@@ -111,6 +111,10 @@ Move Silently and Hiding: −4 off familiar ground; the GM rolls them.
 
 All protected from heat. Two waterskins on the road.
 
+## Carried for a fight
+
+- **Esperweed root** (one, good till ~15 Thaumast): eat (1 round); for 1 turn psionics as 5 levels higher (extra PSPs and powers) and all power scores +3.
+
 ## Companions
 
 None. (Rhiv stayed at the forest depot on 8 Thaumast.)
