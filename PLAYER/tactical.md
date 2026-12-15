@@ -122,7 +122,6 @@ All protected from heat. Two waterskins on the road.
 ## Carried for a fight
 
 - **A waxy fruit in a gourd-skin case** (Hadesh's; unknown).
-- (The esperweed root is with Saari to sell, 14 Thaumast.)
 
 ## Companions
 
