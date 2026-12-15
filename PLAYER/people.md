@@ -60,3 +60,15 @@ ways; not all of them count a half-blood noble's daughter as one of theirs.
 - **Old Tauk**, free half-elf ranger of the depot, twenty years in those woods. Killed by the fourth tembo, 4 Thaumast.
 - **Rhiv**, free human ranger of the depot, lean, horn bow. The only one who stood the whole fight with me.
 - **Vashara**, Fire's reconnaissance office in the city (Imra's word): where reports on the forest go.
+- **Ossek**, Earth's camp-master at the depot: heavy, careful, a free man with Earth's clay tally at his belt.
+- **Haddu**, the senior half-giant of Fire's file at the depot, grey-scarred and slow-spoken; **Mog**, the other.
+- **Nimol**, hide-and-herb dealer in the Westgate yards: paid 100 cp for word of the camps.
+- **Phirun**, free hunter; his sister **Rath**, old **Duan** and **Sopha**: brought home from the ravine, 7 Thaumast.
+- **Khelvash**, who leads the ravine company now; **Vorn**, its hard man, who set his grudge down (11 Thaumast); **Lio**, one of its bows; **Joss**, its tracker, healed and sent home.
+- **Teshali**, the arena's templar: wants the kirre alive for the games.
+- **Doran** of Thornwell, a free camp: holding his answer to Khelvash's offer. **Moli** of Thornwell and the boy **Sren** of the depot-spring camp: freed from the halflings, 12 Thaumast.
+- **Ketha**, druid of the pool in the forest west: keeps the kirre on her round and the sel-veran cuttings at her water; keeps my secret. **Brazin**, a druid she answers to.
+- **Tsik**, a renegade halfling: my prisoner, tied at Ketha's water. His chief **Hroo-ka**, the chief's brother **Oo-rak** and the girl **Pell-ki**: dead at the rock spur, 12 Thaumast.
+- **Hadesh**, salt factor from the Gulg side, who bought green cuttings and people: drowned at the old exchange, 12 Thaumast, with his half-giant **Gorran** and his men.
+- **Dara**, 17, of Phum Chong, and **Huon**, a Gulg-side gatherer: freed from Hadesh's chain, 12 Thaumast; with me.
+

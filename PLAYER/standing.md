@@ -40,3 +40,7 @@
 | 10 Thaumast | Ketha (druid) | 0 → +1 | asked leave at her water; ended a defiler (+1 on reactions with her) |
 | 11 Thaumast | Ketha (druid) | +1 → +2 | saw her heal ground with a preserver's spell and keep nothing for herself (+2 on reactions with her; she keeps the secret) |
 | 11 Thaumast | the ravine company | 0 → +1 | killed two of the halflings who ate Nam's grandson and brought one back bound; Vorn sets his grudge down (+1 on reactions with the company) |
+| 12 Thaumast | the free camps | +1 → +2 | Moli and Sren freed from the halflings; Hadesh, who meant to raid them, dead (+2 on reactions with the camps once Moli and Sren are home) |
+| 12 Thaumast | Dara | 0 → +2 | freed from the chain (+2 on reactions with her) |
+| 12 Thaumast | Huon | 0 → +2 | freed from the chain; bound to her by the forest custom (+2 on reactions with him) |
+

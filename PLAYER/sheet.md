@@ -41,9 +41,9 @@ infravision 60 ft; gains Survival free at 3rd level.
 
 | Class | Level | XP | Next |
 |---|---|---|---|
-| Ranger (Explorer) | 4 | 10,148 | 18,000 |
-| Preserver (restorationist) | 3 → 4 at her next safe night's sleep | 10,148 | 20,000 |
-| Psionicist (tribal) | 4 | 10,148 | 16,500 |
+| Ranger (Explorer) | 4 | 14,225 | 18,000 |
+| Preserver (restorationist) | 3 → 4 at her next safe night's sleep (the depot, night of 12/13 Thaumast) | 14,225 | 20,000 |
+| Psionicist (tribal) | 4 | 14,225 | 16,500 |
 
 XP is split three ways (table rules §1).
 
@@ -282,6 +282,8 @@ damage, a 1 on d20 breaks it. Against gith, +4 to hit.
 | Bone darts (three) | thrown +5 | 1d3−1 (min 1) +7 | 3 a round, 10/20/40 yd |
 | Sling, 20 sling stones | shot +2 | 1d4 +7 | 1 a round, 50/100/200 yd |
 | Razorwing (Animal Affinity) | melee +3 | wing 2d4+7, bite 1d4+7 | in place of weapons |
+| **Steel short sword** (Hadesh's, 12 Thaumast) | melee +3 | 1d6 +7 | steel: never breaks |
+| Hand crossbow (Hadesh's), 10 bolts | shot +0 (Dex +2, not proficient −2) | 1d3 | 1 a round, 20/40/60 yd |
 
 She has no bow yet. A horn short bow costs 75 cp, a dozen bone arrows and a
 quiver 18 cp 8 bits; one made for her Strength costs more, to order.
@@ -318,9 +320,13 @@ of the PHB price; bone weapons 30% of the metal price (DS-RULES p.51).
 | A third bone dagger: the ravine witch's (7 Thaumast) | — | ½ lb |
 | **The witch's spellbook**: hide folios tied with thong, bloodied at one edge: Magic Missile, Shield, **Web** (copied into her almanac 9 Thaumast); margins in a coded shorthand (7 Thaumast) | — | 3 lb |
 | Veshket's studded leather (cut for a big man), hardwood spear and club (7 Thaumast): at Chamkar Varreth | — | 33 lb |
+| **From the old exchange (12 Thaumast)**, on two pack kanks: **7 salt bricks** (3 soft at the edges; ~5 cp each in the city), **a bundle of good obsidian** (a dozen blades' worth, ~40 cp), 6 full waterskins (2 gal each), dates and meal-cakes (~9 days for one, half wet), a bronze cookpot, kank harness and four pack frames | — | on the kanks |
+| **Hadesh's goods**: steel short sword, hand crossbow and 10 bolts, hide coat, buckler, a bronze key, three fired-clay tokens with Gulg's oba sign, **a wax-sealed wooden frame holding a slate of writing** (not yet read), **a fat waxy fruit in a gourd-skin case packed in moss** (unknown) | — | — |
+| **The hired men's and halflings' gear** (on the kanks): 2 light crossbows and 20 bolts, 2 short bows (strings ruined) and 15 arrows, a spear, a big club, a hide vest, 4 bone daggers, a bone knife, an obsidian-edged short blade, an obsidian blade, a bone club, 4 slings and 9 stones, a carved bone whistle, gourds; Hroo-ka's finger-bone necklace and Oo-rak's grey-barred feather fetish; **3 polished agates** (~4 cp each) | — | — |
+| **Two pack kanks** (Hadesh's): an old harness-scarred female and a younger one; ~25 cp each | — | — |
 | **An esperweed root**, a finger-long red-veined root in a leaf wrap, off a dead halfling at the ravine garden (11 Thaumast). Eaten: for 1 turn her psionics work as five levels higher (more PSPs, new powers rolled as wild talents) and every power score +3; safe as many times as her psionicist level, each use past that costs two levels of the Way for good (DS-MC1, Esperweed). Fresh, picked two or three days ago: good for about four more days (Herbalism) | — | — |
 
-**Money: 156 cp 9 bits** (100 cp from Nimol for word of the camps, Westgate yards, 9 Thaumast; 11 cp 6 bits on goods for the ravine company, 9 Thaumast: salt brick, bowstrings and sinew, needles and an obsidian surgeon's knife, 8 yd of cloth, tools, honey; before that 68 cp 5 bits: 25 cp from Omri, Red Furrow, 8 Thaumast: 20 for the end of the attacks, 5 for Sili home; half of Veshket's chest, 86 cp, split with Rhiv on 8 Thaumast; 2 bits to Ossek for Nimol's tablet, 7 Thaumast; 5 cp advance from Omri, Red Furrow, 3 Thaumast; 2 cp off the dead half-giants on the den crest, 4 Thaumast; 2 bits to Ossek for the chit; 24 cp from Fire's reconnaissance office, 5 Thaumast: 20 head money, 4 scout's wages; 45 cp for three bone darts, 5 Thaumast).
+**Money: 187 cp 9 bits** (31 cp off Hadesh and his men, 12 Thaumast; 100 cp from Nimol for word of the camps, Westgate yards, 9 Thaumast; 11 cp 6 bits on goods for the ravine company, 9 Thaumast: salt brick, bowstrings and sinew, needles and an obsidian surgeon's knife, 8 yd of cloth, tools, honey; before that 68 cp 5 bits: 25 cp from Omri, Red Furrow, 8 Thaumast: 20 for the end of the attacks, 5 for Sili home; half of Veshket's chest, 86 cp, split with Rhiv on 8 Thaumast; 2 bits to Ossek for Nimol's tablet, 7 Thaumast; 5 cp advance from Omri, Red Furrow, 3 Thaumast; 2 cp off the dead half-giants on the den crest, 4 Thaumast; 2 bits to Ossek for the chit; 24 cp from Fire's reconnaissance office, 5 Thaumast: 20 head money, 4 scout's wages; 45 cp for three bone darts, 5 Thaumast).
 Nothing owed. (Fire paid in full, 5 Thaumast; Omri paid in full, 8 Thaumast.)
 
 ## Gear sets
@@ -433,3 +439,29 @@ XP, session 4 (paid at its end), split three ways, +10% each:
 | Ranger: tracking to real effect (the kirre's round found) | 100 |
 | Psionicist: PSPs against the hunt's obstacle (49 Metamorphosis and its upkeep on the run west, 16 Time Shift at the pool), 10 each | 650 |
 | **Total** | **750**: 250 a class, +10% = **275** each |
+
+**Session 5 (11–13 Thaumast, Sun Ascending).** Teleported Ketha to the
+Varreth fields for the cuttings, then to the ravine; laid Gardener's Touch on
+the sel-veran terraces and swore Ketha to the secret. Six renegade halflings
+struck at the garden: she went invisible, flew them down and killed two, and
+knocked the third out and took him (Tsik); Vorn set down his grudge. At the
+old exchange she found the halfling sign, tracked their watcher, and as a
+tembo killed Hroo-ka, his brother Oo-rak, Pell-ki and two more at the rock
+spur and freed Moli and Sren. She killed the watcher in his tree, sent Hadesh
+and nine men into the Plane of Water, freed Dara and Huon from their chain,
+and brought the salt man's goods to the depot by midnight.
+
+XP, session 5 (paid at its end), split three ways, +10% each:
+
+| For | XP |
+|---|---|
+| Renegade halflings: five psionicists killed (Pell-ki, Hroo-ka, Oo-rak, P2, P4), 420 each; three warriors killed (W2, W3, W4), 270 each; one captured (Tsik), 270 | 3,180 |
+| Hadesh's camp: Hadesh 270, Gorran 120, four bowmen and crossbowmen 35 each, three spearmen and hands 15 each, all killed; one crossbowman routed 35 | 610 |
+| Warrior: 66 Hit Dice defeated, 10 each | 660 |
+| Ranger: tracking and stealth to real effect (the watcher's trail, the spur unseen, the kill in the tree) | 300 |
+| Psionicist: psionic foes defeated, five halfling psionicists of level 6 and Hadesh (a wild talent, level 5), 100 a level | 3,500 |
+| Psionicist: PSPs to overcome (31 at the garden; 181 at the spur and the exchange: Metamorphosis, Accelerate, Time Shift, Shadow Walk, Planar Transposition, flight, Adrenaline), 10 each | 2,120 |
+| Wizard: Invisibility and Shield cast to overcome a foe, 50 a spell level | 150 |
+| Preserver: Invisibility cast unseen (the exchange), 50 a spell level | 100 |
+| The old exchange: two gatherers freed 200, two slaves freed 100, Hadesh's trade broken 200 | 500 |
+| **Total** | **11,120**: 3,706⅔ a class, +10% = **4,077** each |

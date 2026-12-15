@@ -28,9 +28,11 @@ as any change to the sheet that touches it (CLAUDE.md section 5).
 |---|---|---|---|
 | Bone dagger (two), melee | +2 | 1d4−1 (min 1) +7 | 1 |
 | Steel knife, melee | +3 | 1d3+7 | 1 (steel: never breaks) |
+| **Steel short sword**, melee | +3 | 1d6+7 | 1 (steel: never breaks) |
 | Bone dagger, thrown | +5 | 1d4−1 (min 1) +7 | 2 (one each dagger), 10/20/30 yd |
 | Bone darts (three), thrown | +5 | 1d3−1 (min 1) +7 | 3, 10/20/40 yd |
 | Sling | +2 | 1d4+7 | 1, 50/100/200 yd |
+| Hand crossbow (not proficient) | +0 | 1d3 | 1, 20/40/60 yd |
 | Razorwing wing (Animal Affinity) | +3 | 2d4+7 (double on surprise) | 1 on a man-sized foe, 2 on a large one |
 | Razorwing bite | +3 | 1d4+7 | 1 |
 | Tembo (Metamorphosis): claws ×2, rear claws ×2, bite | +3 | 1d4+7 ×2, 1d6+7 ×2, 1d8+7 | 5; AC 0, MV 15; no level drain or missile dodging (body only) |
@@ -114,8 +116,11 @@ All protected from heat. Two waterskins on the road.
 
 ## Carried for a fight
 
+- **A waxy fruit in a gourd-skin case** (Hadesh's; unknown).
 - **Esperweed root** (one, good till ~15 Thaumast): eat (1 round); for 1 turn psionics as 5 levels higher (extra PSPs and powers) and all power scores +3.
 
 ## Companions
 
-None. (Rhiv stayed at the forest depot on 8 Thaumast.)
+- **Dara** (17, no class): hp 4, AC 10, unarmed. Rope, dates, the Gulg trail. Wants home to Phum Chong. Won't go near Gulg.
+- **Huon** (~50, gatherer, no class): hp 6, AC 10, bone knife if given. Forest gathering, kanks. Works off his debt to her. Won't strip a living grove.
+- **Two pack kanks**: AC 5, HD 2, bite 1d6, MV 15; they flee a fight.

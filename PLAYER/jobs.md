@@ -111,3 +111,22 @@ In the character's words, with the danger money where there is any.
   The jars are whole in the overturned cart in the hold's court; the cart
   wants a harness pin and something to pull it. **Imra** keeps the spur's
   water agreement on her ledger and will want to know the stop lives.
+  *Done, 12 Thaumast:* he came at dusk with a half-giant, eight men and two
+  people on a chain. They're drowned; one ran west. The halflings he meant to
+  buy from are dead. His sealed slate is in my pack, unread.
+
+## Since the exchange
+
+- **Dara** wants to go home to **Phum Chong**, the walled quarry village on
+  the Gulg trail, to her father Sokha the rope-twister. Raiders from the Gulg
+  side took her and two others from the date-groves on the strip; the other
+  two were sold to buyers she never saw.
+- **Huon** owes me by the forest custom and wants work somewhere Gulg's arm
+  doesn't reach. He knows the forest's fruit, resins, bark and roots.
+- **Tsik**, the halfling, is tied at Ketha's water. She wants him gone.
+- **Hadesh's slate** names whoever he sold to; his clay tokens are Gulg
+  market passes.
+- **Two pack kanks** and a trader's load of salt and obsidian. Kanks fetch
+  about 25 cp; salt about 5 cp a brick in the city.
+- **Teshali** said he'd be back at the house on the 13th.
+
