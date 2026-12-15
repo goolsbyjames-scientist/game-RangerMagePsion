@@ -322,7 +322,7 @@ of the PHB price; bone weapons 30% of the metal price (DS-RULES p.51).
 | A third bone dagger: the ravine witch's (7 Thaumast) | — | ½ lb |
 | **The witch's spellbook**: hide folios tied with thong, bloodied at one edge: Magic Missile, Shield, **Web** (copied into her almanac 9 Thaumast); margins in a coded shorthand (7 Thaumast) | — | 3 lb |
 | Veshket's studded leather (cut for a big man), hardwood spear and club (7 Thaumast): at Chamkar Varreth | — | 33 lb |
-| **From the old exchange (12 Thaumast)**: 6 kank-bladder waterskins (2 gal each), dates and meal-cakes (~9 days for one, half wet) | — | 6 lb a skin empty, 16 full; food 18 lb |
+| **From the old exchange (12 Thaumast)**: 6 kank-bladder waterskins (2 gal each; one emptied into the Sky Singer elders' pot, 13 Thaumast), dates and meal-cakes (~9 days for one, half wet) | — | 6 lb a skin empty, 16 full; food 18 lb |
 | **Hadesh's goods**: steel short sword, a bronze key, three fired-clay tokens with Gulg's oba sign, **a wax-sealed wooden frame holding a slate of writing** (not yet read), **a fat waxy fruit in a gourd-skin case packed in moss** (unknown) | — | 6 lb |
 | **From the dead men (12 Thaumast)**: 4 bone daggers, a bone knife | — | 2½ lb |
 | **Climbing and light (Westgate yards, 13 Thaumast)**: 50 ft of silk rope (10 cp), a chitin grappling hook (8 bits), 6 iron pitons (18 cp), chitin climbing claws for hands and feet (8 cp: +1 each to climbing checks), a stone mallet on a bone haft (3 bits), a clay oil lamp (1 bit) and 4 flasks of oil, ~6 hours each (4 bits) | 37 cp 6 bits | ~22 lb |
