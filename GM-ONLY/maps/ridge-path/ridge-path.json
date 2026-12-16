@@ -1,0 +1,240 @@
+{
+ "mapkit": 2,
+ "meta": {
+  "name": "ridge-path", "view": "gm", "title": "The earth-speakers' path",
+  "subtitle": "From the Rain Steps down to the Drip-Fern's Low Fires, as Pahk tells it (25 Thaumast). Downhill is west. About 10 mi of trail, 5 as the bird flies.",
+  "units": "mi", "world_size": [6.4, 3.6], "ppu": 300.0, "image_px": [1920, 1080], "north_deg": 0.0,
+  "grid": null, "seed": 1, "origin": "top-left; +x right, +y down",
+  "sheet": {"map_offset_px": [26, 26], "panel_px": 420},
+  "fog": {"soft": 0.04, "soft_px": 13.0, "color": "#3B3026"},
+  "files": {
+   "layout": "ridge-path-layout.png", "gm": "ridge-path-gm.png",
+   "gm-preview": "ridge-path-gm-preview.jpg", "player-all": "ridge-path-player-all.png",
+   "player-all-preview": "ridge-path-player-all-preview.jpg"
+  }
+ },
+ "layers": {
+  "ground": 0, "underlay": 5, "zone": 20, "floor": 20, "terrain": 20, "water": 20, "island": 20,
+  "vegetation": 20, "road_edge": 38, "road": 40, "plaza": 42, "bridge": 44, "block": 48,
+  "building": 50, "furniture": 54, "detail": 55, "grid": 58, "wall": 60, "gate": 61, "door": 62,
+  "tree": 66, "outline": 80, "anno": 85, "marker": 90, "label": 100
+ },
+ "groups": {},
+ "features": [
+  {
+   "id": "ground-1", "name": null, "kind": "ground", "layer": "ground", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[0.0, 0.0], [6.4, 0.0], [6.4, 3.6], [0.0, 3.6]],
+    "px": [[0.0, 0.0], [1920.0, 0.0], [1920.0, 1080.0], [0.0, 1080.0]]
+   },
+   "props": {"material": "grass"}
+  },
+  {
+   "id": "zone-1", "name": "the green", "kind": "zone", "layer": "zone", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[0.0, 0.0], [6.4, 0.0], [6.4, 3.6], [0.0, 3.6]],
+    "px": [[0.0, 0.0], [1920.0, 0.0], [1920.0, 1080.0], [0.0, 1080.0]]
+   },
+   "props": {"material": "#4f6b3a"}
+  },
+  {
+   "id": "zone-2", "name": "bare rock up to the summit ridge", "kind": "zone", "layer": "zone",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[5.95, 0.0], [6.4, 0.0], [6.4, 3.6], [5.95, 3.6]],
+    "px": [[1785.0, 0.0], [1920.0, 0.0], [1920.0, 1080.0], [1785.0, 1080.0]]
+   },
+   "props": {"material": "rock"}
+  },
+  {
+   "id": "cliff-1", "name": "the Ridge's crest above the Steps", "kind": "cliff",
+   "layer": "terrain", "group": null, "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [[5.95, 0.2], [5.95, 3.4]],
+    "px": [[1785.0, 60.0], [1785.0, 1020.0]],
+    "width": 0.12, "width_px": 36.0
+   },
+   "props": {"side": "right"}
+  },
+  {
+   "id": "forest-1", "name": "Switchback Wood: steep fir and birch, some sky", "kind": "forest",
+   "layer": "vegetation", "group": null, "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[4.7, 0.0], [5.95, 0.0], [5.95, 3.6], [4.7, 3.6]],
+    "px": [[1410.0, 0.0], [1785.0, 0.0], [1785.0, 1080.0], [1410.0, 1080.0]]
+   }
+  },
+  {
+   "id": "forest-2", "name": "Stream-wood: fig-giants 100-150 ft, closed canopy, dim green by day",
+   "kind": "forest", "layer": "vegetation", "group": null, "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[3.2, 0.0], [4.7, 0.0], [4.7, 3.6], [3.2, 3.6]],
+    "px": [[960.0, 0.0], [1410.0, 0.0], [1410.0, 1080.0], [960.0, 1080.0]]
+   }
+  },
+  {
+   "id": "zone-3", "name": "Fern Slope: tree-fern and bamboo, more light", "kind": "zone",
+   "layer": "zone", "group": null, "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[1.7, 0.0], [3.2, 0.0], [3.2, 3.6], [1.7, 3.6]],
+    "px": [[510.0, 0.0], [960.0, 0.0], [960.0, 1080.0], [510.0, 1080.0]]
+   },
+   "props": {"material": "#6f8f4a"}
+  },
+  {
+   "id": "forest-3", "name": "Fern Slope: tree-fern and bamboo, more light", "kind": "forest",
+   "layer": "vegetation", "group": null, "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[1.7, 0.0], [3.2, 0.0], [3.2, 3.6], [1.7, 3.6]],
+    "px": [[510.0, 0.0], [960.0, 0.0], [960.0, 1080.0], [510.0, 1080.0]]
+   }
+  },
+  {
+   "id": "forest-4", "name": "Long Shoulder: fig-giants again, down to the clan's fires",
+   "kind": "forest", "layer": "vegetation", "group": null, "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[0.0, 0.0], [1.7, 0.0], [1.7, 3.6], [0.0, 3.6]],
+    "px": [[0.0, 0.0], [510.0, 0.0], [510.0, 1080.0], [0.0, 1080.0]]
+   }
+  },
+  {
+   "id": "river-1", "name": "the stream (the Tikka), from the falls below the Steps",
+   "kind": "river", "layer": "water", "group": null, "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [
+     [5.62, 1.12], [5.3, 1.3], [4.9, 1.55], [4.55, 1.62], [4.2, 1.72], [3.85, 1.9], [3.5, 2.05],
+     [3.2, 2.3], [2.8, 2.65], [2.3, 2.95], [1.8, 3.15], [1.3, 3.3], [0.6, 3.45], [0.0, 3.5]
+    ],
+    "px": [
+     [1686.0, 336.0], [1590.0, 390.0], [1470.0, 465.0], [1365.0, 486.0], [1260.0, 516.0],
+     [1155.0, 570.0], [1050.0, 615.0], [960.0, 690.0], [840.0, 795.0], [690.0, 885.0],
+     [540.0, 945.0], [390.0, 990.0], [180.0, 1035.0], [0.0, 1050.0]
+    ],
+    "width": 0.04, "width_px": 10.5
+   }
+  },
+  {
+   "id": "cliff-2", "name": "the stream drops into a fern-choked ravine (on your left going down)",
+   "kind": "cliff", "layer": "terrain", "group": null, "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [[3.15, 2.18], [2.75, 2.5], [2.25, 2.8], [1.75, 3.0]],
+    "px": [[945.0, 654.0], [825.0, 750.0], [675.0, 840.0], [525.0, 900.0]],
+    "width": 0.14, "width_px": 42.0
+   },
+   "props": {"side": "right"}
+  },
+  {
+   "id": "road-1", "name": "the earth-speakers' path", "kind": "road", "layer": "road",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [
+     [5.78, 1.55], [5.7, 1.6], [5.58, 1.7], [5.45, 1.62], [5.32, 1.74], [5.18, 1.66], [5.0, 1.72],
+     [4.85, 1.66], [4.6, 1.58], [4.35, 1.66], [4.1, 1.76], [3.8, 1.86], [3.5, 1.95], [3.2, 2.0],
+     [2.9, 1.95], [2.65, 2.05], [2.45, 1.95], [2.2, 2.05], [1.95, 1.98], [1.7, 2.1], [1.4, 2.2],
+     [1.1, 2.4], [0.85, 2.6], [0.7, 2.85], [0.62, 3.05]
+    ],
+    "px": [
+     [1734.0, 465.0], [1710.0, 480.0], [1674.0, 510.0], [1635.0, 486.0], [1596.0, 522.0],
+     [1554.0, 498.0], [1500.0, 516.0], [1455.0, 498.0], [1380.0, 474.0], [1305.0, 498.0],
+     [1230.0, 528.0], [1140.0, 558.0], [1050.0, 585.0], [960.0, 600.0], [870.0, 585.0],
+     [795.0, 615.0], [735.0, 585.0], [660.0, 615.0], [585.0, 594.0], [510.0, 630.0], [420.0, 660.0],
+     [330.0, 720.0], [255.0, 780.0], [210.0, 855.0], [186.0, 915.0]
+    ],
+    "width": 0.02, "width_px": 6.0
+   },
+   "props": {"material": "dirt"}
+  },
+  {
+   "id": "label-1", "name": "RAIN STEPS", "kind": "label", "layer": "label", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[5.95, 1.35]], "px": [[1785.0, 405.0]]},
+   "props": {"text": "RAIN STEPS", "angle": 0.0, "style": "small"}
+  },
+  {
+   "id": "label-2", "name": "SWITCHBACK WOOD", "kind": "label", "layer": "label", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[5.3, 0.45]], "px": [[1590.0, 135.0]]},
+   "props": {"text": "SWITCHBACK WOOD", "angle": 0.0, "style": "district"}
+  },
+  {
+   "id": "label-3", "name": "STREAM-WOOD", "kind": "label", "layer": "label", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[3.95, 0.45]], "px": [[1185.0, 135.0]]},
+   "props": {"text": "STREAM-WOOD", "angle": 0.0, "style": "district"}
+  },
+  {
+   "id": "label-4", "name": "FERN SLOPE", "kind": "label", "layer": "label", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[2.45, 0.45]], "px": [[735.0, 135.0]]},
+   "props": {"text": "FERN SLOPE", "angle": 0.0, "style": "district"}
+  },
+  {
+   "id": "label-5", "name": "LONG SHOULDER", "kind": "label", "layer": "label", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[0.85, 0.45]], "px": [[255.0, 135.0]]},
+   "props": {"text": "LONG SHOULDER", "angle": 0.0, "style": "district"}
+  },
+  {
+   "id": "label-6", "name": "bare rock", "kind": "label", "layer": "label", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[6.18, 0.6]], "px": [[1854.0, 180.0]]},
+   "props": {"text": "bare rock", "angle": 0.0, "style": "small"}
+  },
+  {
+   "id": "marker-the-rain-steps-six-mossed-shelves-under",
+   "name": "The Rain Steps: six mossed shelves under the spring; you know this place (teleport). Tho-ruk's nets hang in the firs at the spring head",
+   "kind": "marker", "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[5.8, 1.52]], "px": [[1740.0, 456.0]]},
+   "props": {"number": 1}
+  },
+  {
+   "id": "marker-ladder-rock-100-yd-below-the-steps-a-wet",
+   "name": "Ladder rock: ~100 yd below the Steps, a wet 10-ft face with cut holds",
+   "kind": "marker", "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[5.72, 1.62]], "px": [[1716.0, 486.0]]},
+   "props": {"number": 2}
+  },
+  {
+   "id": "marker-the-hollow-fig-pahks-picture-2-mi-of-tra",
+   "name": "The hollow fig (Pahk's picture): ~2 mi of trail down, where the path runs beside the stream. Leans out over the water; hollow at the foot; buttress roots like walls; claw-scores 10 ft up; Tiki-mau's anklet lay in the litter between two roots, ~15 ft from the water",
+   "kind": "marker", "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[4.12, 1.73]], "px": [[1236.0, 519.0]]},
+   "props": {"number": 3}
+  },
+  {
+   "id": "marker-the-hand-pahks-picture-5-mi-of-trail-dow",
+   "name": "The Hand (Pahk's picture): ~5 mi of trail down, halfway; a rock overhang on the Fern Slope above the path. Where Ossa-kee wants the skin",
+   "kind": "marker", "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[2.45, 1.95]], "px": [[735.0, 585.0]]},
+   "props": {"number": 4}
+  },
+  {
+   "id": "marker-the-low-fires-the-drip-ferns-camp-on-a-t",
+   "name": "The Low Fires: the Drip-Fern's camp on a terraced shoulder of fig-giants over the stream, ~10 mi of trail, ~5 as the bird flies. Pahk is there. No tall one welcome yet",
+   "kind": "marker", "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[0.62, 3.05]], "px": [[186.0, 915.0]]},
+   "props": {"number": 5}
+  },
+  {
+   "id": "marker-where-the-four-sleep-by-day-the-big-figs",
+   "name": "Where the four sleep by day: 'the big figs by the stream' (Ossa-kee, through a bird's eyes). They move every few days; the hollow fig was one",
+   "kind": "marker", "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[3.72, 2.08]], "px": [[1116.0, 624.0]]},
+   "props": {"number": 6}
+  }
+ ]
+}
