@@ -1,0 +1,502 @@
+{
+ "mapkit": 2,
+ "meta": {
+  "name": "rain-steps", "view": "gm", "title": "The Rain Steps",
+  "subtitle": "East edge of the Forest Ridge, as Savia sees it at dusk, 23 Thaumast. 10-ft grid. Downhill is west.",
+  "units": "ft", "world_size": [400.0, 320.0], "ppu": 5.0, "image_px": [2000, 1600],
+  "north_deg": 0.0, "grid": 10, "seed": 1, "origin": "top-left; +x right, +y down",
+  "sheet": {"map_offset_px": [26, 26], "panel_px": 400},
+  "fog": {"soft": 3.84, "soft_px": 19.2, "color": "#3B3026"},
+  "files": {
+   "layout": "rain-steps-layout.png", "gm": "rain-steps-gm.png",
+   "gm-preview": "rain-steps-gm-preview.jpg", "player-all": "rain-steps-player-all.png",
+   "player-all-preview": "rain-steps-player-all-preview.jpg"
+  }
+ },
+ "layers": {
+  "ground": 0, "underlay": 5, "zone": 20, "floor": 20, "terrain": 20, "water": 20, "island": 20,
+  "vegetation": 20, "road_edge": 38, "road": 40, "plaza": 42, "bridge": 44, "block": 48,
+  "building": 50, "furniture": 54, "detail": 55, "grid": 58, "wall": 60, "gate": 61, "door": 62,
+  "tree": 66, "outline": 80, "anno": 85, "marker": 90, "label": 100
+ },
+ "groups": {},
+ "features": [
+  {
+   "id": "ground-1", "name": null, "kind": "ground", "layer": "ground", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[0.0, 0.0], [400.0, 0.0], [400.0, 320.0], [0.0, 320.0]],
+    "px": [[0.0, 0.0], [2000.0, 0.0], [2000.0, 1600.0], [0.0, 1600.0]]
+   },
+   "props": {"material": "grass"}
+  },
+  {
+   "id": "zone-1", "name": "jungle floor, moss on black soil", "kind": "zone", "layer": "zone",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[0.0, 0.0], [310.0, 0.0], [310.0, 320.0], [0.0, 320.0]],
+    "px": [[0.0, 0.0], [1550.0, 0.0], [1550.0, 1600.0], [0.0, 1600.0]]
+   },
+   "props": {"material": "#4f6b3a"}
+  },
+  {
+   "id": "forest-1", "name": "fir and birch jungle, rhododendron and bamboo under it",
+   "kind": "forest", "layer": "vegetation", "group": null, "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[0.0, 0.0], [310.0, 0.0], [310.0, 320.0], [0.0, 320.0]],
+    "px": [[0.0, 0.0], [1550.0, 0.0], [1550.0, 1600.0], [0.0, 1600.0]]
+   }
+  },
+  {
+   "id": "zone-2", "name": "the ravine: wet rock and fern ~60 ft below the edge", "kind": "zone",
+   "layer": "zone", "group": null, "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [
+     [96.0, 44.0], [140.0, 38.0], [220.0, 34.0], [300.0, 30.0], [300.0, 96.0], [240.0, 98.0],
+     [170.0, 95.0], [110.0, 96.0], [98.0, 74.0]
+    ],
+    "px": [
+     [480.0, 220.0], [700.0, 190.0], [1100.0, 170.0], [1500.0, 150.0], [1500.0, 480.0],
+     [1200.0, 490.0], [850.0, 475.0], [550.0, 480.0], [490.0, 370.0]
+    ]
+   },
+   "props": {"material": "#3d4636"}
+  },
+  {
+   "id": "zone-3", "name": "mountain bamboo and rhododendron, hiding the ravine edge",
+   "kind": "zone", "layer": "zone", "group": null, "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [
+     [110.0, 96.0], [300.0, 96.0], [300.0, 116.0], [240.0, 119.0], [180.0, 121.0], [120.0, 118.0]
+    ],
+    "px": [
+     [550.0, 480.0], [1500.0, 480.0], [1500.0, 580.0], [1200.0, 595.0], [900.0, 605.0],
+     [600.0, 590.0]
+    ]
+   },
+   "props": {"material": "#7d9b4e"}
+  },
+  {
+   "id": "forest-2", "name": "mountain bamboo and rhododendron, hiding the ravine edge",
+   "kind": "forest", "layer": "vegetation", "group": null, "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [
+     [110.0, 96.0], [300.0, 96.0], [300.0, 116.0], [240.0, 119.0], [180.0, 121.0], [120.0, 118.0]
+    ],
+    "px": [
+     [550.0, 480.0], [1500.0, 480.0], [1500.0, 580.0], [1200.0, 595.0], [900.0, 605.0],
+     [600.0, 590.0]
+    ]
+   }
+  },
+  {
+   "id": "cliff-1", "name": "ravine edge, sheer", "kind": "cliff", "layer": "terrain",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [[110.0, 96.0], [200.0, 97.0], [300.0, 96.0]],
+    "px": [[550.0, 480.0], [1000.0, 485.0], [1500.0, 480.0]],
+    "width": 14.0, "width_px": 70.0
+   },
+   "props": {"side": "left"}
+  },
+  {
+   "id": "river-1", "name": "stream off the summit", "kind": "river", "layer": "water",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [[400.0, 46.0], [330.0, 52.0], [260.0, 60.0], [200.0, 68.0], [152.0, 76.0]],
+    "px": [[2000.0, 230.0], [1650.0, 260.0], [1300.0, 300.0], [1000.0, 340.0], [760.0, 380.0]],
+    "width": 6.0, "width_px": 30.0
+   }
+  },
+  {
+   "id": "river-2", "name": "the stream below the falls", "kind": "river", "layer": "water",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [[152.0, 76.0], [110.0, 92.0], [60.0, 116.0], [0.0, 140.0]],
+    "px": [[760.0, 380.0], [550.0, 460.0], [300.0, 580.0], [0.0, 700.0]],
+    "width": 6.0, "width_px": 30.0
+   }
+  },
+  {
+   "id": "cliff-2", "name": "the falls", "kind": "cliff", "layer": "terrain", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [[146.0, 62.0], [156.0, 90.0]],
+    "px": [[730.0, 310.0], [780.0, 450.0]],
+    "width": 18.0, "width_px": 90.0
+   },
+   "props": {"side": "right"}
+  },
+  {
+   "id": "zone-4", "name": "bare rock climbing to the summit ridge", "kind": "zone",
+   "layer": "zone", "group": null, "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[300.0, 0.0], [400.0, 0.0], [400.0, 320.0], [300.0, 320.0]],
+    "px": [[1500.0, 0.0], [2000.0, 0.0], [2000.0, 1600.0], [1500.0, 1600.0]]
+   },
+   "props": {"material": "rock"}
+  },
+  {
+   "id": "cliff-3", "name": "the lip: rock face ~30 ft", "kind": "cliff", "layer": "terrain",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [[300.0, 112.0], [300.0, 150.0], [300.0, 194.0]],
+    "px": [[1500.0, 560.0], [1500.0, 750.0], [1500.0, 970.0]],
+    "width": 16.0, "width_px": 80.0
+   },
+   "props": {"side": "right"}
+  },
+  {
+   "id": "zone-5", "name": "shelf 1, mossed rock", "kind": "zone", "layer": "zone", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[270.0, 118.0], [300.0, 118.0], [300.0, 188.0], [270.0, 188.0]],
+    "px": [[1350.0, 590.0], [1500.0, 590.0], [1500.0, 940.0], [1350.0, 940.0]]
+   },
+   "props": {"material": "#7f9466"}
+  },
+  {
+   "id": "cliff-4", "name": "drop 4 ft", "kind": "cliff", "layer": "terrain", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [[270.0, 118.0], [270.0, 188.0]],
+    "px": [[1350.0, 590.0], [1350.0, 940.0]],
+    "width": 8.0, "width_px": 40.0
+   },
+   "props": {"side": "right"}
+  },
+  {
+   "id": "zone-6", "name": "shelf 2, mossed rock", "kind": "zone", "layer": "zone", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[252.0, 122.0], [270.0, 122.0], [270.0, 186.0], [252.0, 186.0]],
+    "px": [[1260.0, 610.0], [1350.0, 610.0], [1350.0, 930.0], [1260.0, 930.0]]
+   },
+   "props": {"material": "#7f9466"}
+  },
+  {
+   "id": "cliff-5", "name": "drop 6 ft", "kind": "cliff", "layer": "terrain", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [[252.0, 122.0], [252.0, 186.0]],
+    "px": [[1260.0, 610.0], [1260.0, 930.0]],
+    "width": 8.0, "width_px": 40.0
+   },
+   "props": {"side": "right"}
+  },
+  {
+   "id": "zone-7", "name": "shelf 3, mossed rock", "kind": "zone", "layer": "zone", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[234.0, 126.0], [252.0, 126.0], [252.0, 184.0], [234.0, 184.0]],
+    "px": [[1170.0, 630.0], [1260.0, 630.0], [1260.0, 920.0], [1170.0, 920.0]]
+   },
+   "props": {"material": "#7f9466"}
+  },
+  {
+   "id": "cliff-6", "name": "drop 8 ft", "kind": "cliff", "layer": "terrain", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [[234.0, 126.0], [234.0, 184.0]],
+    "px": [[1170.0, 630.0], [1170.0, 920.0]],
+    "width": 8.0, "width_px": 40.0
+   },
+   "props": {"side": "right"}
+  },
+  {
+   "id": "zone-8", "name": "shelf 4, mossed rock", "kind": "zone", "layer": "zone", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[216.0, 130.0], [234.0, 130.0], [234.0, 182.0], [216.0, 182.0]],
+    "px": [[1080.0, 650.0], [1170.0, 650.0], [1170.0, 910.0], [1080.0, 910.0]]
+   },
+   "props": {"material": "#7f9466"}
+  },
+  {
+   "id": "cliff-7", "name": "drop 4 ft", "kind": "cliff", "layer": "terrain", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [[216.0, 130.0], [216.0, 182.0]],
+    "px": [[1080.0, 650.0], [1080.0, 910.0]],
+    "width": 8.0, "width_px": 40.0
+   },
+   "props": {"side": "right"}
+  },
+  {
+   "id": "zone-9", "name": "shelf 5, mossed rock", "kind": "zone", "layer": "zone", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[198.0, 132.0], [216.0, 132.0], [216.0, 180.0], [198.0, 180.0]],
+    "px": [[990.0, 660.0], [1080.0, 660.0], [1080.0, 900.0], [990.0, 900.0]]
+   },
+   "props": {"material": "#7f9466"}
+  },
+  {
+   "id": "cliff-8", "name": "drop 6 ft", "kind": "cliff", "layer": "terrain", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [[198.0, 132.0], [198.0, 180.0]],
+    "px": [[990.0, 660.0], [990.0, 900.0]],
+    "width": 8.0, "width_px": 40.0
+   },
+   "props": {"side": "right"}
+  },
+  {
+   "id": "zone-10", "name": "shelf 6, mossed rock", "kind": "zone", "layer": "zone", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[180.0, 134.0], [198.0, 134.0], [198.0, 178.0], [180.0, 178.0]],
+    "px": [[900.0, 670.0], [990.0, 670.0], [990.0, 890.0], [900.0, 890.0]]
+   },
+   "props": {"material": "#7f9466"}
+  },
+  {
+   "id": "cliff-9", "name": "drop 8 ft", "kind": "cliff", "layer": "terrain", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [[180.0, 134.0], [180.0, 178.0]],
+    "px": [[900.0, 670.0], [900.0, 890.0]],
+    "width": 8.0, "width_px": 40.0
+   },
+   "props": {"side": "right"}
+  },
+  {
+   "id": "water-1", "name": "spring pool", "kind": "water", "layer": "water", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [
+     [296.0, 152.0], [295.94, 152.65], [295.76, 153.29], [295.47, 153.91], [295.06, 154.5],
+     [294.55, 155.04], [293.95, 155.54], [293.26, 155.97], [292.5, 156.33], [291.68, 156.62],
+     [290.81, 156.83], [289.91, 156.96], [289.0, 157.0], [288.09, 156.96], [287.19, 156.83],
+     [286.32, 156.62], [285.5, 156.33], [284.74, 155.97], [284.05, 155.54], [283.45, 155.04],
+     [282.94, 154.5], [282.53, 153.91], [282.24, 153.29], [282.06, 152.65], [282.0, 152.0],
+     [282.06, 151.35], [282.24, 150.71], [282.53, 150.09], [282.94, 149.5], [283.45, 148.96],
+     [284.05, 148.46], [284.74, 148.03], [285.5, 147.67], [286.32, 147.38], [287.19, 147.17],
+     [288.09, 147.04], [289.0, 147.0], [289.91, 147.04], [290.81, 147.17], [291.68, 147.38],
+     [292.5, 147.67], [293.26, 148.03], [293.95, 148.46], [294.55, 148.96], [295.06, 149.5],
+     [295.47, 150.09], [295.76, 150.71], [295.94, 151.35]
+    ],
+    "px": [
+     [1480.0, 760.0], [1479.7, 763.3], [1478.8, 766.5], [1477.3, 769.6], [1475.3, 772.5],
+     [1472.8, 775.2], [1469.7, 777.7], [1466.3, 779.8], [1462.5, 781.7], [1458.4, 783.1],
+     [1454.1, 784.1], [1449.6, 784.8], [1445.0, 785.0], [1440.4, 784.8], [1435.9, 784.1],
+     [1431.6, 783.1], [1427.5, 781.7], [1423.7, 779.8], [1420.3, 777.7], [1417.2, 775.2],
+     [1414.7, 772.5], [1412.7, 769.6], [1411.2, 766.5], [1410.3, 763.3], [1410.0, 760.0],
+     [1410.3, 756.7], [1411.2, 753.5], [1412.7, 750.4], [1414.7, 747.5], [1417.2, 744.8],
+     [1420.3, 742.3], [1423.7, 740.2], [1427.5, 738.3], [1431.6, 736.9], [1435.9, 735.9],
+     [1440.4, 735.2], [1445.0, 735.0], [1449.6, 735.2], [1454.1, 735.9], [1458.4, 736.9],
+     [1462.5, 738.3], [1466.3, 740.2], [1469.7, 742.3], [1472.8, 744.8], [1475.3, 747.5],
+     [1477.3, 750.4], [1478.8, 753.5], [1479.7, 756.7]
+    ]
+   }
+  },
+  {
+   "id": "river-3", "name": "the spring falling in threads", "kind": "river", "layer": "water",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [[300.0, 150.0], [292.0, 151.0]],
+    "px": [[1500.0, 750.0], [1460.0, 755.0]],
+    "width": 2.0, "width_px": 10.0
+   }
+  },
+  {
+   "id": "river-4", "name": "the rill", "kind": "river", "layer": "water", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [
+     [283.0, 153.0], [262.0, 156.0], [240.0, 158.0], [218.0, 159.0], [200.0, 161.0], [182.0, 163.0],
+     [166.0, 150.0], [158.0, 128.0], [152.0, 104.0], [150.0, 80.0]
+    ],
+    "px": [
+     [1415.0, 765.0], [1310.0, 780.0], [1200.0, 790.0], [1090.0, 795.0], [1000.0, 805.0],
+     [910.0, 815.0], [830.0, 750.0], [790.0, 640.0], [760.0, 520.0], [750.0, 400.0]
+    ],
+    "width": 2.5, "width_px": 12.5
+   }
+  },
+  {
+   "id": "zone-11", "name": "split boulder, W half", "kind": "zone", "layer": "zone", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[282.0, 122.0], [290.0, 120.0], [292.0, 130.0], [284.0, 132.0]],
+    "px": [[1410.0, 610.0], [1450.0, 600.0], [1460.0, 650.0], [1420.0, 660.0]]
+   },
+   "props": {"material": "#8C8478"}
+  },
+  {
+   "id": "zone-12", "name": "split boulder, E half", "kind": "zone", "layer": "zone", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[292.0, 120.0], [298.0, 121.0], [298.0, 131.0], [293.0, 130.0]],
+    "px": [[1460.0, 600.0], [1490.0, 605.0], [1490.0, 655.0], [1465.0, 650.0]]
+   },
+   "props": {"material": "#8C8478"}
+  },
+  {
+   "id": "road-1", "name": "earth-speakers' path down", "kind": "road", "layer": "road",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [
+     [180.0, 160.0], [168.0, 172.0], [148.0, 184.0], [128.0, 196.0], [150.0, 210.0], [120.0, 224.0],
+     [140.0, 238.0], [106.0, 250.0], [98.0, 262.0], [90.0, 274.0], [70.0, 288.0], [50.0, 304.0],
+     [30.0, 320.0]
+    ],
+    "px": [
+     [900.0, 800.0], [840.0, 860.0], [740.0, 920.0], [640.0, 980.0], [750.0, 1050.0],
+     [600.0, 1120.0], [700.0, 1190.0], [530.0, 1250.0], [490.0, 1310.0], [450.0, 1370.0],
+     [350.0, 1440.0], [250.0, 1520.0], [150.0, 1600.0]
+    ],
+    "width": 3.0, "width_px": 15.0
+   },
+   "props": {"material": "dirt"}
+  },
+  {
+   "id": "cliff-10", "name": "ladder rock, ~10 ft", "kind": "cliff", "layer": "terrain",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [[84.0, 262.0], [110.0, 262.0]],
+    "px": [[420.0, 1310.0], [550.0, 1310.0]],
+    "width": 12.0, "width_px": 60.0
+   },
+   "props": {"side": "right"}
+  },
+  {
+   "id": "label-1", "name": "THE GREEN falls away west like a sea; mist rising", "kind": "label",
+   "layer": "label", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[70.0, 170.0]], "px": [[350.0, 850.0]]},
+   "props": {
+    "text": "THE GREEN falls away west like a sea; mist rising", "angle": 0.0, "style": "district"
+   }
+  },
+  {
+   "id": "label-2", "name": "two days down to the clans (Tiila's song)", "kind": "label",
+   "layer": "label", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[70.0, 186.0]], "px": [[350.0, 930.0]]},
+   "props": {"text": "two days down to the clans (Tiila's song)", "angle": 0.0, "style": "small"}
+  },
+  {
+   "id": "label-3", "name": "to the summit ridge, ~600 ft up", "kind": "label", "layer": "label",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[352.0, 250.0]], "px": [[1760.0, 1250.0]]},
+   "props": {"text": "to the summit ridge, ~600 ft up", "angle": 0.0, "style": "small"}
+  },
+  {
+   "id": "label-4", "name": "BARE ROCK", "kind": "label", "layer": "label", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[352.0, 150.0]], "px": [[1760.0, 750.0]]},
+   "props": {"text": "BARE ROCK", "angle": 0.0, "style": "district"}
+  },
+  {
+   "id": "label-5", "name": "RAVINE, ~60 ft down: wet rock and fern", "kind": "label",
+   "layer": "label", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[230.0, 80.0]], "px": [[1150.0, 400.0]]},
+   "props": {"text": "RAVINE, ~60 ft down: wet rock and fern", "angle": 0.0, "style": "district"}
+  },
+  {
+   "id": "label-6", "name": "bamboo screen: the edge is hidden", "kind": "label", "layer": "label",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[230.0, 109.0]], "px": [[1150.0, 545.0]]},
+   "props": {"text": "bamboo screen: the edge is hidden", "angle": 0.0, "style": "small"}
+  },
+  {
+   "id": "label-7", "name": "THE RAIN STEPS", "kind": "label", "layer": "label", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[240.0, 196.0]], "px": [[1200.0, 980.0]]},
+   "props": {"text": "THE RAIN STEPS", "angle": 0.0, "style": "district"}
+  },
+  {
+   "id": "marker-you-arrived-18-27-invisible-on-the-top-s",
+   "name": "You: arrived 18:27, invisible, on the top step", "kind": "marker", "layer": "marker",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[282.0, 165.0]], "px": [[1410.0, 825.0]]},
+   "props": {"number": 1}
+  },
+  {
+   "id": "marker-split-boulder-spiral-and-open-hand-under",
+   "name": "Split boulder: spiral and open hand under moss; old woven offerings rotted to grey (months old). No feet in the moss for months",
+   "kind": "marker", "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[290.0, 126.0]], "px": [[1450.0, 630.0]]},
+   "props": {"number": 2}
+  },
+  {
+   "id": "marker-spring-falls-in-threads-off-the-lip-into",
+   "name": "Spring: falls in threads off the lip into a knee-deep pool; cold and sweet",
+   "kind": "marker", "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[289.0, 152.0]], "px": [[1445.0, 760.0]]},
+   "props": {"number": 3}
+  },
+  {
+   "id": "marker-the-steps-six-mossed-shelves-drops-of-4",
+   "name": "The Steps: six mossed shelves, drops of 4-8 ft with old cut toe-holds; slick",
+   "kind": "marker", "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[240.0, 175.0]], "px": [[1200.0, 875.0]]},
+   "props": {"number": 4}
+  },
+  {
+   "id": "marker-a-bright-green-tree-snake-coiled-in-the",
+   "name": "A bright green tree-snake coiled in the moss of shelf 4", "kind": "marker",
+   "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[225.0, 140.0]], "px": [[1125.0, 700.0]]},
+   "props": {"number": 5}
+  },
+  {
+   "id": "marker-the-bamboo-hides-the-ravine-edge-a-sheer",
+   "name": "The bamboo hides the ravine edge: a sheer drop ~60 ft. You can step off it before you see it",
+   "kind": "marker", "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[200.0, 106.0]], "px": [[1000.0, 530.0]]},
+   "props": {"number": 6}
+  },
+  {
+   "id": "marker-the-falls-the-stream-goes-over-150-ft-in",
+   "name": "The falls: the stream goes over ~150 ft into the green", "kind": "marker",
+   "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[150.0, 72.0]], "px": [[750.0, 360.0]]},
+   "props": {"number": 7}
+  },
+  {
+   "id": "marker-earth-speakers-path-halfling-wide-steep",
+   "name": "Earth-speakers' path: halfling-wide, steep switchbacks on black soil and moss, roots for hands",
+   "kind": "marker", "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[150.0, 200.0]], "px": [[750.0, 1000.0]]},
+   "props": {"number": 8}
+  },
+  {
+   "id": "marker-ladder-rock-a-10-ft-face-with-cut-holds",
+   "name": "Ladder rock: a 10-ft face with cut holds, wet", "kind": "marker", "layer": "marker",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[97.0, 262.0]], "px": [[485.0, 1310.0]]},
+   "props": {"number": 9}
+  }
+ ]
+}
