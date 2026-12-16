@@ -41,9 +41,9 @@ infravision 60 ft; gains Survival free at 3rd level.
 
 | Class | Level | XP | Next |
 |---|---|---|---|
-| Ranger (Explorer) | 4 | 15,767 | 18,000 |
-| Preserver (restorationist) | 4 | 15,767 | 20,000 |
-| Psionicist (tribal) | 4 | 15,767 | 16,500 |
+| Ranger (Explorer) | 4 | 16,299 | 18,000 |
+| Preserver (restorationist) | 4 | 16,299 | 20,000 |
+| Psionicist (tribal) | 4 | 16,299 | 16,500 |
 
 XP is split three ways (table rules §1).
 
@@ -332,8 +332,9 @@ of the PHB price; bone weapons 30% of the metal price (DS-RULES p.51).
 | **Camp, digging and maps (Westgate yards and the Garden Market, 14 Thaumast)**: a small hide tent for one or two (5 cp, 10 lb), a short-hafted chitin-bladed spade (2 cp, 5 lb), a vial of writing ink (8 cp), two reed pens (1 bit), a handful of chalk (1 bit), 4 square yards of fine Nibenese linen for maps (1 cp 6 bits), a waxed hide map case (8 bits) | 17 cp 6 bits | ~17 lb |
 | **An esperweed root**: sold by Saari on the Hill for 120 cp, 14 Thaumast | — | — |
 | **From the judaga at Ketha's pool (14 Thaumast)**: two short bows (one warped useless), 31 black-fletched arrows, a stoppered gourd of their poison paste (about 10 doses), three wooden spears, five bone knives, five padded hide jerkins, five waterskins (~3 gal), trail food (~5 days), five fired-clay tokens with Gulg's oba sign; the five judaga heads and the kirre's four fangs went to Teshali (15 Thaumast); bows, spears and jerkins sold to Garo in the Westgate yards, 26 cp 4 bits (16 Thaumast). the poison gourd sold to a bard on the Hill, 53 cp (16 Thaumast). Bow materials (Old Tamsin, Westgate yards, 16 Thaumast, 25 cp): inix horn strips, sinew, bone splints, agafari stave, hide glue, clamps, rasp, draw-knife; an **exceptional** strength bow in the making at the city house (21 Thaumast ruling, DRAFT: PHB p.80 fine-bow option + Complete Fighter's Handbook p.11 exceptional grade; check 11; fail = useless; success = shot +6, 1d6+8; 8 weeks of full days at home, or 6 with ~38 cp of the best horn and stave from Old Tamsin; 3 days done). Left: arrows, knives, skins, food, tokens | — | ~110 lb |
+| **The road store (Sophal, 22–23 Thaumast)**: a mudbrick storeroom ~10×10 ft behind the Two Ropes, Westgate yards, Sophal's lock and her own key-token (3 cp a month; she knows it as a teleport place); a **pegged sledge** (knocks down to slats and runners, ~40 lb; 3 cp 3 bits) in it; **the first set**, staged by dawn 25 Thaumast: 13 kank bladders with 26 gal of water and 6 ten-lb bundles of no-fire food (37 cp 4 bits, paid) | 40 cp 7 bits | ~305 lb, in the storeroom |
 
-**Money: 127 cp 8 bits in good ceramic (and 14 forged pieces from Ilenne the bard, kept apart: worthless, and a crime to pass), and in metal 4 Draji gold pieces and 2 Tyrian silver (worth 420 cp)** (600 cp changed with Kosal, House Shom's changer in the Garden Market, at seven in metal for ten in ceramic, 14 Thaumast; 17 cp 6 bits on a tent, a spade, ink, pens, chalk, linen and a map case, 14 Thaumast; 120 cp for the esperweed root, sold by Saari to Pesh, a mind-seller on the Hill, 14 Thaumast; sold in the Westgate yards, 13 Thaumast: both pack kanks with harness 91 cp, the hand crossbow 156 cp, the light crossbows 41 cp 6 bits, the short bows and arrows 24 cp 7 bits, the salt 27 cp 9 bits, the bronze pot 32 cp 5 bits, odds 15 cp 6 bits; to Nimol at fair weight, the obsidian 32 cp and the agates 9 cp: 430 cp 3 bits in all; 37 cp 6 bits on climbing gear and a lamp; 6 bits to Ossek, the depot, 13 Thaumast: pen fee for the kanks and Huon's chit; 31 cp off Hadesh and his men, 12 Thaumast; 100 cp from Nimol for word of the camps, Westgate yards, 9 Thaumast; 11 cp 6 bits on goods for the ravine company, 9 Thaumast: salt brick, bowstrings and sinew, needles and an obsidian surgeon's knife, 8 yd of cloth, tools, honey; before that 68 cp 5 bits: 25 cp from Omri, Red Furrow, 8 Thaumast: 20 for the end of the attacks, 5 for Sili home; half of Veshket's chest, 86 cp, split with Rhiv on 8 Thaumast; 2 bits to Ossek for Nimol's tablet, 7 Thaumast; 5 cp advance from Omri, Red Furrow, 3 Thaumast; 2 cp off the dead half-giants on the den crest, 4 Thaumast; 2 bits to Ossek for the chit; 24 cp from Fire's reconnaissance office, 5 Thaumast: 20 head money, 4 scout's wages; 45 cp for three bone darts, 5 Thaumast).
+**Money: 54 cp 9 bits in good ceramic and an agate (and 14 forged pieces from Ilenne the bard, kept apart: worthless, and a crime to pass), and in metal 4 Draji gold pieces and 2 Tyrian silver (worth 420 cp)** (session 9, 22–23 Thaumast: 2 bits on Old Meas's broy; 30 cp to Sophal for his first month; 3 cp for the storeroom's first month; 3 cp 3 bits for the pegged sledge; 16 cp for two salt bricks from the house kitchen, given to Grelzen for the king in the green; 17 cp and an agate from Grelzen, the walkers' raid share; 37 cp 4 bits for the first set; before that, 600 cp changed with Kosal, House Shom's changer in the Garden Market, at seven in metal for ten in ceramic, 14 Thaumast; 17 cp 6 bits on a tent, a spade, ink, pens, chalk, linen and a map case, 14 Thaumast; 120 cp for the esperweed root, sold by Saari to Pesh, a mind-seller on the Hill, 14 Thaumast; sold in the Westgate yards, 13 Thaumast: both pack kanks with harness 91 cp, the hand crossbow 156 cp, the light crossbows 41 cp 6 bits, the short bows and arrows 24 cp 7 bits, the salt 27 cp 9 bits, the bronze pot 32 cp 5 bits, odds 15 cp 6 bits; to Nimol at fair weight, the obsidian 32 cp and the agates 9 cp: 430 cp 3 bits in all; 37 cp 6 bits on climbing gear and a lamp; 6 bits to Ossek, the depot, 13 Thaumast: pen fee for the kanks and Huon's chit; 31 cp off Hadesh and his men, 12 Thaumast; 100 cp from Nimol for word of the camps, Westgate yards, 9 Thaumast; 11 cp 6 bits on goods for the ravine company, 9 Thaumast: salt brick, bowstrings and sinew, needles and an obsidian surgeon's knife, 8 yd of cloth, tools, honey; before that 68 cp 5 bits: 25 cp from Omri, Red Furrow, 8 Thaumast: 20 for the end of the attacks, 5 for Sili home; half of Veshket's chest, 86 cp, split with Rhiv on 8 Thaumast; 2 bits to Ossek for Nimol's tablet, 7 Thaumast; 5 cp advance from Omri, Red Furrow, 3 Thaumast; 2 cp off the dead half-giants on the den crest, 4 Thaumast; 2 bits to Ossek for the chit; 24 cp from Fire's reconnaissance office, 5 Thaumast: 20 head money, 4 scout's wages; 45 cp for three bone darts, 5 Thaumast).
 Nothing owed. (Fire paid in full, 5 Thaumast; Omri paid in full, 8 Thaumast.)
 
 ## Gear sets
@@ -353,6 +354,8 @@ MV 12 in every set (about 70 lb on the road with full skins; she carries 485).
 - **Huon** (~50, human gatherer, no class): hp 6, AC 10, bone knife if given one. Good at: the forest's fruit, resins, bark and roots; kanks. Wants: to work off his debt to Savia where Gulg can't reach him. Won't: strip a living grove.
 
 Both stay at **Chamkar Varreth** from 13 Thaumast, kept by the house for their work (food, water, a mat); a coin wage is Savia's to pay if she chooses (a skilled hand: 1 bit a day, 4 cp a month). **Huon** is written on Earth's tally at the depot as **bound to Savia Varreth by the forest custom** (13 Thaumast) and wears Ossek's clay chit saying so.
+
+- **Sophal** (~45, human trader 5, hireling from 22 Thaumast): hp 24, AC 8 (padded), bone scimitar 1d8. Good at: buying, packing and moving goods, reckoning water, the barrens W of Gulg, raiders' habits. Wants: paid work before Anabasis, and the name of whoever sold his route. Won't: work for any Gulg house. Paid 1 cp a day on retainer (30 cp a month, first month paid); goods at cost plus his tenth, on a tally she can read; stays in the city and stages her sets in the storeroom.
 
 ## Record
 
@@ -536,3 +539,28 @@ XP, session 8 (paid at its end), split three ways, +10% each:
 | Preserver: Invisibility cast unseen, twice (50 a spell level) | 200 |
 | Correction from session 7: PSPs in the fight paid at 1 each, the book is 10 (80 PSPs: 800, 80 paid) | 720 |
 | **Total** | **3,070**: 1,023⅓ a class, +10% = **1,126** each |
+
+**Session 9 (21–24 Thaumast, Sun Ascending).** Left the peace at the
+Split-Fig and jumped to Ketha's pool: Gulg was sending seven to look for its
+lost five. Took the bird's shape and carried the five headless judaga off in
+the pocket to a scree cleft in the Windbreak; Gulg's seven came, read bird
+feet, took the kirre's head and went home believing a bird-man took their
+dead. Hired Sophal, an idle caravan master, to buy and stage the walkers'
+water and food in a storeroom behind the Two Ropes for her to fetch by the
+Way; bought a sledge and two salt bricks. Gave Grelzen the salt for the king
+in the green and named her terms; learned the dream-root is Wheh-ti's own
+growing, three plants in a cleft by the seep. Planned the road. Then a
+better way: Grelzen gave her his memory of the Rain Steps on the Forest
+Ridge, and she jumped there, 230 miles, and back. Wheh-ti will ride the
+pocket home with Hroo-ka's finger bone, and the dream-root bed is Savia's
+when she's there. Grelzen sends the hunter Pahk first, to speak to the clans
+for her.
+
+XP, session 9 (paid at its end), split three ways, +10% each:
+
+| For | XP |
+|---|---|
+| Psionicist: PSPs against Gulg's search (65: the bird's shape, the pocket, carrying the five off), 10 each | 650 |
+| Psionicist: PSPs against the road's obstacle (60: the jump to the Rain Steps by Grelzen's memory), 10 each | 600 |
+| Preserver: Invisibility cast unseen, twice (50 a spell level) | 200 |
+| **Total** | **1,450**: 483⅓ a class, +10% = **532** each |

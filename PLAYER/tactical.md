@@ -36,6 +36,7 @@ as any change to the sheet that touches it (CLAUDE.md section 5).
 | Razorwing wing (Animal Affinity) | +3 | 2d4+7 (double on surprise) | 1 on a man-sized foe, 2 on a large one |
 | Razorwing bite | +3 | 1d4+7 | 1 |
 | Tembo (Metamorphosis): claws ×2, rear claws ×2, bite | +3 | 1d4+7 ×2, 1d6+7 ×2, 1d8+7 | 5; AC 0, MV 15; no level drain or missile dodging (body only) |
+| Aarakocra (Metamorphosis): bite | +3 | 1d2 | 1; AC 3, MV 6, fly 36 (C), ~9 mph; wing-hands on the ground only; no infravision; on the Ridge no height-sickness, cold to near freezing, wet feathers fly at half speed till dry (DRAFT) |
 
 - Bone weapons: on a hit for top damage, a 1 on d20 breaks them.
 - **Gith:** +4 to hit.
@@ -61,9 +62,9 @@ polymorph **10** · breath **15** · spell **12**.
 | **Flesh Armor** | 15 | 8, +4/round | skin armour by the roll: 9–10 AC 4, 11+ AC 3 (exact 15: AC 2); Dex adds (AC −1, −2); not with leather; spells allowed (DRAFT) |
 | **Heightened Senses** | 18 | 5, +1/round | sight and hearing ×3; foes' Hiding and Move Silently halved; track by scent; taste poison |
 | **Accelerate** | 16 | 10, +10/round | movement and attacks doubled, −2 initiative; spells and powers not sped up; after, rest as many rounds as used |
-| **Pocket Dimension** | 17 | 14, +3/turn | a 5-ft cube of space, weightless, its hatch (0 to 5 ft) floating by her within 10 yd; she reaches in, can't enter; contents fall out where the hatch is when it ends; air for a living thing ~15 min unless left ajar; exact 17: up to 10 ft a side; 20: what's put in is lost |
+| **Pocket Dimension** | 17 | 14, +3/turn | a 5-ft cube of space, weightless, its hatch (0 to 5 ft) floating by her within 10 yd; she reaches in, can't enter; contents fall out where the hatch is when it ends; air for a living thing ~15 min unless left ajar; exact 17: up to 10 ft a side; 20: what's put in is lost. Hatch anywhere within 10 yd, flush with a floor. Living things ride it through a teleport |
 | **Shadow Walk** | 19 | 9 (18 unseen) | shadow to shadow within 1,000 yd |
-| **Teleport** | Int +1 to −6 | 10 and up | herself to a known place, any distance |
+| **Teleport** | Int +1 to −6 | 10 and up | herself to a known place, any distance: 10 mi 40 PSP −2; 100 mi 50, −3 (16); 1,000 mi 60, −4 (15); exact score 20% off; a 1–2 disorients all who came (no action a round, then −2 initiative, power checks, attacks for 1d6 rounds); double PSP for one or two held people. A willing mind's clear memory over a mindlink can serve as the picture (DRAFT) |
 | **Contact** | Wis 17, adjusted | 3 / 8 / 13 / 18 by level, +1/round | opens a mind for telepathy |
 | **Mindlink** | 12 | +8/round | silent talk with a contacted mind |
 | **Telempathic Projection** | 15 | +4/round | shift contacted moods a step, 10-yd area |

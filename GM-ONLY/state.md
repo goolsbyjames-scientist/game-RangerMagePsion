@@ -1,27 +1,24 @@
-IN PLAY: session 9
 # State
 
 GM only. Short; overwritten at each session's end.
 
-**After session 8** (played 15 Dec 2026).
+**After session 9** (played 16 Dec 2026).
 
-- **Date and place:** 21 Thaumast, Sun Ascending, ~19:15, night, the Split-Fig camp (~7 mi SW of Ketha's pool, ~5 mi NNE of Gulg; WILD). At the cooking stone with Grelzen, Wheh-ti and Tsik; Zivlil invisible by the fire-pits; Pletaw + 8 hunters in the trees (unseen by her). Peace sworn.
-- **hp / PSPs / spells / water:** hp 29/29 · PSP 222/287 · spells held: 1st Shield, Sleep, Shield; 2nd Invisibility (one used) · casting set, 1 waterskin, food ~1 day. XP 15,767 each.
-- **Money:** 127 cp 8 bits good ceramic, 14 forged pieces (Ilenne's), 4 gp (Draji), 2 sp (Tyrian).
-- **Next session opens with:** Savia leaving the Split-Fig tonight (21 Th ~19:15), then five days to prepare; **dusk 26 Th at the Split-Fig: leave W on Tiila's road with Grelzen's walkers** (how many: Grelzen tells on the 26th). **M09 must be written in full before then** (the road; fights; the Gulg side first: judaga, Gulg's groves by night).
-- **The exceptional bow** (DRAFT ruling, check between sessions): check 11 (17 −4 hard +2 time −4 exceptional); fail useless; success shot +6, 1d6+8; 8 weeks of full days at home (6 with ~38 cp of Old Tamsin's best); spare-time ×4. ~3 days done; it waits in the clamps.
+- **Date and place:** 24 Thaumast, Sun Ascending, 09:20, the Varreth city house, her room (SAFE). A sandstorm over Nibenay and the region ~08:40–13:40 (open roll; under canopy hot wind and grit, sight ~30 yd). Savia just rested to full; still invisible (s9 18:26 cast).
+- **hp / PSPs / spells / water:** hp 29/29 · PSP 287/287 · spells 4/5 held: 1st Shield, Sleep, Shield; 2nd Invisibility (one used, can be studied back: 20 min) · casting set with weapons, 1 waterskin. XP 16,299 each (psionicist 5 at 16,500).
+- **Money:** 54 cp 9 bits good ceramic, an agate (~4 cp), 14 forged pieces (Ilenne's), 4 gp (Draji), 2 sp (Tyrian). Sophal's retainer runs from 22 Th (paid to ~21 Anabasis); the storeroom 3 cp a month.
+- **Next session opens with:** Savia full at 09:20; **Pahk waits under the Split-Fig from first light** for the first box ride (Savia: "mid-morning"). Her stated plan (s9, not yet declared in play): Metamorphosis to the aarakocra, Pahk in the pocket, teleport to the Rain Steps, follow and guard Pahk's descent from the air, see his landing place herself. **Ridge weather is rolled on arrival** (drizzle most mornings, DS-JOURNAL p.62). **M10 (outline) sits on Pahk's path: write it in full before play goes below the ladder rock.**
 - **What's moving:**
-  - **Gulg's seven judaga** reach **Ketha's pool 22 Th** on the lost band's trail (fixed). Tsik is gone, so they find only the five headless bodies past the ward-sign tree and Ketha. Their answer to Ketha and what they learn: roll when it matters (Ketha took a side; she knows Savia by sight, not her house).
-  - **Earth's festival templar**: filed the heads (done). **Ilenne**: poison not used before 30 Th. **Imra**: the ledger goes up 30 Th.
-  - **X1** tells Gulg's salt yards (d6 when it matters). Hadesh's silence noticed in Gulg ~10 Descending.
-  - **Losthome (M08)**: peace kept unless broken; Grelzen's walkers leave with her 26 Th; Zivlil stays and disapproves (the clan splits); Pletaw hates tall ones. Wheh-ti's "another fire" (telepathy teacher) stands.
-  - **Thornwell** staked Hroo-ka's head; the free camps don't know of the peace.
-  - **Saari** every five days (24 Th ~14:30 after the storm, 29 Th); Tiila's song: Savia walks it now. Dara wants Phum Chong.
-- **Board:** M02 offered; M08 done (peace); M09 the road (under way 26 Th). Add a third between sessions (a fight).
-- **Mix:** s1–s8 explore 0.42 / fight 0.18 / talk 0.40. **Show James at s9.** Fighting is well short: M09 must carry fights at full strength.
-- **Rulings to check (DRAFT):** exceptional bow (above); caster may end her own Invisibility (s8); Animal Affinity dropped on landing, no upkeep (s8); activating a power is the round's action, Accelerate doubles from the next (s7); Entangled foe +4 to hit (s7); earlier: Pocket Dimension contents vs Teleport weight; a willing mind's memory over mindlink as a Teleport picture (s9); power-check 20 felt as failure; knife under dagger proficiency; Planar Transposition details; Metamorphosis drop instant; Shadow Walk attack same round; Time Shift holds Accelerate; Adrenaline one roll per job; Animal Affinity flight; s3/s4.
-- **Fixed in s8:** the s7 PSP award was paid at 1 XP a PSP (80); the book is 10 (800): 720 more paid at s8's end.
-- **Standing order (James, s9)**: on a failed power check she tries again, paying again.
-- **M09 written s9**: leg 1 in full; **legs 2–5 stats and fight checks must be finished before play leaves the forest (dawn 28 Th)**. Fight check for 1b (the bait) goes in log.md before day 1.
-- s9 ~19:00 23 Th: Grelzen sends hunter **Pahk** (F2 hp 11, born below the Rain Steps) on the first box ride: Savia names the day. Pahk goes down to the clans, speaks for her, finds a lower place for the frail. The walk still set for dusk 26 Th unless Savia changes it. PSP 132 at 19:00.
-- s9 09:20 24 Th: Savia full (287), city house; sandstorm over the region ~08:40–13:40. Pahk under the Split-Fig from first light, waiting for the box.
+  - **The walk** is still set for dusk 26 Th at the Split-Fig (12 walkers); Tsik and Bru scout leg 1 and report at the Split-Fig at dusk 26 Th (~18:30–19:00). If the ferry works, Grelzen expects the hunters to ask why they walk. Play wins over M09.
+  - **The first set**: staged in the storeroom by dawn 25 Th; the sledge is there now.
+  - **Wheh-ti**: rides the pocket with a hunter once Savia names the day; shows Savia the dream-root cleft before she goes; the bed is Savia's when Wheh-ti is home. Zivlil doesn't know; Wheh-ti tells him herself after. Pletaw may want the bed.
+  - **Saari**: comes by the Varreth house ~14:30 24 Th after the storm; then 29 Th. Tiila's song: Savia walks (or flies) it now. Dara wants Phum Chong.
+  - **Gulg**: the search is over (the seven took the kirre's head; "a bird-man carried off the dead"). Gulg's quarrel is distantly with Ketha. **Inika's interest** (Arrek) pays off in M09's Three Sisters if the road is walked.
+  - **The Kilns**: a squatter boy saw a vulture become a woman with a sword (21/22 Th); the story is the Kilns' (near M02's Seventh Court).
+  - **Earth's festival templar** filed the heads. **Ilenne**: poison not used before 30 Th. **Imra**: the ledger goes up 30 Th. **X1** tells Gulg's salt yards (d6 when it matters); Hadesh's silence noticed in Gulg ~10 Descending. **Thornwell** staked Hroo-ka's head; the free camps don't know of the peace.
+- **The exceptional bow** (DRAFT, check between sessions): check 11; 8 weeks (6 with ~38 cp of Old Tamsin's best); ~3 days done; in the clamps.
+- **Board:** M02 offered; M09 under way (the road; may shrink to the ferry); **M10 outline: the Quiet Eaters** (sloths below the Rain Steps; fight).
+- **Mix:** s1–s9 explore 0.42 / fight 0.16 / talk 0.42 (shown to James at s9's end). Fighting well short: M10 and M09 carry fights at full strength. Next showing s12.
+- **Rulings to check (DRAFT):** aarakocra form on the Ridge (no height-sickness, cold to near freezing, wet feathers half speed; s9); mountain-sickness −1 attacks and strenuous checks (s9); a willing mind's memory over mindlink as a Teleport picture (s9); exceptional bow; caster may end her own Invisibility (s8); Animal Affinity dropped on landing (s8); activating a power is the round's action, Accelerate doubles from the next (s7); Entangled foe +4 (s7); Pocket Dimension contents vs Teleport weight; power-check 20 felt as failure; knife under dagger proficiency; Planar Transposition details; Metamorphosis drop instant; Shadow Walk attack same round; Time Shift holds Accelerate; Adrenaline one roll per job; Animal Affinity flight; s3/s4.
+- **Standing order (James, s9):** on a failed power check she tries again, paying again.
+- **M09**: leg 1 in full; legs 2–5 stats and fight checks before play leaves the forest (dawn 28 Th), if the road is still walked. Fight check for 1b goes in log.md before day 1.
