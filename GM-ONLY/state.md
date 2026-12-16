@@ -21,3 +21,4 @@ GM only. Short; overwritten at each session's end.
 - **Mix:** s1–s8 explore 0.42 / fight 0.18 / talk 0.40. **Show James at s9.** Fighting is well short: M09 must carry fights at full strength.
 - **Rulings to check (DRAFT):** exceptional bow (above); caster may end her own Invisibility (s8); Animal Affinity dropped on landing, no upkeep (s8); activating a power is the round's action, Accelerate doubles from the next (s7); Entangled foe +4 to hit (s7); earlier: Pocket Dimension contents vs Teleport weight; power-check 20 felt as failure; knife under dagger proficiency; Planar Transposition details; Metamorphosis drop instant; Shadow Walk attack same round; Time Shift holds Accelerate; Adrenaline one roll per job; Animal Affinity flight; s3/s4.
 - **Fixed in s8:** the s7 PSP award was paid at 1 XP a PSP (80); the book is 10 (800): 720 more paid at s8's end.
+- **Standing order (James, s9)**: on a failed power check she tries again, paying again.
