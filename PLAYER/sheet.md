@@ -550,7 +550,7 @@ water and food in a storeroom behind the Two Ropes for her to fetch by the
 Way; bought a sledge and two salt bricks. Gave Grelzen the salt for the king
 in the green and named her terms; learned the dream-root is Wheh-ti's own
 growing, three plants in a cleft by the seep. Planned the road. Then a
-better way: Grelzen gave her his memory of the Rain Steps on the Forest
+better way: Grelzen gave her her own memory of the Rain Steps on the Forest
 Ridge, and she jumped there, 230 miles, and back. Wheh-ti will ride the
 pocket home with Hroo-ka's finger bone, and the dream-root bed is Savia's
 when she's there. Grelzen sends the hunter Pahk first, to speak to the clans

@@ -9,7 +9,8 @@ A template update never touches this file.
 - **Home city:** Nibenay. The player's guide to it: `PLAYER/nibenay.md`.
   The GM's maps: `GM-ONLY/maps/MAPS.md`. Its supplement:
   `GM-ONLY/supplements/Nibenay/` (start at `PLAY.md`).
-- **Other setting files:** none.
+- **Other setting files:** `GM-ONLY/forest-ridge.md`: the Forest Ridge
+  below the Rain Steps (s9), lean; grown from play.
 
 ## This game's own GM instructions
 
