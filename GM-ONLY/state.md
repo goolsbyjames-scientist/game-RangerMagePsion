@@ -23,3 +23,4 @@ GM only. Short; overwritten at each session's end.
 - **Fixed in s8:** the s7 PSP award was paid at 1 XP a PSP (80); the book is 10 (800): 720 more paid at s8's end.
 - **Standing order (James, s9)**: on a failed power check she tries again, paying again.
 - **M09 written s9**: leg 1 in full; **legs 2–5 stats and fight checks must be finished before play leaves the forest (dawn 28 Th)**. Fight check for 1b (the bait) goes in log.md before day 1.
+- s9 ~19:00 23 Th: Grelzen sends hunter **Pahk** (F2 hp 11, born below the Rain Steps) on the first box ride: Savia names the day. Pahk goes down to the clans, speaks for her, finds a lower place for the frail. The walk still set for dusk 26 Th unless Savia changes it. PSP 132 at 19:00.
