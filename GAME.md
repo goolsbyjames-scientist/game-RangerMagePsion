@@ -27,3 +27,6 @@ Anything written here wins over CLAUDE.md.
   on the GM's knowledge. The fight check notes, for each foe, what it knows
   of her and how it learned it. A foe that can't know where she is doesn't
   aim there, guard there or plan for her.
+- **Dice in montages** (James, s10). In a montage the GM rolls James's
+  checks openly with `python3` and shows each number; in a scene James
+  rolls his own.
