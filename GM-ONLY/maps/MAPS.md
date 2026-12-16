@@ -53,3 +53,5 @@ coordinates, and the module code).
   miles. Seep from the mountain wall; ravine N to S.
 - **M04** Red Furrow: about (-12.9, +0.6) mi on `nibenay-region-day.png`,
   ~1 mi NE of the depot (RG09); the den ~0.6 mi N into the forest (the render puts the forest N of the estates; fixed s1). Player maps: `PLAYER/maps/red-furrow.jpg`, `forest-edge.jpg`.
+- **M08** the Split-Fig: about (-23.4, -7.0) mi on `nibenay-region-five-day.png` (px 733, 1447), ~5 mi NNE of Gulg (~(-26.3,-11.6)); Losthome's range ~(-27.5,-5.5) up the Windbreak's E slopes (corrected s9).
+- **M09** leg 1 (s9): the strip of forest between Gulg's groves and the Windbreak's badland foot (E −28 to −29); the Hanging Wood ~(-28.4,-11.8), ~2 mi W of the Mopti Wall; the Broken Trunk ~(-28.0,-16.8) (px 641, 1643) where the forest ends on the Verdant Belt; Orrash's spring 200 yd S of it. Legs 2–5 WNW off the render (M07 route).
