@@ -2,7 +2,7 @@
 
 Worked out at the Two Ropes from Tiila's song, Grelzen and Tsik's word on
 the first leg, and Ketha's word on the spring. Nothing here is newer than
-those. A day of storm is held in reserve on every leg (James).
+those. A day is held in reserve on every leg for a delay in my getting through the Way (James). Storms are met with resupply during them.
 
 ## Who and what we drink and eat
 
@@ -17,7 +17,7 @@ those. A day of storm is held in reserve on every leg (James).
 
 ## The itinerary
 
-Day 1 is the dawn after we leave. Dates are base, then with the storm day.
+Day 1 is the dawn after we leave. Dates are base, then with the reserve day.
 
 | Leg | Days | Arrive (base / reserve) | Water on it |
 |---|---|---|---|
@@ -29,7 +29,8 @@ Day 1 is the dawn after we leave. Dates are base, then with the storm day.
 | 5. The green that drips | 2 + 1 | **24 / 29 Anabasis** | it drips |
 
 **Total: 28 days, 33 with the reserve.** Anabasis ends on the 30th; then
-High Sun: Hoard, 130°. The reserve uses up all but one day of the margin.
+High Sun: Hoard, 130°. The reserve uses up all but one day of the margin;
+a long storm on top of it puts the climb into High Sun.
 
 ## Stops and their rules
 
@@ -108,4 +109,12 @@ from the metal: a Draji gold piece changes back for about 100 cp.
 At each dawn on open ground: about 1 in 4 brings blowing sand or worse;
 1 in 20 is a storm of **1 to 6 days** in open desert, or flash floods in
 Sun Ascending. Over the ~13 open days of legs 2 and 3, that's close to even
-odds of at least one long storm. One day per leg may not cover it.
+odds of at least one long storm. Water isn't the danger: I go through the Way
+during it. The calendar is.
+
+**Storm shelter (option):** the shelter lives in the storeroom and comes
+through the Way only when a storm pins us, so nobody carries it. Tall tents
+don't stand in a driving storm; wastes folk get low: hide sheets staked flat
+over a scraped hollow in a rock's lee. A low storm-fly for thirteen small and
+one tall, with room at one end for the hatch: large-tent class, ~25 cp, ~20
+lb (PHB). A pavilion (100 cp, 50 lb) holds more but stands tall.
