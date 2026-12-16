@@ -5,7 +5,7 @@ GM only. Short; overwritten at each session's end.
 
 **After session 8** (played 15 Dec 2026).
 
-- **Date and place:** 21 Thaumast, Sun Ascending, ~19:15, night, the Split-Fig camp (~16 mi W of Ketha's pool, deep Crescent Forest; WILD). At the cooking stone with Grelzen, Wheh-ti and Tsik; Zivlil invisible by the fire-pits; Pletaw + 8 hunters in the trees (unseen by her). Peace sworn.
+- **Date and place:** 21 Thaumast, Sun Ascending, ~19:15, night, the Split-Fig camp (~7 mi SW of Ketha's pool, ~5 mi NNE of Gulg; WILD). At the cooking stone with Grelzen, Wheh-ti and Tsik; Zivlil invisible by the fire-pits; Pletaw + 8 hunters in the trees (unseen by her). Peace sworn.
 - **hp / PSPs / spells / water:** hp 29/29 · PSP 222/287 · spells held: 1st Shield, Sleep, Shield; 2nd Invisibility (one used) · casting set, 1 waterskin, food ~1 day. XP 15,767 each.
 - **Money:** 127 cp 8 bits good ceramic, 14 forged pieces (Ilenne's), 4 gp (Draji), 2 sp (Tyrian).
 - **Next session opens with:** Savia leaving the Split-Fig tonight (21 Th ~19:15), then five days to prepare; **dusk 26 Th at the Split-Fig: leave W on Tiila's road with Grelzen's walkers** (how many: Grelzen tells on the 26th). **M09 must be written in full before then** (the road; fights; the Gulg side first: judaga, Gulg's groves by night).
