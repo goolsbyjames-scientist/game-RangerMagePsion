@@ -692,3 +692,8 @@ play wins.
 - **24 Th weather (open, seed 1797450976)**: d20 **18: sandstorm**, 2d6 = 1+4 = **5 h**, starting d6 3 h after dawn: **~08:40–13:40** over Nibenay and its region (the Split-Fig included; under canopy: hot wind, grit, sight ~30 yd among the trunks; open ground the full storm: sight 50 yd, ⅔ speed, Survival each hour or lost). The Ridge's weather is its own: rolled on arrival there.
 - **Saari, 24 Th (fixed)**: her five-day round; she waits out the storm and comes by the Varreth house ~14:30.
 - **Forest Ridge setting (s9 end, OOC with James)**: lean slice built in GM-ONLY/forest-ridge.md (canon frame + the Drip-Fern clan below the Rain Steps); a Forest Ridge supplement may be commissioned later if Savia keeps returning; this file and play win over it. **GM correction**: Grelzen is female (world.md since s8); the s9 narration called her he/his in the last scenes; fixed in the files.
+
+## Session 10 (24 Thaumast, Sun Ascending)
+
+- **~08:45, 24 Th, the Split-Fig (fixed)**: nine large bats (3-ft bodies, 5–6-ft wings, carnivores) driven out by the sandstorm's first gusts from a roost the storm broke somewhere N came flapping through the canopy, confused in daylight, and went for the dark split of the dead hardwood inside the strangler fig. Pahk knocked two down with his throwing stick for road meat; **seven roost in the hollow** (~20–30 ft up, the split faces the seep). Pahk is skinning them on the cooking stone.
+- **~09:40, 24 Th**: Savia teleported in (invisible), by the cold fire-pits under the fig.
