@@ -1,0 +1,352 @@
+{
+ "mapkit": 2,
+ "meta": {
+  "name": "west-to-gulg", "view": "gm", "title": "Nibenay to Gulg: the forest's south end",
+  "subtitle": "As Savia knows it on 21 Thaumast. Distances from her walks and road talk; edges are rough.",
+  "units": "mi", "world_size": [45.5, 20.5], "ppu": 38.0, "image_px": [1729, 779], "north_deg": 0.0,
+  "grid": null, "seed": 1, "origin": "top-left; +x right, +y down",
+  "sheet": {"map_offset_px": [26, 26], "panel_px": 360},
+  "fog": {"soft": 0.25, "soft_px": 9.3, "color": "#3B3026"},
+  "files": {
+   "layout": "west-to-gulg-layout.png", "gm": "west-to-gulg-gm.png",
+   "gm-preview": "west-to-gulg-gm-preview.jpg", "player-all": "west-to-gulg-player-all.png",
+   "player-all-preview": "west-to-gulg-player-all-preview.jpg"
+  }
+ },
+ "layers": {
+  "ground": 0, "underlay": 5, "zone": 20, "floor": 20, "terrain": 20, "water": 20, "island": 20,
+  "vegetation": 20, "road_edge": 38, "road": 40, "plaza": 42, "bridge": 44, "block": 48,
+  "building": 50, "furniture": 54, "detail": 55, "grid": 58, "wall": 60, "gate": 61, "door": 62,
+  "tree": 66, "outline": 80, "anno": 85, "marker": 90, "label": 100
+ },
+ "groups": {},
+ "features": [
+  {
+   "id": "ground-1", "name": null, "kind": "ground", "layer": "ground", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[0.0, 0.0], [45.5, 0.0], [45.5, 20.5], [0.0, 20.5]],
+    "px": [[0.0, 0.0], [1729.0, 0.0], [1729.0, 779.0], [0.0, 779.0]]
+   },
+   "props": {"material": "sand"}
+  },
+  {
+   "id": "zone-1", "name": "Verdant Belt", "kind": "zone", "layer": "zone", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [
+     [24.7, 10.0], [24.2, 9.0], [24.9, 8.3], [24.6, 7.55], [25.5, 6.95], [26.8, 6.8], [27.8, 6.5],
+     [28.5, 6.3], [29.0, 5.55], [29.8, 5.5], [30.5, 4.75], [31.2, 4.8], [32.5, 5.2], [37.0, 4.9],
+     [38.6, 4.1], [38.8, 2.0], [39.0, 0.0], [45.5, 0.0], [45.5, 20.5], [20.0, 20.5], [21.0, 15.5],
+     [23.0, 12.5]
+    ],
+    "px": [
+     [938.6, 380.0], [919.6, 342.0], [946.2, 315.4], [934.8, 286.9], [969.0, 264.1],
+     [1018.4, 258.4], [1056.4, 247.0], [1083.0, 239.4], [1102.0, 210.9], [1132.4, 209.0],
+     [1159.0, 180.5], [1185.6, 182.4], [1235.0, 197.6], [1406.0, 186.2], [1466.8, 155.8],
+     [1474.4, 76.0], [1482.0, 0.0], [1729.0, 0.0], [1729.0, 779.0], [760.0, 779.0], [798.0, 589.0],
+     [874.0, 475.0]
+    ]
+   },
+   "props": {"material": "grass"}
+  },
+  {
+   "id": "forest-1", "name": "Crescent Forest", "kind": "forest", "layer": "vegetation",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [
+     [0.0, 0.0], [39.0, 0.0], [38.8, 2.0], [38.6, 4.1], [37.0, 4.9], [32.5, 5.2], [31.2, 4.8],
+     [30.5, 4.75], [29.8, 5.5], [29.0, 5.55], [28.5, 6.3], [27.8, 6.5], [26.8, 6.8], [25.5, 6.95],
+     [24.6, 7.55], [24.9, 8.3], [24.2, 9.0], [24.7, 10.0], [23.0, 12.5], [21.0, 15.5], [20.0, 20.5],
+     [0.0, 20.5]
+    ],
+    "px": [
+     [0.0, 0.0], [1482.0, 0.0], [1474.4, 76.0], [1466.8, 155.8], [1406.0, 186.2], [1235.0, 197.6],
+     [1185.6, 182.4], [1159.0, 180.5], [1132.4, 209.0], [1102.0, 210.9], [1083.0, 239.4],
+     [1056.4, 247.0], [1018.4, 258.4], [969.0, 264.1], [934.8, 286.9], [946.2, 315.4],
+     [919.6, 342.0], [938.6, 380.0], [874.0, 475.0], [798.0, 589.0], [760.0, 779.0], [0.0, 779.0]
+    ]
+   }
+  },
+  {
+   "id": "zone-2", "name": "disputed strip", "kind": "zone", "layer": "zone", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[24.4, 9.2], [26.8, 8.8], [29.7, 8.0], [31.4, 10.0], [28.5, 14.0], [23.5, 12.5]],
+    "px": [
+     [927.2, 349.6], [1018.4, 334.4], [1128.6, 304.0], [1193.2, 380.0], [1083.0, 532.0],
+     [893.0, 475.0]
+    ]
+   },
+   "props": {"material": "#c9a27a"}
+  },
+  {
+   "id": "zone-3", "name": "Nibenay", "kind": "zone", "layer": "zone", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[41.3, 3.5], [45.5, 3.5], [45.5, 9.9], [41.6, 9.9]],
+    "px": [[1569.4, 133.0], [1729.0, 133.0], [1729.0, 376.2], [1580.8, 376.2]]
+   },
+   "props": {"material": "#b9a48c"}
+  },
+  {
+   "id": "road-1", "name": "the Belt road", "kind": "road", "layer": "road", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [
+     [41.4, 6.7], [38.0, 5.5], [34.0, 4.5], [32.5, 4.3], [31.2, 4.5], [30.6, 5.5], [30.0, 5.8],
+     [29.3, 6.25], [28.6, 6.9], [26.8, 8.2], [24.4, 10.0], [21.0, 13.5], [17.5, 16.3], [15.2, 17.6]
+    ],
+    "px": [
+     [1573.2, 254.6], [1444.0, 209.0], [1292.0, 171.0], [1235.0, 163.4], [1185.6, 171.0],
+     [1162.8, 209.0], [1140.0, 220.4], [1113.4, 237.5], [1086.8, 262.2], [1018.4, 311.6],
+     [927.2, 380.0], [798.0, 513.0], [665.0, 619.4], [577.6, 668.8]
+    ],
+    "width": 0.12, "width_px": 4.6
+   },
+   "props": {"material": "road"}
+  },
+  {
+   "id": "road-2", "name": "the Phum Chong trail", "kind": "road", "layer": "road", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [[41.4, 6.7], [39.2, 7.7], [37.0, 8.6], [34.85, 8.4], [33.05, 9.2]],
+    "px": [[1573.2, 254.6], [1489.6, 292.6], [1406.0, 326.8], [1324.3, 319.2], [1255.9, 349.6]],
+    "width": 0.08, "width_px": 3.0
+   },
+   "props": {"material": "road"}
+  },
+  {
+   "id": "road-3", "name": "the depot spur", "kind": "road", "layer": "road", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [[34.85, 8.4], [33.2, 7.65], [31.5, 7.1], [29.8, 6.8], [28.35, 6.55]],
+    "px": [[1324.3, 319.2], [1261.6, 290.7], [1197.0, 269.8], [1132.4, 258.4], [1077.3, 248.9]],
+    "width": 0.08, "width_px": 3.0
+   },
+   "props": {"material": "road"}
+  },
+  {
+   "id": "road-4", "name": "old haul road", "kind": "road", "layer": "road", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [[20.5, 7.25], [24.0, 7.2], [26.4, 7.05]],
+    "px": [[779.0, 275.5], [912.0, 273.6], [1003.2, 267.9]],
+    "width": 0.06, "width_px": 2.3
+   },
+   "props": {"material": "road"}
+  },
+  {
+   "id": "marker-the-west-gate", "name": "The West Gate", "kind": "marker", "layer": "marker",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[41.4, 6.7]], "px": [[1573.2, 254.6]]},
+   "props": {"number": 1}
+  },
+  {
+   "id": "marker-chamkar-varreth-home", "name": "Chamkar Varreth: home", "kind": "marker",
+   "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[30.2, 5.1]], "px": [[1147.6, 193.8]]},
+   "props": {"number": 2}
+  },
+  {
+   "id": "marker-red-furrow-house-khem", "name": "Red Furrow (House Khem)", "kind": "marker",
+   "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[29.1, 5.9]], "px": [[1105.8, 224.2]]},
+   "props": {"number": 3}
+  },
+  {
+   "id": "marker-forest-edge-depot-earths-timber-a-fire-p",
+   "name": "Forest-edge depot (Earth's timber, a Fire post): where the kirre broke out",
+   "kind": "marker", "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[28.35, 6.55]], "px": [[1077.3, 248.9]]},
+   "props": {"number": 4}
+  },
+  {
+   "id": "marker-teshs-rest", "name": "Tesh's Rest", "kind": "marker", "layer": "marker",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[31.5, 7.1]], "px": [[1197.0, 269.8]]},
+   "props": {"number": 5}
+  },
+  {
+   "id": "marker-chamkar-loeu-house-chhay", "name": "Chamkar Loeu (House Chhay)", "kind": "marker",
+   "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[34.85, 8.4]], "px": [[1324.3, 319.2]]},
+   "props": {"number": 6}
+  },
+  {
+   "id": "marker-phum-chong-last-walled-nibenese-village",
+   "name": "Phum Chong: last walled Nibenese village toward Gulg", "kind": "marker",
+   "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[33.05, 9.2]], "px": [[1255.9, 349.6]]},
+   "props": {"number": 7}
+  },
+  {
+   "id": "marker-thornwell-free-camp-the-last-nibenese-ha",
+   "name": "Thornwell free camp: the last Nibenese hands in the forest", "kind": "marker",
+   "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[27.0, 6.25]], "px": [[1026.0, 237.5]]},
+   "props": {"number": 8}
+  },
+  {
+   "id": "marker-rootfall-ravine-khelvashs-company", "name": "Rootfall Ravine (Khelvash's company)",
+   "kind": "marker", "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[28.35, 2.45]], "px": [[1077.3, 93.1]]},
+   "props": {"number": 9}
+  },
+  {
+   "id": "marker-the-old-exchange-hadesh-drowned-12-th",
+   "name": "The old exchange (Hadesh drowned, 12 Th)", "kind": "marker", "layer": "marker",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[24.0, 7.0]], "px": [[912.0, 266.0]]},
+   "props": {"number": 10}
+  },
+  {
+   "id": "marker-rock-spur-hroo-kas-band-killed-12-th-tho",
+   "name": "Rock spur: Hroo-ka's band killed (12 Th); Thornwell's stakes", "kind": "marker",
+   "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[24.0, 6.0]], "px": [[912.0, 228.0]]},
+   "props": {"number": 11}
+  },
+  {
+   "id": "marker-kethas-pool-the-kirres-grave-five-judaga",
+   "name": "Ketha's pool (the kirre's grave; five judaga dead, 14 Th)", "kind": "marker",
+   "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[22.0, 7.75]], "px": [[836.0, 294.5]]},
+   "props": {"number": 12}
+  },
+  {
+   "id": "marker-the-split-fig-peace-sworn-21-th-the-road",
+   "name": "The Split-Fig (peace sworn 21 Th; the road leaves here 26 Th)", "kind": "marker",
+   "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[6.0, 7.75]], "px": [[228.0, 294.5]]},
+   "props": {"number": 13}
+  },
+  {
+   "id": "marker-gulg", "name": "GULG", "kind": "marker", "layer": "marker", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[15.2, 17.6]], "px": [[577.6, 668.8]]},
+   "props": {"number": 14}
+  },
+  {
+   "id": "label-1", "name": "NIBENAY", "kind": "label", "layer": "label", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[43.4, 5.9]], "px": [[1649.2, 224.2]]},
+   "props": {"text": "NIBENAY", "angle": 0.0, "style": "title"}
+  },
+  {
+   "id": "label-2", "name": "CRESCENT FOREST", "kind": "label", "layer": "label", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[15.0, 1.9]], "px": [[570.0, 72.2]]},
+   "props": {"text": "CRESCENT FOREST", "angle": 0.0, "style": "title"}
+  },
+  {
+   "id": "label-3", "name": "the Windbreak: the mountain wall, north", "kind": "label",
+   "layer": "label", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[29.0, 0.5]], "px": [[1102.0, 19.0]]},
+   "props": {"text": "the Windbreak: the mountain wall, north", "angle": 0.0, "style": "normal"}
+  },
+  {
+   "id": "label-4", "name": "the Verdant Belt", "kind": "label", "layer": "label", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[36.0, 12.5]], "px": [[1368.0, 475.0]]},
+   "props": {"text": "the Verdant Belt", "angle": 0.0, "style": "normal"}
+  },
+  {
+   "id": "label-5", "name": "disputed strip (both cities claim it)", "kind": "label",
+   "layer": "label", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[27.5, 11.5]], "px": [[1045.0, 437.0]]},
+   "props": {"text": "disputed strip (both cities claim it)", "angle": 0.0, "style": "normal"}
+  },
+  {
+   "id": "label-6", "name": "GULG'S SIDE: the oba's hunting ground", "kind": "label",
+   "layer": "label", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[14.0, 11.0]], "px": [[532.0, 418.0]]},
+   "props": {"text": "GULG'S SIDE: the oba's hunting ground", "angle": 0.0, "style": "title"}
+  },
+  {
+   "id": "label-7", "name": "Nibenay's reach ends about here", "kind": "label", "layer": "label",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[27.0, 4.3]], "px": [[1026.0, 163.4]]},
+   "props": {"text": "Nibenay's reach ends about here", "angle": 0.0, "style": "normal"}
+  },
+  {
+   "id": "label-8", "name": "West Gate to home ~13 mi", "kind": "label", "layer": "label",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[36.0, 3.9]], "px": [[1368.0, 148.2]]},
+   "props": {"text": "West Gate to home ~13 mi", "angle": 0.0, "style": "normal"}
+  },
+  {
+   "id": "label-9", "name": "home to depot ~2.5 mi", "kind": "label", "layer": "label",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[31.4, 6.2]], "px": [[1193.2, 235.6]]},
+   "props": {"text": "home to depot ~2.5 mi", "angle": 0.0, "style": "normal"}
+  },
+  {
+   "id": "label-10", "name": "depot to exchange ~4.5 mi", "kind": "label", "layer": "label",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[26.0, 5.3]], "px": [[988.0, 201.4]]},
+   "props": {"text": "depot to exchange ~4.5 mi", "angle": 0.0, "style": "normal"}
+  },
+  {
+   "id": "label-11", "name": "exchange to pool ~2 mi", "kind": "label", "layer": "label",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[21.8, 6.6]], "px": [[828.4, 250.8]]},
+   "props": {"text": "exchange to pool ~2 mi", "angle": 0.0, "style": "normal"}
+  },
+  {
+   "id": "label-12", "name": "pool to the Split-Fig ~16 mi, deep wood", "kind": "label",
+   "layer": "label", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[14.0, 7.0]], "px": [[532.0, 266.0]]},
+   "props": {"text": "pool to the Split-Fig ~16 mi, deep wood", "angle": 0.0, "style": "normal"}
+  },
+  {
+   "id": "label-13", "name": "Gulg: ~29 mi WSW of the palace, ~12 mi from the pool",
+   "kind": "label", "layer": "label", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[15.0, 19.4]], "px": [[570.0, 737.2]]},
+   "props": {
+    "text": "Gulg: ~29 mi WSW of the palace, ~12 mi from the pool", "angle": 0.0, "style": "normal"
+   }
+  },
+  {
+   "id": "label-14", "name": "Tsik: 'the others, a day west'", "kind": "label", "layer": "label",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[3.0, 5.3]], "px": [[114.0, 201.4]]},
+   "props": {"text": "Tsik: 'the others, a day west'", "angle": 0.0, "style": "normal"}
+  },
+  {
+   "id": "arrow-1", "name": null, "kind": "arrow", "layer": "anno", "group": null, "gm_only": false,
+   "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [[5.4, 7.1], [0.4, 7.1]],
+    "px": [[205.2, 269.8], [15.2, 269.8]]
+   }
+  },
+  {
+   "id": "label-15", "name": "Tiila's road: SW, past Gulg's groves on their west", "kind": "label",
+   "layer": "label", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[6.5, 15.5]], "px": [[247.0, 589.0]]},
+   "props": {
+    "text": "Tiila's road: SW, past Gulg's groves on their west", "angle": 0.0, "style": "normal"
+   }
+  },
+  {
+   "id": "arrow-2", "name": null, "kind": "arrow", "layer": "anno", "group": null, "gm_only": false,
+   "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [[5.7, 8.7], [2.5, 19.0]],
+    "px": [[216.6, 330.6], [95.0, 722.0]]
+   }
+  }
+ ]
+}
