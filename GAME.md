@@ -30,3 +30,6 @@ Anything written here wins over CLAUDE.md.
 - **Dice in montages** (James, s10). In a montage the GM rolls James's
   checks openly with `python3` and shows each number; in a scene James
   rolls his own.
+- **Fight maps** (James, s10). Every fight gets a map: draw it with
+  `maps/mapkit.py` to `PLAYER/maps/` when the fight starts and each round
+  positions change, send it, and give its GitHub link.
