@@ -1,0 +1,227 @@
+{
+ "mapkit": 2,
+ "meta": {
+  "name": "trunk-r3", "view": "gm", "title": "The Broken Trunk at sunrise: start of round 3",
+  "subtitle": "05:44, 28 Thaumast. 10-ft grid, north up. Triangles: hunting wasps. Rings: calmed wasps. Stars: you and yours. Dots: hunters in the trees.",
+  "units": "ft", "world_size": [240.0, 170.0], "ppu": 6.0, "image_px": [1440, 1020],
+  "north_deg": 0.0, "grid": 10, "seed": 1, "origin": "top-left; +x right, +y down",
+  "sheet": {"map_offset_px": [26, 26], "panel_px": 420},
+  "fog": {"soft": 2.04, "soft_px": 12.2, "color": "#3B3026"},
+  "files": {
+   "layout": "trunk-r3-layout.png", "gm": "trunk-r3-gm.png",
+   "gm-preview": "trunk-r3-gm-preview.jpg", "player-all": "trunk-r3-player-all.png",
+   "player-all-preview": "trunk-r3-player-all-preview.jpg"
+  }
+ },
+ "layers": {
+  "ground": 0, "underlay": 5, "zone": 20, "floor": 20, "terrain": 20, "water": 20, "island": 20,
+  "vegetation": 20, "road_edge": 38, "road": 40, "plaza": 42, "bridge": 44, "block": 48,
+  "building": 50, "furniture": 54, "detail": 55, "grid": 58, "wall": 60, "gate": 61, "door": 62,
+  "tree": 66, "outline": 80, "anno": 85, "marker": 90, "label": 100
+ },
+ "groups": {},
+ "features": [
+  {
+   "id": "ground-1", "name": null, "kind": "ground", "layer": "ground", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[0.0, 0.0], [240.0, 0.0], [240.0, 170.0], [0.0, 170.0]],
+    "px": [[0.0, 0.0], [1440.0, 0.0], [1440.0, 1020.0], [0.0, 1020.0]]
+   },
+   "props": {"material": "grass"}
+  },
+  {
+   "id": "zone-1", "name": "the Verdant Belt: open grass and scrub", "kind": "zone",
+   "layer": "zone", "group": null, "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[185.0, 0.0], [240.0, 0.0], [240.0, 170.0], [185.0, 170.0]],
+    "px": [[1110.0, 0.0], [1440.0, 0.0], [1440.0, 1020.0], [1110.0, 1020.0]]
+   },
+   "props": {"material": "#b9ad78"}
+  },
+  {
+   "id": "forest-1", "name": null, "kind": "forest", "layer": "vegetation", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[0.0, 0.0], [185.0, 0.0], [185.0, 170.0], [0.0, 170.0]],
+    "px": [[0.0, 0.0], [1110.0, 0.0], [1110.0, 1020.0], [0.0, 1020.0]]
+   }
+  },
+  {
+   "id": "zone-2", "name": "the Broken Trunk (split agafari giant)", "kind": "zone",
+   "layer": "zone", "group": null, "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[158.0, 72.0], [182.0, 72.0], [182.0, 98.0], [158.0, 98.0]],
+    "px": [[948.0, 432.0], [1092.0, 432.0], [1092.0, 588.0], [948.0, 588.0]]
+   },
+   "props": {"material": "#8b8578"}
+  },
+  {
+   "id": "zone-3", "name": "the dry hollow at its foot", "kind": "zone", "layer": "zone",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[165.0, 80.0], [175.0, 80.0], [175.0, 90.0], [165.0, 90.0]],
+    "px": [[990.0, 480.0], [1050.0, 480.0], [1050.0, 540.0], [990.0, 540.0]]
+   },
+   "props": {"material": "#3e352c"}
+  },
+  {
+   "id": "zone-4", "name": "the fig (fork 15 ft up)", "kind": "zone", "layer": "zone",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polygon",
+    "world": [[98.0, 73.0], [122.0, 73.0], [122.0, 97.0], [98.0, 97.0]],
+    "px": [[588.0, 438.0], [732.0, 438.0], [732.0, 582.0], [588.0, 582.0]]
+   },
+   "props": {"material": "#3f6a34"}
+  },
+  {
+   "id": "road-1", "name": "path to the spring, 200 yd S", "kind": "road", "layer": "road",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {
+    "type": "polyline",
+    "world": [[112.0, 170.0], [113.0, 130.0], [110.0, 98.0]],
+    "px": [[672.0, 1020.0], [678.0, 780.0], [660.0, 588.0]],
+    "width": 3.0, "width_px": 18.0
+   },
+   "props": {"material": "road"}
+  },
+  {
+   "id": "marker-broken-trunk-hollow-at-its-foot", "name": "Broken Trunk (hollow at its foot)",
+   "kind": "marker", "layer": "marker", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[170.0, 103.0]], "px": [[1020.0, 618.0]]},
+   "props": {"number": 1}
+  },
+  {
+   "id": "marker-the-fig", "name": "the fig", "kind": "marker", "layer": "marker", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[97.0, 101.0]], "px": [[582.0, 606.0]]},
+   "props": {"number": 2}
+  },
+  {
+   "id": "marker-the-belt-open", "name": "the Belt: open", "kind": "marker", "layer": "marker",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[212.0, 12.0]], "px": [[1272.0, 72.0]]},
+   "props": {"number": 3}
+  },
+  {
+   "id": "point-1", "name": "Savia 17/29", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[110.0, 93.0]], "px": [[660.0, 558.0]]},
+   "props": {"symbol": "star"}
+  },
+  {
+   "id": "point-2", "name": "Fork: Grelzen 21 holding Peru 3", "kind": "point", "layer": "anno",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[110.0, 80.0]], "px": [[660.0, 480.0]]},
+   "props": {"symbol": "star"}
+  },
+  {
+   "id": "point-3", "name": "Tsik, dead", "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[110.0, 25.0]], "px": [[660.0, 150.0]]},
+   "props": {"symbol": "cross"}
+  },
+  {
+   "id": "point-4", "name": "Hunter, down under a thornbush (dying)", "kind": "point",
+   "layer": "anno", "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[24.0, 98.0]], "px": [[144.0, 588.0]]},
+   "props": {"symbol": "star"}
+  },
+  {
+   "id": "point-5", "name": null, "kind": "point", "layer": "anno", "group": null, "gm_only": false,
+   "secret": false,
+   "geometry": {"type": "point", "world": [[80.0, 45.0]], "px": [[480.0, 270.0]]},
+   "props": {"symbol": "dot"}
+  },
+  {
+   "id": "point-6", "name": null, "kind": "point", "layer": "anno", "group": null, "gm_only": false,
+   "secret": false,
+   "geometry": {"type": "point", "world": [[55.0, 110.0]], "px": [[330.0, 660.0]]},
+   "props": {"symbol": "dot"}
+  },
+  {
+   "id": "point-7", "name": null, "kind": "point", "layer": "anno", "group": null, "gm_only": false,
+   "secret": false,
+   "geometry": {"type": "point", "world": [[45.0, 60.0]], "px": [[270.0, 360.0]]},
+   "props": {"symbol": "dot"}
+  },
+  {
+   "id": "point-8", "name": null, "kind": "point", "layer": "anno", "group": null, "gm_only": false,
+   "secret": false,
+   "geometry": {"type": "point", "world": [[145.0, 40.0]], "px": [[870.0, 240.0]]},
+   "props": {"symbol": "dot"}
+  },
+  {
+   "id": "point-9", "name": null, "kind": "point", "layer": "anno", "group": null, "gm_only": false,
+   "secret": false,
+   "geometry": {"type": "point", "world": [[80.0, 140.0]], "px": [[480.0, 840.0]]},
+   "props": {"symbol": "dot"}
+  },
+  {
+   "id": "point-10", "name": null, "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[102.0, 99.0]], "px": [[612.0, 594.0]]},
+   "props": {"symbol": "triangle"}
+  },
+  {
+   "id": "point-11", "name": null, "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[126.0, 70.0]], "px": [[756.0, 420.0]]},
+   "props": {"symbol": "ring"}
+  },
+  {
+   "id": "point-12", "name": null, "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[95.0, 70.0]], "px": [[570.0, 420.0]]},
+   "props": {"symbol": "ring"}
+  },
+  {
+   "id": "point-13", "name": null, "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[130.0, 60.0]], "px": [[780.0, 360.0]]},
+   "props": {"symbol": "ring"}
+  },
+  {
+   "id": "point-14", "name": null, "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[90.0, 58.0]], "px": [[540.0, 348.0]]},
+   "props": {"symbol": "ring"}
+  },
+  {
+   "id": "point-15", "name": null, "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[100.0, 72.0]], "px": [[600.0, 432.0]]},
+   "props": {"symbol": "ring"}
+  },
+  {
+   "id": "point-16", "name": null, "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[122.0, 88.0]], "px": [[732.0, 528.0]]},
+   "props": {"symbol": "ring"}
+  },
+  {
+   "id": "point-17", "name": "flying off E with Ama-sel's body", "kind": "point", "layer": "anno",
+   "group": null, "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[232.0, 40.0]], "px": [[1392.0, 240.0]]},
+   "props": {"symbol": "triangle"}
+  },
+  {
+   "id": "point-18", "name": null, "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[118.0, 22.0]], "px": [[708.0, 132.0]]},
+   "props": {"symbol": "triangle"}
+  },
+  {
+   "id": "point-19", "name": null, "kind": "point", "layer": "anno", "group": null,
+   "gm_only": false, "secret": false,
+   "geometry": {"type": "point", "world": [[32.0, 94.0]], "px": [[192.0, 564.0]]},
+   "props": {"symbol": "triangle"}
+  }
+ ]
+}
