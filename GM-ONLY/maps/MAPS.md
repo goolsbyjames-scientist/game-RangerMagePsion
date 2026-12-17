@@ -53,7 +53,7 @@ coordinates, and the module code).
   miles. Seep from the mountain wall; ravine N to S.
 - **M04** Red Furrow: about (-12.9, +0.6) mi on `nibenay-region-day.png`,
   ~1 mi NE of the depot (RG09); the den ~0.6 mi N into the forest (the render puts the forest N of the estates; fixed s1). Player maps: `PLAYER/maps/red-furrow.jpg`, `forest-edge.jpg`.
-- **M08** the Split-Fig: about (-23.4, -7.0) mi on `nibenay-region-five-day.png` (px 733, 1447), ~5 mi NNE of Gulg (~(-26.3,-11.6)); Losthome's range ~(-27.5,-5.5) up the Windbreak's E slopes (corrected s9).
+- **M08** the Split-Fig: about (-23.4, -7.0) mi on `nibenay-region-five-day.png` (px 733, 1447), ~5 mi NNE of Gulg (~(-26.3,-11.6)); Losthome's range (-18.5,-2.0) (moved s10 from s9's (-27.5,-5.5), James's library update).
 - **M09** leg 1 (s9): the strip of forest between Gulg's groves and the Windbreak's badland foot (E −28 to −29); the Hanging Wood ~(-28.4,-11.8), ~2 mi W of the Mopti Wall; the Broken Trunk ~(-28.0,-16.8) (px 641, 1643) where the forest ends on the Verdant Belt; Orrash's spring 200 yd S of it. Legs 2–5 WNW off the render (M07 route).
 - **ridge-path/** (s10): the earth-speakers' path from the Rain Steps to the Low Fires (miles) and the Hand close-up with a side view; player copies PLAYER/maps/ridge-path.jpg, PLAYER/maps/the-hand.jpg. Player knowledge only (lie-ups unmarked).
-- **Hanging Wood / Gulg / the slate's mark (s10, 27 Th)**: player map PLAYER/maps/gulg-losthome.jpg (script GM-ONLY/maps/hanging-wood/, from the atlas render as atlas-west). The slate's ring is centred on Losthome's fixed place (~(-27.5,-5.5)), drawn as a guess.
+- **Hanging Wood / Gulg / the slate's mark (s10, 27 Th)**: player map PLAYER/maps/gulg-losthome.jpg (script GM-ONLY/maps/hanging-wood/, from the atlas render as atlas-west). The slate's ring is centred on Losthome's range (-18.5,-2.0), r 3.6 mi; forest-south-end.jpg's Tsik arrow redrawn NE (s10).

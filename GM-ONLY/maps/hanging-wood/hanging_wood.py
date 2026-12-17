@@ -3,7 +3,7 @@
 from PIL import Image, ImageFilter, ImageDraw, ImageFont
 SRC = '/home/user/game-RangerMagePsion/GM-ONLY/maps/nibenay-region-five-day.png'
 OUT = '/home/user/game-RangerMagePsion/PLAYER/maps/gulg-losthome.jpg'
-W, E, N, S = -33.0, -18.5, 1.0, -18.5
+W, E, N, S = -33.0, -13.0, 2.5, -18.5
 K = 3.6                                   # upscale
 X = lambda e: 1201 + 20 * e
 Y = lambda n: 1307 - 20 * n
@@ -56,14 +56,14 @@ def arrow(p1, p2, fill=(60, 30, 20)):
 
 import math
 # the Nibenay-Gulg road (as on her earlier map)
-line([(-18.6,-4.53),(-21,-7),(-24.2,-9.8),(-26,-11.4)], (250,244,230), 6)
+line([(-13.4,-0.4),(-15.2,-1.7),(-17.6,-3.5),(-21,-7),(-24.2,-9.8),(-26,-11.4)], (250,244,230), 6)
 # last night's walk: the Split-Fig S then SW down the strip to the Hanging Wood
 line([(-23.4,-7.0),(-24.6,-8.6),(-26.4,-9.9),(-27.7,-10.9),(-28.4,-11.8)], (120,40,30), 5, dash=9)
 # Tiila's road on: the Hanging Wood to the Broken Trunk
 arrow((-28.4,-12.2), (-28.05,-16.3))
 # the slate's line from the fig and its mark
-line([(-23.4,-7.0),(-27.6,-5.6)], (30,30,90), 4, dash=7)
-cx, cy = P(-27.6,-5.6); rx = 1.9*20*K; ry = 1.6*20*K
+line([(-23.4,-7.0),(-18.5,-2.0)], (30,30,90), 4, dash=7)
+cx, cy = P(-18.5,-2.0); rx = 3.6*20*K; ry = 3.6*20*K
 for i in range(0, 360, 12):
     a0, a1 = math.radians(i), math.radians(i+6)
     d.line([(cx+rx*math.cos(a0), cy+ry*math.sin(a0)), (cx+rx*math.cos(a1), cy+ry*math.sin(a1))], fill=(30,30,90), width=4)
@@ -72,7 +72,8 @@ pts = [(1,(-28.4,-11.8),'The Hanging Wood: you are here (27 Th, afternoon)'),
        (2,(-23.4,-7.0),'The Split-Fig: the walk left here at dusk, 26 Th'),
        (3,(-26.3,-11.6),"Gulg, inside its Mopti Wall"),
        (4,(-28.0,-16.8),"The Broken Trunk: the forest ends on the Belt (Tsik and Bru)"),
-       (5,(-20.0,-1.25),"Ketha's pool")]
+       (5,(-20.0,-1.25),"Ketha's pool"),
+       (6,(-13.65,-0.05),"Forest-edge depot (Earth's timber)")]
 for n, at, _ in pts:
     x, y = P(*at); r = 17
     d.ellipse((x-r, y-r, x+r, y+r), fill=(255, 250, 238), outline=(60, 30, 20), width=3)
@@ -81,9 +82,9 @@ text('GULG', (-25.4, -12.5), 30, True)
 text("the oba's groves", (-27.0, -13.6), 18, True, fill=(240,250,230), halo=(30,60,30))
 text('THE WINDBREAK', (-31.0, -1.5), 26, True, fill=(250, 240, 220), halo=(70, 45, 30))
 text('badland foot', (-31.2, -10.5), 18, True, fill=(250, 240, 220), halo=(70, 45, 30))
-text("the slate's mark:", (-27.6, -3.3), 19, True, fill=(30,30,90))
-text("'their trees? a day beyond the fig'", (-27.6, -3.9), 17, fill=(30,30,90))
-text("Tsik: 'a day west, up the slopes'", (-25.4, -5.0), 16, fill=(30,30,90))
+text("the slate's mark:", (-24.4, 1.4), 19, True, fill=(30,30,90))
+text("'their trees? a day beyond the fig'", (-24.4, 0.8), 17, fill=(30,30,90))
+text("Tsik: 'a day north-east, under the mountain'", (-23.2, -4.3), 16, fill=(30,30,90))
 text("last night's walk", (-25.0, -10.2), 16, fill=(120,40,30))
 text("Tiila's road on", (-29.9, -14.6), 16)
 # key
@@ -102,9 +103,9 @@ for n, _, name in pts:
         d.text((x0+38, y+3+i*22), l, font=F(17), fill=(40, 28, 18))
     y += 22 * len(lines) + 14
 y += 6
-notes = ["Blue dashed ring: where the slate's sketch puts Losthome's trees, read on this map. The sketch is a templar's scratch; the ring is a guess at a guess.",
+notes = ["Blue dashed ring: where the slate's sketch puts Losthome's trees (a line north-east from the fig), drawn about as wide as a clan's hunting range. The sketch is a templar's scratch.",
          "On 22 Th you reached Tsik in Losthome's camp from the Split-Fig with a near (under 10 miles) Contact.",
-         "Hanging Wood to the ring's middle: ~6 mi as the crow flies, north, across the badland foot and up the slopes.",
+         "Hanging Wood to the ring's middle: ~14 mi north-east as the crow flies, ~10 to its near edge, up the forest under the mountain.",
          "Gulg's wall: ~2 mi east of you, through the groves."]
 for s in notes:
     words, ln, lines = s.split(), '', []

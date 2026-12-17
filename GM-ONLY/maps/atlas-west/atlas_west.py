@@ -77,8 +77,8 @@ text("GULG'S SIDE: the oba's hunting ground", (-24.5, -2.6), 22, True, fill=(250
 text('GULG', (-26.3, -13.0), 28, True)
 text("Nibenay's reach ends about here", (-14.6, 1.6), 17)
 text('pool to the Split-Fig: ~7 mi as the crow flies, ~16 mi walked', (-17.5, -9.6), 16)
-text("Tsik: 'the others, a day west' (up the Windbreak's slopes)", (-27.5, -5.2), 16)
-arrow((-24.0, -6.8), (-28.6, -5.6))
+text("Tsik: 'the others, a day north-east, under the mountain'", (-15.6, -4.9), 16)
+arrow((-23.0, -6.5), (-19.4, -2.9))
 text("Tiila's road: SW, past Gulg's groves on their west", (-30.0, -14.6), 16)
 arrow((-23.8, -7.8), (-28.6, -13.6))
 # key

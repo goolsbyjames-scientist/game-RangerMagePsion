@@ -69,7 +69,7 @@ A few lines a scene, in the character's knowledge.
 
 - **16 Thaumast.** Remembered Tsik, four days tied at Ketha's on water. Set the bow down and jumped to the pool. Fed him; told him the deal. Ketha: "They'll listen if you scare them more than they're hungry."
 - **17 Thaumast.** Walked him past the drowned stockade: nobody's been. At the spur the Thornwell men had put five halfling heads on stakes. Tsik took them down and sang over them an hour, and took a finger bone of Hroo-ka's for the old ones. Went west. Went round eight stag beetles. Slept apart from him, invisible. He stayed.
-- **18 Thaumast.** The Split-Fig, empty: his people gone a day west to "the others", who kill tall ones who find them. Sent Tsik on with my words: be here at dusk on the 21st to accept, or don't come.
+- **18 Thaumast.** The Split-Fig, empty: his people gone a day north-east to "the others", who kill tall ones who find them. Sent Tsik on with my words: be here at dusk on the 21st to accept, or don't come.
 - **19–21 Thaumast.** At the city house; the bow, now to be exceptional. Mother came by.
 - **21 Thaumast, dusk.** Back at the Split-Fig, unseen, then not. Ate their grubs. Wheh-ti, the eldest, doesn't forgive me and doesn't need to. With the witch doctor, peace: they leave the free camps east of the Split-Fig alone, I keep my hand off halflings in this forest, and their secret is mine to keep. Someone invisible stood by the fire. The witch doctor wants the road home over the mountains; I'll walk Tiila's road with those who go, from the Split-Fig at dusk on the 26th, and they owe me. Wheh-ti's offer to teach me stands for another fire.
 
