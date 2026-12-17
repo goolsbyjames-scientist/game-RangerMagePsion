@@ -75,6 +75,8 @@ polymorph **10** · breath **15** · spell **12**.
 
 ## Spells (three 1st and two 2nd a day; none in armour; taps a place once a day)
 
+**In memory now:** 1st Shield, Shield, Sleep · 2nd Invisibility, Invisibility (all unspent, 28 Th).
+
 - **Magic Missile:** two missiles, 1d4+1 each, never miss.
 - **Sleep:** 2d4 HD asleep, weakest first, up to 4+3 HD.
 - **Shield:** stops magic missiles; AC 2 vs hurled, 3 vs small missiles, 4

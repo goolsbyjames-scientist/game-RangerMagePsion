@@ -33,3 +33,7 @@ Anything written here wins over CLAUDE.md.
 - **Fight maps** (James, s10). Every fight gets a map: draw it with
   `maps/mapkit.py` to `PLAYER/maps/` when the fight starts and each round
   positions change, send it, and give its GitHub link.
+- **Spells by name** (James, s10). The status line and round lines name
+  the spells in memory (`spells: Shield ×2, Sleep · Invisibility ×2`),
+  never just a count; the tactical sheet's "In memory now" line is kept
+  current.
