@@ -37,3 +37,7 @@ Anything written here wins over CLAUDE.md.
   the spells in memory (`spells: Shield ×2, Sleep · Invisibility ×2`),
   never just a count; the tactical sheet's "In memory now" line is kept
   current.
+- **Encounters: surprise and distance** (s10, the wasps). Before round 1
+  of any encounter, roll surprise for each side (d10, 1–3, DMG Table 57's
+  modifiers) and the encounter distance (DMG Table 58) openly, and say the
+  range before initiative.
