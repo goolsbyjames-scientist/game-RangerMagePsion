@@ -81,3 +81,11 @@ A few lines a scene, in the character's knowledge.
 - **23 Thaumast, morning.** Ordered the first set. Ketha's well: Gulg took the kirre's head and blamed a bird-man. Planned the road. Then the better idea: Grelzen gave me the Rain Steps from memory. Wheh-ti knocked: she'll ride the pocket home with Hroo-ka's bone, and the dream-root she grows by the seep is mine when she's there.
 - **23 Thaumast, dusk.** Rested to full and jumped to the Rain Steps, 230 miles. Empty, cold, my head pounding. Came back dizzy. Grelzen sends Pahk first, to speak to the clans before I bring anyone. No bird-men in the green; their hunters net big birds.
 - **24 Thaumast.** Slept and rested to full. A sandstorm came in mid-morning. Pahk waits under the fig.
+
+## Session 10: 24–28 Thaumast, Sun Ascending
+
+- **24 Thaumast.** Studied Invisibility back and jumped to the Split-Fig. The bird's shape took on the second try; Pahk climbed into the pocket and I jumped us to the Rain Steps. Drizzle, and Drip-Fern hunters netting birds at the spring. Let Pahk go and jumped home before they came to look. By mind at dusk: he's with his own.
+- **25 Thaumast.** Pahk again by mind: he spoke at the Low Fires. Ossa-kee wants a quiet eater's skin brought to the Hand before she'll even look at me.
+- **26 Thaumast, dusk.** The Split-Fig. Tsik and Bru saw hand-takers shadowing the groves. Told Grelzen I won't walk into the green under a clan's word; I'll walk her people there. We left at seven; bats on the way.
+- **27 Thaumast, the Hanging Wood.** Lay up in the deadfall. A hobbled boy, Nimmo, limped past; at noon the hand-takers came on his trail and found ours. I sent all seven into the Plane of Earth. Dug out their templar, Ukarri, and read his slate to Grelzen: the oba lets hobbled children go so his men can follow them home. Two more are still in the pen. Bru carries Nimmo home; he won't ride the box.
+- **28 Thaumast, the Broken Trunk.** Walked the night and lay up at the forest's edge. At sunrise ten giant wasps came off the Belt. I talked six down and killed the one on me. They took Ama-sel, Tsik and a hunter east. Peru has no mother now. We moved under the trees by the spring to wait for Bru.

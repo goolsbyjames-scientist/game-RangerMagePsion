@@ -41,9 +41,12 @@ infravision 60 ft; gains Survival free at 3rd level.
 
 | Class | Level | XP | Next |
 |---|---|---|---|
-| Ranger (Explorer) | 4 | 16,299 | 18,000 |
-| Preserver (restorationist) | 4 | 16,299 | 20,000 |
-| Psionicist (tribal) | 4 | 16,299 | 16,500 |
+| Ranger (Explorer) | 4 (5th earned) | 19,478 | 18,000 reached; 36,000 for 6th |
+| Preserver (restorationist) | 4 | 19,478 | 20,000 |
+| Psionicist (tribal) | 4 (5th earned) | 19,478 | 16,500 reached; 30,000 for 6th |
+
+**Ranger 5 and psionicist 5 land after her next night's sleep somewhere
+safe** (table rules §1; earned at session 10's end, 28 Thaumast).
 
 XP is split three ways (table rules §1).
 
@@ -332,9 +335,10 @@ of the PHB price; bone weapons 30% of the metal price (DS-RULES p.51).
 | **Camp, digging and maps (Westgate yards and the Garden Market, 14 Thaumast)**: a small hide tent for one or two (5 cp, 10 lb), a short-hafted chitin-bladed spade (2 cp, 5 lb), a vial of writing ink (8 cp), two reed pens (1 bit), a handful of chalk (1 bit), 4 square yards of fine Nibenese linen for maps (1 cp 6 bits), a waxed hide map case (8 bits) | 17 cp 6 bits | ~17 lb |
 | **An esperweed root**: sold by Saari on the Hill for 120 cp, 14 Thaumast | — | — |
 | **From the judaga at Ketha's pool (14 Thaumast)**: two short bows (one warped useless), 31 black-fletched arrows, a stoppered gourd of their poison paste (about 10 doses), three wooden spears, five bone knives, five padded hide jerkins, five waterskins (~3 gal), trail food (~5 days), five fired-clay tokens with Gulg's oba sign; the five judaga heads and the kirre's four fangs went to Teshali (15 Thaumast); bows, spears and jerkins sold to Garo in the Westgate yards, 26 cp 4 bits (16 Thaumast). the poison gourd sold to a bard on the Hill, 53 cp (16 Thaumast). Bow materials (Old Tamsin, Westgate yards, 16 Thaumast, 25 cp): inix horn strips, sinew, bone splints, agafari stave, hide glue, clamps, rasp, draw-knife; an **exceptional** strength bow in the making at the city house (21 Thaumast ruling, DRAFT: PHB p.80 fine-bow option + Complete Fighter's Handbook p.11 exceptional grade; check 11; fail = useless; success = shot +6, 1d6+8; 8 weeks of full days at home, or 6 with ~38 cp of the best horn and stave from Old Tamsin; 3 days done). Left: arrows, knives, skins, food, tokens | — | ~110 lb |
+| **From Ukarri, Gulg's templar, dug out of the Hanging Wood (27 Thaumast)**: a **steel short sword** in a hide scabbard (fine; ~1,000 cp list in Nibenay, ~500 from a merchant), a bone short sword, his bone mask (carved leaf-veins, a Gulg templar's face), a hide mantle, the catch-pole (10 ft, rawhide noose), a sigil of bone with copper inlay (a tree in a ring: Gulg's mark), a small gourd sealed with wax (liquid; unknown), and **the oba's slate** in a hide sleeve (fired-clay seal; read to Grelzen) | — | ~16 lb |
 | **The road store (Sophal, 22–23 Thaumast)**: a mudbrick storeroom ~10×10 ft behind the Two Ropes, Westgate yards, Sophal's lock and her own key-token (3 cp a month; she knows it as a teleport place); a **pegged sledge** (knocks down to slats and runners, ~40 lb; 3 cp 3 bits) in it; **the first set**, staged by dawn 25 Thaumast: 13 kank bladders with 26 gal of water and 6 ten-lb bundles of no-fire food (37 cp 4 bits, paid) | 40 cp 7 bits | ~305 lb, in the storeroom |
 
-**Money: 54 cp 9 bits in good ceramic and an agate (and 14 forged pieces from Ilenne the bard, kept apart: worthless, and a crime to pass), and in metal 4 Draji gold pieces and 2 Tyrian silver (worth 420 cp)** (session 9, 22–23 Thaumast: 2 bits on Old Meas's broy; 30 cp to Sophal for his first month; 3 cp for the storeroom's first month; 3 cp 3 bits for the pegged sledge; 16 cp for two salt bricks from the house kitchen, given to Grelzen for the king in the green; 17 cp and an agate from Grelzen, the walkers' raid share; 37 cp 4 bits for the first set; before that, 600 cp changed with Kosal, House Shom's changer in the Garden Market, at seven in metal for ten in ceramic, 14 Thaumast; 17 cp 6 bits on a tent, a spade, ink, pens, chalk, linen and a map case, 14 Thaumast; 120 cp for the esperweed root, sold by Saari to Pesh, a mind-seller on the Hill, 14 Thaumast; sold in the Westgate yards, 13 Thaumast: both pack kanks with harness 91 cp, the hand crossbow 156 cp, the light crossbows 41 cp 6 bits, the short bows and arrows 24 cp 7 bits, the salt 27 cp 9 bits, the bronze pot 32 cp 5 bits, odds 15 cp 6 bits; to Nimol at fair weight, the obsidian 32 cp and the agates 9 cp: 430 cp 3 bits in all; 37 cp 6 bits on climbing gear and a lamp; 6 bits to Ossek, the depot, 13 Thaumast: pen fee for the kanks and Huon's chit; 31 cp off Hadesh and his men, 12 Thaumast; 100 cp from Nimol for word of the camps, Westgate yards, 9 Thaumast; 11 cp 6 bits on goods for the ravine company, 9 Thaumast: salt brick, bowstrings and sinew, needles and an obsidian surgeon's knife, 8 yd of cloth, tools, honey; before that 68 cp 5 bits: 25 cp from Omri, Red Furrow, 8 Thaumast: 20 for the end of the attacks, 5 for Sili home; half of Veshket's chest, 86 cp, split with Rhiv on 8 Thaumast; 2 bits to Ossek for Nimol's tablet, 7 Thaumast; 5 cp advance from Omri, Red Furrow, 3 Thaumast; 2 cp off the dead half-giants on the den crest, 4 Thaumast; 2 bits to Ossek for the chit; 24 cp from Fire's reconnaissance office, 5 Thaumast: 20 head money, 4 scout's wages; 45 cp for three bone darts, 5 Thaumast).
+**Money: 54 cp 9 bits in good ceramic, 34 cp in Gulg ceramic (Ukarri's purse, 27 Thaumast), and an agate (and 14 forged pieces from Ilenne the bard, kept apart: worthless, and a crime to pass), and in metal 4 Draji gold pieces and 2 Tyrian silver (worth 420 cp)** (session 9, 22–23 Thaumast: 2 bits on Old Meas's broy; 30 cp to Sophal for his first month; 3 cp for the storeroom's first month; 3 cp 3 bits for the pegged sledge; 16 cp for two salt bricks from the house kitchen, given to Grelzen for the king in the green; 17 cp and an agate from Grelzen, the walkers' raid share; 37 cp 4 bits for the first set; before that, 600 cp changed with Kosal, House Shom's changer in the Garden Market, at seven in metal for ten in ceramic, 14 Thaumast; 17 cp 6 bits on a tent, a spade, ink, pens, chalk, linen and a map case, 14 Thaumast; 120 cp for the esperweed root, sold by Saari to Pesh, a mind-seller on the Hill, 14 Thaumast; sold in the Westgate yards, 13 Thaumast: both pack kanks with harness 91 cp, the hand crossbow 156 cp, the light crossbows 41 cp 6 bits, the short bows and arrows 24 cp 7 bits, the salt 27 cp 9 bits, the bronze pot 32 cp 5 bits, odds 15 cp 6 bits; to Nimol at fair weight, the obsidian 32 cp and the agates 9 cp: 430 cp 3 bits in all; 37 cp 6 bits on climbing gear and a lamp; 6 bits to Ossek, the depot, 13 Thaumast: pen fee for the kanks and Huon's chit; 31 cp off Hadesh and his men, 12 Thaumast; 100 cp from Nimol for word of the camps, Westgate yards, 9 Thaumast; 11 cp 6 bits on goods for the ravine company, 9 Thaumast: salt brick, bowstrings and sinew, needles and an obsidian surgeon's knife, 8 yd of cloth, tools, honey; before that 68 cp 5 bits: 25 cp from Omri, Red Furrow, 8 Thaumast: 20 for the end of the attacks, 5 for Sili home; half of Veshket's chest, 86 cp, split with Rhiv on 8 Thaumast; 2 bits to Ossek for Nimol's tablet, 7 Thaumast; 5 cp advance from Omri, Red Furrow, 3 Thaumast; 2 cp off the dead half-giants on the den crest, 4 Thaumast; 2 bits to Ossek for the chit; 24 cp from Fire's reconnaissance office, 5 Thaumast: 20 head money, 4 scout's wages; 45 cp for three bone darts, 5 Thaumast).
 Nothing owed. (Fire paid in full, 5 Thaumast; Omri paid in full, 8 Thaumast.)
 
 ## Gear sets
@@ -564,3 +568,30 @@ XP, session 9 (paid at its end), split three ways, +10% each:
 | Psionicist: PSPs against the road's obstacle (60: the jump to the Rain Steps by Grelzen's memory), 10 each | 600 |
 | Preserver: Invisibility cast unseen, twice (50 a spell level) | 200 |
 | **Total** | **1,450**: 483⅓ a class, +10% = **532** each |
+
+**Session 10 (24–28 Thaumast, Sun Ascending).** Took the bird's shape and
+jumped Pahk to the Rain Steps in the pocket; Drip-Fern hunters at the spring,
+so she let him go and jumped home. By mind, Ossa-kee's answer: kill a quiet
+eater and bring its skin to the Hand. Walked Grelzen's twelve west from the
+Split-Fig by night. At the Hanging Wood the oba's hand-takers came after
+Nimmo, a hobbled boy loosed as bait, and found the walkers' trail; she sent
+all seven to the Plane of Earth. Dug out Ukarri, the templar, and read his
+slate to Grelzen: the oba looses hobbled children to find their people.
+Bru carries Nimmo home to Losthome. At the Broken Trunk at sunrise ten
+giant wasps came off the Belt: she talked six of them down and killed the
+one on her; they carried off Ama-sel, Tsik and a hunter.
+
+XP, session 10 (paid at its end), split three ways, +10% each:
+
+| For | XP |
+|---|---|
+| The hand-takers (M09): Ukarri (templar 5) 420, two archers 175 each, four warriors 120 each | 1,250 |
+| Nimmo saved (M09 story award) | 500 |
+| The oba's slate taken (M09 story award) | 500 |
+| The Broken Trunk reached with the walkers whole, 01:22 28 Thaumast (M09 leg 1) | 1,000 |
+| Giant wasps: one killed, six talked off with animal empathy, 420 each | 2,940 |
+| Psionicist: PSPs against obstacles, 10 each (248: the hand-takers 65; Pahk's ride to the Rain Steps 105; Contact and Mindlink to hear Ossa-kee 77; a Contact on a wasp 1) | 2,480 |
+| **Total** | **8,670**: 2,890 a class, +10% = **3,179** each |
+
+Not paid: the three wasps that left with the dead (they took what they
+came for); the bats (no threat to her); no spell cast unseen.

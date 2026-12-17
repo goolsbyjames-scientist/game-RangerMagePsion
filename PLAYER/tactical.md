@@ -7,6 +7,8 @@ as any change to the sheet that touches it (CLAUDE.md section 5).
 ## At a glance
 
 - Half-elf ranger 4 / preserver 4 / psionicist 4. Neutral good.
+  **Ranger 5 and psionicist 5 earned:** they land after her next night's
+  sleep somewhere safe.
 - **hp 29** (+8 as a razorwing) · **AC 4** in leather, **6** without
   armour · **THAC0 17** · **MV 12** · infravision 60 ft.
 - **287 PSPs** · **spells a day: three 1st, two 2nd** (none in armour) · Mind Blank always up.
@@ -28,7 +30,7 @@ as any change to the sheet that touches it (CLAUDE.md section 5).
 |---|---|---|---|
 | Bone dagger (two), melee | +2 | 1d4−1 (min 1) +7 | 1 |
 | Steel knife, melee | +3 | 1d3+7 | 1 (steel: never breaks) |
-| **Steel short sword**, melee | +3 | 1d6+7 | 1 (steel: never breaks) |
+| **Steel short sword** (she has two: Hadesh's and Ukarri's), melee | +3 | 1d6+7 | 1 (steel: never breaks) |
 | Bone dagger, thrown | +5 | 1d4−1 (min 1) +7 | 2 (one each dagger), 10/20/30 yd |
 | Steel knife, thrown | +5 | 1d3+7 | 2, 10/20/30 yd (dagger proficiency covers it, DRAFT) |
 | Bone darts (three), thrown | +5 | 1d3−1 (min 1) +7 | 3, 10/20/40 yd |
@@ -125,6 +127,7 @@ All protected from heat. Two waterskins on the road.
 ## Carried for a fight
 
 - **A waxy fruit in a gourd-skin case** (Hadesh's; unknown).
+- **A small wax-sealed gourd** (Ukarri's; liquid; unknown).
 
 ## Companions
 

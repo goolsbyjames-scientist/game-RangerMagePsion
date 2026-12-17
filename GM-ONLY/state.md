@@ -1,25 +1,22 @@
-IN PLAY: session 10
 # State
 
 GM only. Short; overwritten at each session's end.
 
-**After session 9** (played 16 Dec 2026).
+**After session 10** (played 16–17 Dec 2026).
 
-- **Date and place:** 24 Thaumast, Sun Ascending, 09:20, the Varreth city house, her room (SAFE). A sandstorm over Nibenay and the region ~08:40–13:40 (open roll; under canopy hot wind and grit, sight ~30 yd). Savia just rested to full; still invisible (s9 18:26 cast).
-- **hp / PSPs / spells / water:** hp 29/29 · PSP 287/287 · spells 4/5 held: 1st Shield, Sleep, Shield; 2nd Invisibility (one used, can be studied back: 20 min) · casting set with weapons, 1 waterskin. XP 16,299 each (psionicist 5 at 16,500).
-- **Money:** 54 cp 9 bits good ceramic, an agate (~4 cp), 14 forged pieces (Ilenne's), 4 gp (Draji), 2 sp (Tyrian). Sophal's retainer runs from 22 Th (paid to ~21 Anabasis); the storeroom 3 cp a month.
-- **Next session opens with:** Savia full at 09:20; **Pahk waits under the Split-Fig from first light** for the first box ride (Savia: "mid-morning"). Her stated plan (s9, not yet declared in play): Metamorphosis to the aarakocra, Pahk in the pocket, teleport to the Rain Steps, follow and guard Pahk's descent from the air, see his landing place herself. **Ridge weather is rolled on arrival** (drizzle most mornings, DS-JOURNAL p.62). **M10 (outline) sits on Pahk's path: write it in full before play goes below the ladder rock.**
+- **Date and place:** 28 Thaumast, Sun Ascending, ~05:55, the spring ~200 yd S of the Broken Trunk under closed canopy (Orrash's spring, Ketha's sister's water: no fire, no more than need, gone before dark). WILD, 1 in 6 a watch. Walkers: Grelzen 21/28, Peru 3/3 (Ama-sel's boy, ~7), five hunters (light bat hurts healed or near). They wait for Bru to dusk 29 Th, then go W.
+- **hp / PSPs / spells / water:** hp 13/29 · PSP 286/287 · spells: Shield ×2, Sleep · Invisibility ×2 (all unspent) · casting set with weapons, 1 waterskin (the spring at hand). XP 19,478 each: **ranger 5 and psionicist 5 earned, land after a night's sleep somewhere SAFE** (read `rules/character.md` and house rules §2 then); preserver 5 at 20,000.
+- **Money and gear:** 54 cp 9 bits good ceramic, 34 cp Gulg ceramic, an agate, 14 forged pieces, 4 gp (Draji), 2 sp (Tyrian). Ukarri's gear on her (steel and bone short swords, mask, mantle, catch-pole, sigil, sealed gourd = potion of healing, unknown to her; the slate). Sophal's retainer to ~21 Anabasis; storeroom 3 cp a month; the first set staged there.
+- **Next session opens with:** 05:55 28 Th at the spring, the fight just over. **Before play leaves the forest (dusk 29 Th at the latest): finish M09 legs 2–5 (stats, fight checks) in M09.md.** Bru: ~14 mi NE to Losthome carrying Nimmo, 2–3 nights; back to the Trunk alone ~1–2 nights: roll his return when it matters (he can't make dusk 29 Th unless the rolls are kind; Grelzen goes without him).
 - **What's moving:**
-  - **The walk** is still set for dusk 26 Th at the Split-Fig (12 walkers); Tsik and Bru scout leg 1 and report at the Split-Fig at dusk 26 Th (~18:30–19:00). If the ferry works, Grelzen expects the hunters to ask why they walk. Play wins over M09.
-  - **The first set**: staged in the storeroom by dawn 25 Th; the sledge is there now.
-  - **Wheh-ti**: rides the pocket with a hunter once Savia names the day; shows Savia the dream-root cleft before she goes; the bed is Savia's when Wheh-ti is home. Zivlil doesn't know; Wheh-ti tells him herself after. Pletaw may want the bed.
-  - **Saari**: comes by the Varreth house ~14:30 24 Th after the storm; then 29 Th. Tiila's song: Savia walks (or flies) it now. Dara wants Phum Chong.
-  - **Gulg**: the search is over (the seven took the kirre's head; "a bird-man carried off the dead"). Gulg's quarrel is distantly with Ketha. **Inika's interest** (Arrek) pays off in M09's Three Sisters if the road is walked.
-  - **The Kilns**: a squatter boy saw a vulture become a woman with a sword (21/22 Th); the story is the Kilns' (near M02's Seventh Court).
-  - **Earth's festival templar** filed the heads. **Ilenne**: poison not used before 30 Th. **Imra**: the ledger goes up 30 Th. **X1** tells Gulg's salt yards (d6 when it matters); Hadesh's silence noticed in Gulg ~10 Descending. **Thornwell** staked Hroo-ka's head; the free camps don't know of the peace.
-- **The exceptional bow** (DRAFT, check between sessions): check 11; 8 weeks (6 with ~38 cp of Old Tamsin's best); ~3 days done; in the clamps.
-- **Board:** M02 offered; M09 under way (the road; may shrink to the ferry); **M10 outline: the Quiet Eaters** (sloths below the Rain Steps; fight).
-- **Mix:** s1–s9 explore 0.42 / fight 0.16 / talk 0.42 (shown to James at s9's end). Fighting well short: M10 and M09 carry fights at full strength. Next showing s12.
-- **Rulings to check (DRAFT):** aarakocra form on the Ridge (no height-sickness, cold to near freezing, wet feathers half speed; s9); mountain-sickness −1 attacks and strenuous checks (s9); a willing mind's memory over mindlink as a Teleport picture (s9); exceptional bow; caster may end her own Invisibility (s8); Animal Affinity dropped on landing (s8); activating a power is the round's action, Accelerate doubles from the next (s7); Entangled foe +4 (s7); Pocket Dimension contents vs Teleport weight; power-check 20 felt as failure; knife under dagger proficiency; Planar Transposition details; Metamorphosis drop instant; Shadow Walk attack same round; Time Shift holds Accelerate; Adrenaline one roll per job; Animal Affinity flight; s3/s4.
-- **Standing order (James, s9):** on a failed power check she tries again, paying again. **(s10)** GM rolls his dice openly in montages; a fight map every fight, each round positions change (GAME.md).
-- **M09**: leg 1 in full; legs 2–5 stats and fight checks before play leaves the forest (dawn 28 Th), if the road is still walked. Fight check for 1b goes in log.md before day 1.
+  - **Gulg** misses Ukarri's seven from ~29 Th; the oba's people look at the Hanging Wood first (Grelzen's opinion). Kesset and Lu-yan still in the thorn pen. Gulg's quarrel with Ketha distant.
+  - **Losthome**: Nimmo and Bru bring the slate's news (Bru heard it read). If it reaches Zivlil/the fires, Losthome turns on Gulg's groves (M09 "When it ends").
+  - **The wasps' nest**: somewhere E on the Belt; three walkers' bodies taken there. A fact, not floated as a lead.
+  - **M10 / Ossa-kee**: kill a quiet eater, bring the skin to the Hand; then she comes to look. Pahk at the Low Fires, watched a while. Krr-tak: nets.
+  - **Wheh-ti** rides the pocket once Savia names the day; the dream-root bed is Savia's when Wheh-ti is home.
+  - **Saari** at the Varreth house 29 Th. **Ilenne**: poison not used before 30 Th. **Imra**: ledger goes up 30 Th. **The exceptional bow**: 3 days done (DRAFT ruling).
+- **Board:** M02 offered; M08 under way (peace sworn); M09 under way (leg 1 done; Ama-sel, Tsik, H3 dead); M10 offered (Ossa-kee's price is the way in).
+- **Mix:** s10 explore 0.4 / fight 0.3 / talk 0.3; s1–s10 ~0.42 / 0.17 / 0.41. Next showing s12.
+- **Rulings to check (DRAFT):** animal empathy on giant wasps (natural beasts), retry once a round, calmed = one step, re-engage if struck or one beside is; fig-fork cover 25% and 4-attacker cap; Plane of Earth suffocation, no save, return contents; failed Contact half cost rounded down; Teleport with held people at double cost; earlier: aarakocra on the Ridge; mountain-sickness; mindlink memory as Teleport picture; exceptional bow; ending own Invisibility; Animal Affinity drop; power activation as the round's action; Entangled +4; Pocket Dimension vs Teleport weight; knife under dagger proficiency; Metamorphosis drop; Shadow Walk attack; Time Shift; Adrenaline; s3/s4.
+- **Standing orders and table rules (GAME.md, s9–s10):** a failed power check is retried, paying again; GM rolls his dice openly in montages; a fight map every fight and each round positions change; spells named, not counted; surprise and encounter distance rolled openly before every round 1.
+- **OOC:** James's supplements library has Losthome's move on an unmerged work branch; he should merge it into its main on the PC before the next refresh.

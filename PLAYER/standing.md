@@ -22,6 +22,8 @@
 | Nimol (hide-and-herb dealer, Westgate yards) | +1 known | paid her 100 cp unasked; "first look, fair weight" |
 | Teshali and Earth's arena office | +1 known | ended the judaga band before his crew went in; brought the proof; asked no credit |
 | The Sky Singers (Muuton's tribe) | +1 known | Tiila's song of the tembo; she gave the fire the names of the salt man's buyers |
+| Wheh-ti's people and "the others" (forest halflings) | +1 known | peace sworn at the Split-Fig |
+| Grelzen's walkers (the road west) | +2 trusted | ended the hand-takers who hunted them; stood under the wasps and talked most of them down |
 
 ## Changes
 
@@ -51,3 +53,4 @@
 | 15 Thaumast | Teshali and Earth's arena office | 0 → +1 | the band ended, the heads and fangs brought in, no name asked (+1 on reactions with him and the office) |
 | 21 Thaumast | Wheh-ti's people and "the others" (forest halflings) | −2 → +1 | killed Hroo-ka's nine, then brought Tsik home fed and unbound; ate at their fire; peace sworn (+1 on reactions with them) |
 | 21 Thaumast | Tsik | −2 → +2 | brought home fed, never bound on the road, his dead seen to (+2 on reactions with him) |
+| 28 Thaumast | Grelzen's walkers | +1 → +2 | ended the hand-takers at the Hanging Wood; stood under the wasp swarm at the Broken Trunk and talked six down (+2 on reactions with them; in a fight her word goes without waiting for Grelzen's) |
